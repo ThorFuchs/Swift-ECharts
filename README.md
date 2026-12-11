@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ThorFuchs/Swift-ECharts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-ECharts/actions/workflows/ci.yml)
 [![Swift 6.4](https://img.shields.io/badge/Swift-6.4-orange.svg)](https://www.swift.org)
-[![Platforms](https://img.shields.io/badge/platforms-macOS%2014%20%7C%20iOS%2017%20%7C%20visionOS%201-lightgrey.svg)](#requirements)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%2015%20%7C%20iOS%2018%20%7C%20visionOS%202-lightgrey.svg)](#requirements)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 Charts for SwiftUI and document export, drawn by the bundled
@@ -90,7 +90,7 @@ shared with Swift-Mermaid and Swift-KaTeX.
 ## Requirements
 
 - Swift 6.4 tools and Xcode 27.2 or newer.
-- macOS 14, iOS 17 or visionOS 1. CI runs the tests on macOS and the iOS
+- macOS 15, iOS 18 or visionOS 2. CI runs the tests on macOS and the iOS
   Simulator and builds for the visionOS Simulator.
 - SwiftUI, WebKit and JavaScriptCore; Linux and tvOS aren't supported.
 
@@ -106,6 +106,7 @@ Run `Scripts/build-docc.sh` to validate and build them locally.
 | --- | --- |
 | [Swift-Mermaid](https://github.com/ThorFuchs/Swift-Mermaid) | Mermaid diagrams for SwiftUI with the same design and contract. |
 | [Swift-KaTeX](https://github.com/ThorFuchs/Swift-KaTeX) | TeX mathematics for SwiftUI with the same design and contract. |
+| [Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) | The strict, bounded JSON parser that validates every chart. |
 | [Swift-MD](https://github.com/ThorFuchs/Swift-MD) | A Swift Markdown compiler with HTML and document export; a host can render `echarts` code blocks here. |
 | [Swift-Typst](https://github.com/ThorFuchs/Swift-Typst) | Embedded Typst for PDF generation, which can place this package's SVG, PDF or PNG artwork. |
 

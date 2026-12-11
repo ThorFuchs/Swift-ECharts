@@ -15,8 +15,10 @@ shared with Swift-Mermaid and Swift-KaTeX.
   `ArtworkStore`, `prewarm()` and `reset()`.
 - `EChartsOptions` with size, `EChartsTheme` (`default`, `dark`, `custom`),
   font family, `lockTheme` and `idPrefix`.
-- JSON-only input: Swift validates the JSON with UTF-16 positions and rejects
-  external resources and links, so a chart can't run code or load anything.
+- JSON-only input: [Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) 1.11
+  parses the chart as strict JSON with finite limits and rejects duplicate
+  keys; the package then rejects external resources and links, so a chart
+  can't run code or load anything. Errors carry UTF-16 positions.
 - `EChartsError` and `EChartsDiagnostic`.
 - `Artwork` with SVG, PDF, `png(scale:)`, `engineVersion` and `Codable`.
 - `EChartView` for SwiftUI and `.echartsRenderer(_:)`.
