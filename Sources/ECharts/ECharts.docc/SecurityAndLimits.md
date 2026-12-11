@@ -1,0 +1,32 @@
+# Security and limits
+
+Understand what a chart can do and the bounds on its work.
+
+## Input
+
+A chart is JSON, so it can't contain JavaScript functions, and ECharts runs
+with animation off. Before ECharts sees a chart, the package rejects any string
+that refers to an external resource (`http:`, `https:`, `data:`, `file:`,
+`image://`, `//`, `javascript:` or `url(`) and the `link` and `sublink` keys,
+so a chart never loads anything and its SVG contains no external references.
+Strings that only mention a URL in the middle of a title are text and are allowed.
+
+## Engines
+
+JavaScriptCore runs the bundled ECharts with no DOM, no network and no file
+access; the only host function it receives measures text with CoreText.
+WebKit only draws the finished SVG. Its page loads bundled resources under a
+restrictive Content Security Policy, a content rule blocks HTTP and HTTPS, and
+navigation away from the page is rejected.
+
+These layers reduce exposure but aren't a general-purpose sandbox. Apps that
+accept untrusted charts should apply their own size and resource policies.
+
+## Limits
+
+``EChartsRenderer/maximumSourceLength`` is 1,000,000 Swift characters, JSON
+nesting is limited to 128 levels, and a chart is at most
+``EChartsOptions/maximumDimension`` points wide and high. JavaScriptCore has no
+deadline; very large data sets take correspondingly long. Waiting for WebKit is
+limited to 60 seconds, and loading, drawing and PDF creation each have a
+30-second deadline.

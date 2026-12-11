@@ -1,0 +1,7 @@
+{
+  "name": "swift-echarts-upstream",
+  "private": true,
+  "dependencies": {
+    "echarts": "6.1.0"
+  }
+}

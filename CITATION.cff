@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use Swift-ECharts in your work, please cite it as below.
+title: Swift-ECharts
+abstract: Charts for SwiftUI and document export, drawn by bundled Apache ECharts into deterministic SVG, vector PDF and PNG.
+type: software
+authors:
+  - given-names: Thor
+    family-names: Fuchs
+repository-code: https://github.com/ThorFuchs/Swift-ECharts
+url: https://swiftpackageindex.com/ThorFuchs/Swift-ECharts
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-11
+keywords:
+  - swift
+  - swiftui
+  - echarts
+  - charts
+  - svg
