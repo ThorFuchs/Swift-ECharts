@@ -5,7 +5,10 @@ Understand what a chart can do and the bounds on its work.
 ## Input
 
 A chart is JSON, so it can't contain JavaScript functions, and ECharts runs
-with animation off. Before ECharts sees a chart, the package rejects any string
+with animation off. Before ECharts sees a chart,
+[Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) parses it as strict
+RFC 8259 JSON with finite limits; comments, trailing commas, `NaN` and duplicate
+keys are errors with a position. Then the package rejects any string
 that refers to an external resource (`http:`, `https:`, `data:`, `file:`,
 `image://`, `//`, `javascript:` or `url(`) and the `link` and `sublink` keys,
 so a chart never loads anything and its SVG contains no external references.
@@ -25,7 +28,8 @@ accept untrusted charts should apply their own size and resource policies.
 ## Limits
 
 ``EChartsRenderer/maximumSourceLength`` is 1,000,000 Swift characters, JSON
-nesting is limited to 128 levels, and a chart is at most
+nesting is limited to 128 levels, Swift-JSON's resource limits bound the
+parser's memory and work, and a chart is at most
 ``EChartsOptions/maximumDimension`` points wide and high. JavaScriptCore has no
 deadline; very large data sets take correspondingly long. Waiting for WebKit is
 limited to 60 seconds, and loading, drawing and PDF creation each have a

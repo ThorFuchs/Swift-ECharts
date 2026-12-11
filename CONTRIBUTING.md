@@ -6,8 +6,8 @@ against `main`.
 
 ## Set up
 
-Use macOS with Xcode 27.2 or newer (Swift 6.4). The package has no external
-Swift dependencies; the tests need JavaScriptCore and a working WebKit content
+Use macOS with Xcode 27.2 or newer (Swift 6.4). The only Swift dependency is
+[Swift-JSON](https://github.com/ThorFuchs/Swift-JSON); the tests need JavaScriptCore and a working WebKit content
 process.
 
 ```sh

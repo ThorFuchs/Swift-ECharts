@@ -19,8 +19,9 @@ EChartView(#"""
 """#)
 ```
 
-The package supports macOS 14, iOS 17, and visionOS 1 or later. It requires
-Swift 6.4 tools, SwiftUI, WebKit and JavaScriptCore. It isn't affiliated with
+The package supports macOS 15, iOS 18, and visionOS 2 or later. It requires
+Swift 6.4 tools, SwiftUI, WebKit and JavaScriptCore, and depends on
+[Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) for JSON validation. It isn't affiliated with
 the Apache Software Foundation.
 
 ## Topics
