@@ -1,0 +1,24 @@
+# Changelog
+
+## 0.1.0 (unreleased)
+
+First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
+shared with Swift-Mermaid and Swift-KaTeX.
+
+- `EChartsEngine` renders a JSON object of ECharts options to SVG in
+  JavaScriptCore, from any thread, with CoreText text measurement, a fixed
+  random seed and generated names scoped by an ID prefix, so output is
+  deterministic.
+- `EChartsRenderer` turns that SVG into `Artwork` with a vector PDF drawn by an
+  offscreen WebKit view, with `render(_:options:)`, `render(batch:)`,
+  `svg(_:options:)`, `cached(_:options:)`, `artworkKey(_:options:)`, an
+  `ArtworkStore`, `prewarm()` and `reset()`.
+- `EChartsOptions` with size, `EChartsTheme` (`default`, `dark`, `custom`),
+  font family, `lockTheme` and `idPrefix`.
+- JSON-only input: Swift validates the JSON with UTF-16 positions and rejects
+  external resources and links, so a chart can't run code or load anything.
+- `EChartsError` and `EChartsDiagnostic`.
+- `Artwork` with SVG, PDF, `png(scale:)`, `engineVersion` and `Codable`.
+- `EChartView` for SwiftUI and `.echartsRenderer(_:)`.
+- Bundles Apache ECharts 6.1.0 (npm `sha512-q0yaFPggC9FUdsWH4blavRWFmxdrIodbkoKNAjJudAI6CA9gNPxHtV2RcZNEepZVlk4yvBYkOkbk6HIVpIyHZA==`)
+  with ZRender 6.1.0 and tslib 2.3.0.

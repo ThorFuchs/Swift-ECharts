@@ -1,1 +1,126 @@
 # Swift-ECharts
+
+[![CI](https://github.com/ThorFuchs/Swift-ECharts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-ECharts/actions/workflows/ci.yml)
+[![Swift 6.4](https://img.shields.io/badge/Swift-6.4-orange.svg)](https://www.swift.org)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%2014%20%7C%20iOS%2017%20%7C%20visionOS%201-lightgrey.svg)](#requirements)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
+Charts for SwiftUI and document export, drawn by the bundled
+[Apache ECharts](https://echarts.apache.org) 6.1.0 entirely on the device:
+
+- **SVG from JavaScriptCore**, callable from any thread, with text measured by
+  CoreText so labels fit the fonts that draw them.
+- **Vector PDF and PNG artwork** drawn from that SVG by an offscreen WebKit view.
+- **A SwiftUI view** that follows light and dark mode.
+- **JSON-only input**: charts can't run code or load anything.
+- **Deterministic, content-keyed, `Codable` artwork** with a pluggable store.
+
+Swift-ECharts is an independent package for Apache ECharts™. It isn't
+affiliated with or endorsed by the Apache Software Foundation.
+
+## Installation
+
+Add `https://github.com/ThorFuchs/Swift-ECharts.git` in Xcode and select the
+`ECharts` library, or add it to a Swift package:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/ThorFuchs/Swift-ECharts.git", from: "0.1.0"),
+],
+targets: [
+    .target(name: "YourTarget", dependencies: [
+        .product(name: "ECharts", package: "Swift-ECharts"),
+    ]),
+]
+```
+
+## Usage
+
+A chart is a JSON object of [ECharts options](https://echarts.apache.org/en/option.html):
+
+```swift
+import ECharts
+
+EChartView(#"""
+{
+  "title": {"text": "Weekly sales"},
+  "xAxis": {"data": ["Mon", "Tue", "Wed", "Thu", "Fri"]},
+  "yAxis": {},
+  "series": [{"type": "bar", "data": [5, 20, 36, 10, 10]}]
+}
+"""#)
+
+// In an async, main-actor context:
+let options = EChartsOptions(width: 640, height: 360, theme: .dark)
+let artwork = try await EChartsRenderer.shared.render(source, options: options)
+artwork.svg            // SVG without HTML or external references
+artwork.pdf            // one-page vector PDF with a transparent background
+try artwork.png(scale: 2)
+
+// Anywhere, without WebKit:
+let svg = try EChartsEngine.shared.svg(source, options: options)
+```
+
+- **Themes.** `.default`, `.dark`, or `.custom(EChartsThemeColors(palette:background:text:axis:grid:))`.
+  `lockTheme` (default `true`) ignores the chart's top-level `color`,
+  `backgroundColor`, `darkMode` and `textStyle`, so the app's style applies.
+- **Diagnostics.** `EChartsError.parse` carries an `EChartsDiagnostic`; JSON
+  errors and rejected resources have a line, column and UTF-16 offset.
+- **Caching.** Artwork and rejected charts are cached by the exact source bytes
+  and options; pass an `ArtworkStore` to `EChartsRenderer(store:)` to keep
+  artwork across renderers and launches.
+- **Lifecycle.** Keep one renderer, call `prewarm()` early and `reset()` under
+  memory pressure. `render(batch:)` renders many charts in one turn.
+
+Functions can't be expressed in JSON, so use ECharts' string templates such as
+`"{b}: {c}"` for formatters. Maps need GeoJSON, which isn't bundled.
+
+## How it works
+
+1. Swift validates the JSON with exact positions and rejects external
+   resources (`http:`, `https:`, `data:`, `file:`, `image://`, `url(`, link keys).
+2. A long-lived JavaScriptCore context runs ECharts' server-side SVG renderer
+   with animation off, a fixed random seed and CoreText text measurement, and
+   renames generated names under the chart's ID prefix.
+3. A shared offscreen WebKit view shows that SVG and creates a vector PDF.
+
+Swift-ECharts follows the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
+shared with Swift-Mermaid and Swift-KaTeX.
+
+## Requirements
+
+- Swift 6.4 tools and Xcode 27.2 or newer.
+- macOS 14, iOS 17 or visionOS 1. CI runs the tests on macOS and the iOS
+  Simulator and builds for the visionOS Simulator.
+- SwiftUI, WebKit and JavaScriptCore; Linux and tvOS aren't supported.
+
+## Documentation
+
+The DocC reference and guides are published on the
+[Swift Package Index](https://swiftpackageindex.com/ThorFuchs/Swift-ECharts).
+Run `Scripts/build-docc.sh` to validate and build them locally.
+
+## Related projects
+
+| Package | Relationship |
+| --- | --- |
+| [Swift-Mermaid](https://github.com/ThorFuchs/Swift-Mermaid) | Mermaid diagrams for SwiftUI with the same design and contract. |
+| [Swift-KaTeX](https://github.com/ThorFuchs/Swift-KaTeX) | TeX mathematics for SwiftUI with the same design and contract. |
+| [Swift-MD](https://github.com/ThorFuchs/Swift-MD) | A Swift Markdown compiler with HTML and document export; a host can render `echarts` code blocks here. |
+| [Swift-Typst](https://github.com/ThorFuchs/Swift-Typst) | Embedded Typst for PDF generation, which can place this package's SVG, PDF or PNG artwork. |
+
+## Contributing and support
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, ask
+questions and report bugs as described in [SUPPORT.md](SUPPORT.md), and report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Everyone
+taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+Swift-ECharts is licensed under [Apache-2.0](LICENSE). The bundled Apache
+ECharts is Apache-2.0 licensed and includes ZRender (BSD-3-Clause), tslib
+(0BSD) and portions of d3 (BSD-3-Clause).
+[Licenses/THIRD-PARTY.md](Licenses/THIRD-PARTY.md) lists each with its licence
+text, and [NOTICE](NOTICE) reproduces Apache ECharts' notice. Apps that ship
+Swift-ECharts must reproduce these notices.

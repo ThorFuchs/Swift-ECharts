@@ -1,0 +1,57 @@
+# ``ECharts``
+
+Render Apache ECharts charts in SwiftUI or export them as SVG, vector PDF and PNG.
+
+## Overview
+
+Swift-ECharts bundles [Apache ECharts](https://echarts.apache.org) and runs it
+on the device without a network. A chart is a JSON object of ECharts options.
+JavaScriptCore turns it into SVG, from any thread, and an offscreen WebKit view
+draws that SVG to vector PDF. Display a chart with ``EChartView`` or use
+``EChartsRenderer`` to obtain ``Artwork`` for export.
+
+```swift
+import ECharts
+
+EChartView(#"""
+{"xAxis": {"data": ["Mon", "Tue", "Wed"]}, "yAxis": {},
+ "series": [{"type": "bar", "data": [5, 20, 36]}]}
+"""#)
+```
+
+The package supports macOS 14, iOS 17, and visionOS 1 or later. It requires
+Swift 6.4 tools, SwiftUI, WebKit and JavaScriptCore. It isn't affiliated with
+the Apache Software Foundation.
+
+## Topics
+
+### Guides
+
+- <doc:GettingStarted>
+- <doc:DisplayingCharts>
+- <doc:ChartOptions>
+- <doc:RenderingAndExport>
+- <doc:ErrorsAndCaching>
+- <doc:SecurityAndLimits>
+
+### Display and rendering
+
+- ``EChartView``
+- ``SwiftUICore/View/echartsRenderer(_:)``
+- ``EChartsRenderer``
+- ``EChartsEngine``
+- ``EChartsOptions``
+- ``EChartsTheme``
+- ``EChartsThemeColors``
+- ``Artwork``
+
+### Persisting artwork
+
+- ``ArtworkKey``
+- ``ArtworkStore``
+- ``MemoryArtworkStore``
+
+### Errors and diagnostics
+
+- ``EChartsError``
+- ``EChartsDiagnostic``

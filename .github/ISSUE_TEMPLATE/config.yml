@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/ThorFuchs/Swift-ECharts/security/advisories/new
+    about: Please keep security-sensitive details out of public issues.
+  - name: ECharts options and chart features
+    url: https://echarts.apache.org/en/option.html
+    about: Questions about ECharts' own options belong to the Apache ECharts project.
+  - name: Documentation
+    url: https://swiftpackageindex.com/ThorFuchs/Swift-ECharts
+    about: API reference and guides.
