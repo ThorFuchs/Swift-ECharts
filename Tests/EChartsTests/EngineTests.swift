@@ -41,13 +41,13 @@ import Testing
     }
 
     @Test func lockedThemeIgnoresTheChartsColors() throws {
-        let source = #"{"color": ["#ff0000"], "backgroundColor": "#00ff00", "xAxis": {"data": ["a", "b"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1, 2]}]}"#
+        let source = ##"{"color": ["#ff0000"], "backgroundColor": "#00ff00", "xAxis": {"data": ["a", "b"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1, 2]}]}"##
         let locked = try engine.svg(source)
         #expect(!locked.contains("#ff0000") && !locked.contains("#00ff00"))
         let unlocked = try engine.svg(source, options: EChartsOptions(lockTheme: false))
         #expect(unlocked.contains("#ff0000") && unlocked.contains("#00ff00"))
         // A series' own color applies even when locked.
-        let series = try engine.svg(#"{"xAxis": {"data": ["a"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1], "itemStyle": {"color": "#0000ff"}}]}"#)
+        let series = try engine.svg(##"{"xAxis": {"data": ["a"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1], "itemStyle": {"color": "#0000ff"}}]}"##)
         #expect(series.contains("#0000ff"))
     }
 
