@@ -177,9 +177,9 @@ public struct EChartsThemeColors: Hashable, Sendable, Codable {
         self.grid = grid
     }
 
-    /// Whether a color uses only characters of CSS colors.
+    /// Whether a color uses only characters of CSS colors and refers to nothing outside the chart.
     static func isSafeColor(_ value: String) -> Bool {
-        !value.isEmpty && value.count <= 100 && value.unicodeScalars.allSatisfy { s in
+        !value.isEmpty && value.count <= 100 && !ChartSource.isExternalReference(value) && value.unicodeScalars.allSatisfy { s in
             s.isASCII && (CharacterSet.alphanumerics.contains(s) || " #(),.%+-/".unicodeScalars.contains(s))
         }
     }

@@ -14,6 +14,13 @@ that refers to an external resource (`http:`, `https:`, `data:`, `file:`,
 so a chart never loads anything and its SVG contains no external references.
 Strings that only mention a URL in the middle of a title are text and are allowed.
 
+## Output
+
+The package writes the SVG itself from ECharts' drawing tree, because ECharts'
+own SVG writer doesn't escape attribute values. Every attribute value and text
+is escaped, event-handler attributes are never written, and the style sheet
+can't end its element early, so no string in a chart can add markup to the SVG.
+
 ## Engines
 
 JavaScriptCore runs the bundled ECharts with no DOM, no network and no file

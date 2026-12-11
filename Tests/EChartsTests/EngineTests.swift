@@ -61,11 +61,21 @@ import Testing
         #expect(!dark.contains("#100c2a") && !dark.lowercased().contains("rgb(16,12,42)"), "dark charts keep a transparent background")
     }
 
+    @Test func chartStringsCantAddMarkup() throws {
+        let source = ##"{"title": {"text": "a<b>&\"c", "textStyle": {"fontFamily": "x\" onload=\"alert(1)"}}, "xAxis": {"data": ["a\"b"]}, "yAxis": {}, "series": [{"type": "bar", "name": "q\"<", "data": [1], "itemStyle": {"color": "blue\" onmouseover=\"z"}}]}"##
+        let svg = try engine.svg(source, options: EChartsOptions(lockTheme: false))
+        #expect(XMLParser(data: Data(svg.utf8)).parse(), "well-formed SVG")
+        #expect(svg.range(of: #"\son[a-z]+=""#, options: .regularExpression) == nil, "no event-handler attributes")
+        #expect(svg.contains("a&lt;b&gt;&amp;&quot;c"))
+    }
+
     @Test func fontFamilyAndCoreTextMeasurementShapeTheLayout() throws {
         #expect(TextMeasurer.width(of: "WWWW", font: "16px sans-serif") > TextMeasurer.width(of: "iiii", font: "16px sans-serif"))
         let small = TextMeasurer.width(of: "Weekly sales", font: "12px sans-serif")
-        let large = TextMeasurer.width(of: "Weekly sales", font: "bold 24px sans-serif")
-        #expect(large > 2 * small)
+        let large = TextMeasurer.width(of: "Weekly sales", font: "24px sans-serif")
+        let bold = TextMeasurer.width(of: "Weekly sales", font: "bold 24px sans-serif")
+        // The system font tracks tighter at display sizes, so twice the size is less than twice the width.
+        #expect(large > 1.5 * small && bold > large)
         #expect(TextMeasurer.width(of: "", font: "12px sans-serif") == 0)
         let parsed = TextMeasurer.parse(#"italic bold 18px "Helvetica Neue", Arial"#)
         #expect(parsed.size == 18 && parsed.bold && parsed.italic && parsed.family == "Helvetica Neue")

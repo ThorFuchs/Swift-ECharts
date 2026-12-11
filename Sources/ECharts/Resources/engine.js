@@ -76,6 +76,33 @@ function canonicalize(svg, prefix) {
   return renamed.replace(/^<svg /, '<svg id="' + prefix + '" ');
 }
 
+// zrender's SVG serializer writes attribute values unescaped, so a chart string such as a color or font family
+// could close the attribute and add its own. Serialize zrender's virtual nodes here instead: every attribute
+// value and text is escaped, only plain attribute names that aren't event handlers are written, and style
+// text can't close its element. Clean charts give the same bytes as renderToSVGString.
+const XML_ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+function escapeXML(value) { return String(value).replace(/[&<>"']/g, function (c) { return XML_ESCAPES[c]; }); }
+const ATTRIBUTE_NAME = /^(?!on)[A-Za-z_][-A-Za-z0-9_:.]*$/i;
+// zrender writes CSS as CDATA. Keep the section from ending early, in XML or in an HTML page.
+function styleText(text) {
+  const cdata = /^<!\[CDATA\[([\s\S]*)\]\]>$/.exec(text);
+  if (!cdata) { return escapeXML(text); }
+  return '<![CDATA[' + cdata[1].replace(/\]\]>/g, ']]\\3E ').replace(/<\//g, '<\\/') + ']]>';
+}
+function serialize(node) {
+  const parts = [];
+  const attrs = node.attrs || {};
+  for (const name in attrs) {
+    const value = attrs[name];
+    if (value === false || !ATTRIBUTE_NAME.test(name)) { continue; }
+    parts.push(value === true || value == null ? name : name + '="' + escapeXML(value) + '"');
+  }
+  const text = node.text == null ? '' : String(node.text);
+  const body = node.tag === 'style' ? styleText(text) : escapeXML(text);
+  const children = node.children ? '\n' + node.children.map(serialize).join('\n') + '\n' : '';
+  return '<' + node.tag + ' ' + parts.join(' ') + '>' + body + children + '</' + node.tag + '>';
+}
+
 function failure(message) { return { error: String(message) }; }
 
 // options: { width, height, theme: 'default' | 'dark' | 'custom', colors, fontFamily, lockTheme, idPrefix }
@@ -118,7 +145,8 @@ globalThis.echartsSVG = function (source, options) {
       const types = series.map(function (s) { return s && s.type; }).filter(Boolean);
       return failure('Unknown or unsupported series type in ' + JSON.stringify(types));
     }
-    svg = chart.renderToSVGString();
+    // The same settings as renderToSVGString.
+    svg = serialize(chart.getZr().painter.renderToVNode({ animation: true, emphasis: true, willUpdate: false, compress: true, useViewBox: true }));
   } catch (e) {
     return failure('ECharts could not build the chart: ' + (e && e.message ? e.message : e));
   } finally {
