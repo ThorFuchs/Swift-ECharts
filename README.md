@@ -87,6 +87,21 @@ Functions can't be expressed in JSON, so use ECharts' string templates such as
 Swift-ECharts follows the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid and Swift-KaTeX.
 
+## Performance
+
+Release build on the GitHub Actions `xcode-27` macOS runner (Xcode 27.2), measured
+by `SWIFT_ECHARTS_BENCHMARK=1 swift test -c release --filter RenderBenchmark`
+(CI run of 2026-12-11; absolute times vary with hardware and load):
+
+| Step | Time |
+| --- | --- |
+| First SVG (JavaScriptCore context, ECharts evaluation, bar chart) | 154 ms |
+| Warm SVG of 12 chart types | 119 ms in total |
+| First artwork (JavaScriptCore, WebKit start, PDF) | 1,495 ms |
+| `prewarm()` | 117 ms |
+| Warm artwork of 12 chart types | 227 ms in total |
+| Warm batch of 12 charts | 127 ms |
+
 ## Requirements
 
 - Swift 6.4 tools and Xcode 27.2 or newer.
