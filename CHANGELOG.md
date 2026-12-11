@@ -19,6 +19,9 @@ shared with Swift-Mermaid and Swift-KaTeX.
   parses the chart as strict JSON with finite limits and rejects duplicate
   keys; the package then rejects external resources and links, so a chart
   can't run code or load anything. Errors carry UTF-16 positions.
+- The SVG is serialized from ECharts' drawing tree with every attribute value
+  and text escaped, so no chart string can add attributes or elements; ECharts'
+  own writer leaves attribute values unescaped.
 - `EChartsError` and `EChartsDiagnostic`.
 - `Artwork` with SVG, PDF, `png(scale:)`, `engineVersion` and `Codable`.
 - `EChartView` for SwiftUI and `.echartsRenderer(_:)`.
