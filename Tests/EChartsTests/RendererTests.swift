@@ -24,6 +24,17 @@ extension WebKitTestSuite {
         #expect(artwork.engineVersion == EChartsRenderer.engineVersion)
     }
 
+    #if canImport(VectorKit)
+    @Test func pdfComesFromVectorKitOffTheMainActor() async throws {
+        #expect(ArtworkKey.currentRevision == 2 && EChartsRenderer.engineVersion.hasSuffix(".2"))
+        let artwork = try await EChartsRenderer().render(Samples.pie, options: EChartsOptions(width: 321, height: 123))
+        let page = try #require(PDFDocument(data: artwork.pdf)?.page(at: 0))
+        let box = page.bounds(for: .mediaBox)
+        #expect(abs(box.width - 321) < 0.01 && abs(box.height - 123) < 0.01, "VectorKit gives the exact size")
+        #expect(page.string?.contains("Search") == true)
+    }
+    #endif
+
     @Test func everySampleRenders() async throws {
         let renderer = EChartsRenderer()
         let results = try await renderer.render(batch: Samples.all.map { EChartsRenderer.Request($0.1) })

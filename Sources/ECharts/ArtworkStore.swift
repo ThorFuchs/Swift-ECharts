@@ -12,7 +12,13 @@ import Foundation
 public struct ArtworkKey: Hashable, Codable, Sendable {
     /// The renderer's output revision. It changes when artwork for the same
     /// inputs changes, so entries from an older version of the package miss.
-    public static let currentRevision = 1
+    public static let currentRevision: Int = {
+        #if canImport(VectorKit)
+        2  // PDF from Swift-VectorKit
+        #else
+        1
+        #endif
+    }()
 
     /// The SHA-256 of the source's UTF-8 bytes, as lowercase hexadecimal.
     public let sourceSHA256: String

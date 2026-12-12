@@ -41,7 +41,7 @@ returns the ``ArtworkKey`` it uses; its ``ArtworkKey/digest`` suits a file name.
 
 ## Keep one renderer
 
-Creating the JavaScriptCore context, evaluating ECharts and starting WebKit
-take much longer than rendering a chart. Keep one long-lived renderer, call
+Creating the JavaScriptCore context, evaluating ECharts and loading fonts (or,
+on visionOS, starting WebKit) take much longer than rendering a chart. Keep one long-lived renderer, call
 ``EChartsRenderer/prewarm()`` early, and ``EChartsRenderer/reset()`` under
 memory pressure; reset keeps the store and the JavaScriptCore engine.
