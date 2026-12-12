@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- On macOS and iOS, the PDF of `Artwork` comes from
+  [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0 instead
+  of WebKit: drawn off the main actor, with searchable text, and without
+  starting a web view. visionOS keeps the WebKit path, because VectorKit's Rust
+  bridge isn't built for it. `ArtworkKey.currentRevision` is 2 on macOS and iOS,
+  so stored artwork from 0.1.0 is drawn again.
+
 ## 0.1.0 (2026-12-11)
 
 First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)

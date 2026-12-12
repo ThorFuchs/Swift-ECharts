@@ -10,7 +10,8 @@ Charts for SwiftUI and document export, drawn by the bundled
 
 - **SVG from JavaScriptCore**, callable from any thread, with text measured by
   CoreText so labels fit the fonts that draw them.
-- **Vector PDF and PNG artwork** drawn from that SVG by an offscreen WebKit view.
+- **Vector PDF and PNG artwork** drawn from that SVG by Swift-VectorKit on macOS and iOS,
+  and by an offscreen WebKit view on visionOS.
 - **A SwiftUI view** that follows light and dark mode.
 - **JSON-only input**: charts can't run code or load anything.
 - **Deterministic, content-keyed, `Codable` artwork** with a pluggable store.
@@ -82,7 +83,9 @@ Functions can't be expressed in JSON, so use ECharts' string templates such as
 2. A long-lived JavaScriptCore context runs ECharts' server-side SVG renderer
    with animation off, a fixed random seed and CoreText text measurement, and
    renames generated names under the chart's ID prefix.
-3. A shared offscreen WebKit view shows that SVG and creates a vector PDF.
+3. [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) draws that SVG to a
+   vector PDF off the main actor on macOS and iOS; on visionOS, a shared
+   offscreen WebKit view does.
 
 Swift-ECharts follows the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid and Swift-KaTeX.
@@ -91,7 +94,8 @@ shared with Swift-Mermaid and Swift-KaTeX.
 
 Release build on the GitHub Actions `xcode-27` macOS runner (Xcode 27.2), measured
 by `SWIFT_ECHARTS_BENCHMARK=1 swift test -c release --filter RenderBenchmark`
-(CI run of 2026-12-11; absolute times vary with hardware and load):
+(CI run of 2026-12-11, with the WebKit PDF path of 0.1.0; absolute times vary
+with hardware and load):
 
 | Step | Time |
 | --- | --- |

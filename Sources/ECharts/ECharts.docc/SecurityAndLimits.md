@@ -25,7 +25,8 @@ can't end its element early, so no string in a chart can add markup to the SVG.
 
 JavaScriptCore runs the bundled ECharts with no DOM, no network and no file
 access; the only host function it receives measures text with CoreText.
-WebKit only draws the finished SVG. Its page loads bundled resources under a
+Swift-VectorKit, on macOS and iOS, draws the finished SVG to PDF without a
+DTD, network or file access. On visionOS, WebKit draws it instead; its page loads bundled resources under a
 restrictive Content Security Policy, a content rule blocks HTTP and HTTPS, and
 navigation away from the page is rejected.
 

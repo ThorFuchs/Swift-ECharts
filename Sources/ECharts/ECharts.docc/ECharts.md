@@ -6,8 +6,8 @@ Render Apache ECharts charts in SwiftUI or export them as SVG, vector PDF and PN
 
 Swift-ECharts bundles [Apache ECharts](https://echarts.apache.org) and runs it
 on the device without a network. A chart is a JSON object of ECharts options.
-JavaScriptCore turns it into SVG, from any thread, and an offscreen WebKit view
-draws that SVG to vector PDF. Display a chart with ``EChartView`` or use
+JavaScriptCore turns it into SVG, from any thread. Swift-VectorKit draws that
+SVG to vector PDF on macOS and iOS, and an offscreen WebKit view on visionOS. Display a chart with ``EChartView`` or use
 ``EChartsRenderer`` to obtain ``Artwork`` for export.
 
 ```swift
