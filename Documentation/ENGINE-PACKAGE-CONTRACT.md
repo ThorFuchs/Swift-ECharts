@@ -2,9 +2,9 @@
 
 Swift-Mermaid, Swift-KaTeX and Swift-ECharts wrap a JavaScript rendering
 engine in a Swift package with the same architecture, API shape, output formats
-and project setup. This document is the contract both follow, and the checklist for
-wrapping another engine. It is identical in both repositories; change it in
-both together.
+and project setup. This document is the contract they all follow, and the
+checklist for wrapping another engine. It is identical in every engine
+package's repository; change it in all of them together.
 
 ## Architecture
 
@@ -14,7 +14,7 @@ offline, in the host that the engine needs:
 | Host | Use when the engine | Isolation | Example |
 | --- | --- | --- | --- |
 | WebKit (`WKWebView`, offscreen) | needs the DOM, layout, fonts or text measurement | main actor; JavaScript runs in WebKit's separate WebContent process | Mermaid, KaTeX artwork |
-| JavaScriptCore (`JSContext`) | produces strings without a DOM | any thread, behind a lock | KaTeX HTML and MathML, ECharts SVG |
+| JavaScriptCore (`JSContext` or its C API) | produces strings without a DOM | any thread, behind a lock | KaTeX HTML and MathML, ECharts SVG |
 | WebAssembly in WebKit | is written in C, Rust or Go | as WebKit | Graphviz, D2, Pikchr |
 
 Artwork always comes from WebKit, which draws vector PDF. String outputs that
@@ -35,6 +35,15 @@ then the same string that the nonisolated `svg(_:options:)` returns.
   from any thread, and never touches the network or the file system.
 - One long-lived context per engine object, created on first use and guarded
   by a lock.
+- A package may also build its JavaScriptCore engine on Linux, where the
+  system's `libjavascriptcoregtk-4.1` provides the same C API as Apple's
+  framework. On Linux it builds only the platform-independent part: the
+  engine, the options, `ArtworkKey` and the error types. `Package.swift`
+  leaves the Apple-only files out there and links the library through a
+  system-library target; `WebRenderHost.swift` stays unchanged. Keys use a
+  SHA-256 implemented in the package instead of CryptoKit, with identical
+  digests on every platform. Artwork and SwiftUI remain Apple-only. Swift-KaTeX
+  does this for HTML and MathML.
 
 ## Shared WebKit host
 
@@ -218,7 +227,8 @@ or HTML-to-SVG conversion.
 - CI: macOS debug and release tests, the benchmark, DocC with every public
   symbol documented and the guide examples type-checked, the example gallery,
   iOS Simulator tests and a visionOS build; a Linux job checks scripts and
-  manifests.
+  manifests, and a package that builds on Linux also builds and tests the
+  package there.
 - DocC: getting started, display, rendering and export, errors and caching,
   security and limits, and syntax guides for the engine's language.
 
