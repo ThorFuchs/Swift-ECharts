@@ -14,8 +14,14 @@ GUIDES = ("GettingStarted", "DisplayingCharts", "RenderingAndExport", "ErrorsAnd
 
 
 def main():
-    if len(sys.argv) != 2:
-        raise SystemExit("usage: check-docc-examples.py <swift-module-directory>")
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("usage: check-docc-examples.py <swift-module-directory> [<scratch-directory>]")
+    # Binary dependencies, such as Swift-VectorKit's C bridge, are imported through
+    # their XCFrameworks' module maps, which aren't in the module directory.
+    module_maps = []
+    if len(sys.argv) == 3:
+        for path in sorted(pathlib.Path(sys.argv[2]).glob("artifacts/**/*.xcframework/macos-*/**/module.modulemap")):
+            module_maps += ["-Xcc", f"-fmodule-map-file={path}"]
     with tempfile.TemporaryDirectory(prefix="swift-echarts-examples-") as directory:
         for guide in GUIDES:
             text = (CATALOG / f"{guide}.md").read_text(encoding="utf-8")
@@ -27,7 +33,7 @@ def main():
             source.write_text(complete[0] + "\n", encoding="utf-8")
             subprocess.run(
                 ["xcrun", "swiftc", "-typecheck", "-module-cache-path", directory,
-                 "-I", sys.argv[1], str(source)],
+                 "-I", sys.argv[1], *module_maps, str(source)],
                 check=True,
             )
             print(f"Type-checked {guide}.md", flush=True)
