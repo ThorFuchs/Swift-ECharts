@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- An example catalogue in `Examples/Catalog`: 78 original charts, a simple, an
+  advanced and a showcase example for each of 26 chart types, with a
+  `catalog.json` manifest that Swift-Diagram-Gallery copies. `CatalogTests`
+  checks the manifest and renders every example to SVG in both themes and to
+  PDF artwork.
+
 ## 0.2.0 (2026-12-13)
 
 - On macOS and iOS, the PDF of `Artwork` comes from

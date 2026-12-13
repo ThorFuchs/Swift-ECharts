@@ -76,6 +76,15 @@ let svg = try EChartsEngine.shared.svg(source, options: options)
 Functions can't be expressed in JSON, so use ECharts' string templates such as
 `"{b}: {c}"` for formatters. Maps need GeoJSON, which isn't bundled.
 
+## Examples
+
+[`Examples/Catalog`](Examples/Catalog) holds the official example catalogue:
+26 chart types, from line and bar charts to chord diagrams and the matrix
+coordinate system, each with a simple, an advanced and a showcase example, and
+a `catalog.json` manifest that describes them. The tests render every example,
+and [Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery)
+copies the catalogue into its app.
+
 ## How it works
 
 1. Swift validates the JSON with exact positions and rejects external
