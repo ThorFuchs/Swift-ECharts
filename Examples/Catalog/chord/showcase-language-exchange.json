@@ -1,4 +1,13 @@
 {
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
   "title": {
     "text": "A language exchange evening",
     "subtext": "Conversations between learners, by language pair",
@@ -23,15 +32,6 @@
         "56%"
       ],
       "padAngle": 3,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B",
-        "#8B5CF6",
-        "#0EA5E9",
-        "#E11D48"
-      ],
       "itemStyle": {
         "borderRadius": 4,
         "borderWidth": 0

@@ -78,7 +78,7 @@ enum Catalog {
             let source = try Catalog.source(example)
             do { try ChartSource.validate(source) } catch { Issue.record("\(example.file): \(error)") }
             let object = try #require(JSONSerialization.jsonObject(with: Data(source.utf8)) as? [String: Any])
-            for key in ["color", "backgroundColor", "darkMode", "textStyle"] {
+            for key in ["backgroundColor", "darkMode", "textStyle"] {
                 #expect(object[key] == nil, "\(example.file) sets top-level \(key), which the locked theme ignores")
             }
         }

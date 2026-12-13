@@ -1,4 +1,13 @@
 {
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
   "title": {
     "text": "Reading minutes by genre",
     "subtext": "Readers of a reading app, thousands of minutes",
@@ -137,7 +146,6 @@
       "stack": "all",
       "smooth": true,
       "symbol": "none",
-      "color": "#4F46E5",
       "lineStyle": {
         "width": 1.5
       },
@@ -151,7 +159,6 @@
       "stack": "all",
       "smooth": true,
       "symbol": "none",
-      "color": "#0D9488",
       "lineStyle": {
         "width": 1.5
       },
@@ -165,7 +172,6 @@
       "stack": "all",
       "smooth": true,
       "symbol": "none",
-      "color": "#F97362",
       "lineStyle": {
         "width": 1.5
       },
@@ -179,7 +185,6 @@
       "stack": "all",
       "smooth": true,
       "symbol": "none",
-      "color": "#F59E0B",
       "lineStyle": {
         "width": 1.5
       },
@@ -193,7 +198,6 @@
       "stack": "all",
       "smooth": true,
       "symbol": "none",
-      "color": "#8B5CF6",
       "lineStyle": {
         "width": 1.5
       },
@@ -240,15 +244,6 @@
       "center": [
         "78%",
         "35%"
-      ],
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B",
-        "#8B5CF6",
-        "#0EA5E9",
-        "#E11D48"
       ],
       "padAngle": 2,
       "percentPrecision": 0,

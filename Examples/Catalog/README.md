@@ -76,11 +76,12 @@ Each file is one JSON object of ECharts options that renders on its own:
 
 - **JSON only.** No functions; use string templates such as `"{b}: {c}"` for
   formatters. No URLs, `image://` or `data:` strings, and no `link` or
-  `sublink` keys anywhere: the package rejects them (this includes
-  `axisPointer.link`).
-- **Colours on the series.** The package's default `lockTheme` ignores the
-  top-level `color`, `backgroundColor`, `darkMode` and `textStyle`, so put a
-  palette on a series (`"color": [...]`), on `itemStyle`, or on a visual map.
+  `sublink` keys: the package rejects them. The one exception is
+  `axisPointer.link`, which links axis pointers across grids.
+- **Colours.** The package's default `lockTheme` ignores the top-level
+  `backgroundColor`, `darkMode` and `textStyle`, so leave the background, text
+  and axes to the theme. A top-level `color` palette applies; so do colours on
+  a series, on `itemStyle` and on a visual map.
 - **Dark mode.** Leave text colours to the theme, or put light text on a
   coloured fill of its own. Use neutral greys with transparency, such as
   `rgba(128, 128, 128, 0.25)`, for tracks, grids and borders.

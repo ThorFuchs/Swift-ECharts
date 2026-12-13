@@ -1,4 +1,10 @@
 {
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B"
+  ],
   "title": {
     "text": "Recycling mix by district and season",
     "subtext": "Share of collected tonnes",
@@ -73,12 +79,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -116,12 +116,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -159,12 +153,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -202,12 +190,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -245,12 +227,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -288,12 +264,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -331,12 +301,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -374,12 +338,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -417,12 +375,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -460,12 +412,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -503,12 +449,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },
@@ -546,12 +486,6 @@
         "86%"
       ],
       "padAngle": 2,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B"
-      ],
       "itemStyle": {
         "borderRadius": 3
       },

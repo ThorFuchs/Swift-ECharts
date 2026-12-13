@@ -1,4 +1,13 @@
 {
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
   "title": {
     "text": "{n|8.4}{u| MWh}\n{s|per year}",
     "left": "center",
@@ -31,15 +40,6 @@
       ],
       "padAngle": 3,
       "percentPrecision": 0,
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B",
-        "#8B5CF6",
-        "#0EA5E9",
-        "#E11D48"
-      ],
       "itemStyle": {
         "borderRadius": 8
       },

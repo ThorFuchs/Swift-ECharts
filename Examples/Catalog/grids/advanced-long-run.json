@@ -7,6 +7,13 @@
   "tooltip": {
     "trigger": "axis"
   },
+  "axisPointer": {
+    "link": [
+      {
+        "xAxisIndex": "all"
+      }
+    ]
+  },
   "legend": {
     "top": 8,
     "right": 16

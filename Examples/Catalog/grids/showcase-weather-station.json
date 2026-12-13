@@ -46,6 +46,13 @@
   "tooltip": {
     "trigger": "axis"
   },
+  "axisPointer": {
+    "link": [
+      {
+        "xAxisIndex": "all"
+      }
+    ]
+  },
   "grid": [
     {
       "left": "8%",

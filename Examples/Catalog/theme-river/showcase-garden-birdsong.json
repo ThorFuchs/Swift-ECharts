@@ -1,4 +1,13 @@
 {
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
   "title": {
     "text": "Birdsong in a garden",
     "subtext": "Songs recorded per morning, March to June",
@@ -49,15 +58,6 @@
       "boundaryGap": [
         "6%",
         "6%"
-      ],
-      "color": [
-        "#4F46E5",
-        "#0D9488",
-        "#F97362",
-        "#F59E0B",
-        "#8B5CF6",
-        "#0EA5E9",
-        "#E11D48"
       ],
       "itemStyle": {
         "borderColor": "rgba(255, 255, 255, 0.35)",

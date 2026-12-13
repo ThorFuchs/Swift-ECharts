@@ -1,4 +1,11 @@
 {
+  "color": [
+    "#0D9488",
+    "#F59E0B",
+    "#F97362",
+    "#8B5CF6",
+    "#4F46E5"
+  ],
   "title": {
     "text": "{t|Tea}\n{s|flavour wheel}",
     "left": "center",
@@ -26,13 +33,6 @@
         "88%"
       ],
       "sort": "none",
-      "color": [
-        "#0D9488",
-        "#F59E0B",
-        "#F97362",
-        "#8B5CF6",
-        "#4F46E5"
-      ],
       "itemStyle": {
         "borderRadius": 6,
         "borderWidth": 2,
