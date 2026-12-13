@@ -1,0 +1,371 @@
+{
+  "title": [
+    {
+      "text": "Weather station at a glance",
+      "subtext": "Monthly means, Ravensholm ridge",
+      "left": 24,
+      "top": 12
+    },
+    {
+      "text": "Temperature (°C)",
+      "left": "8%",
+      "top": "15%",
+      "textStyle": {
+        "fontSize": 13,
+        "color": "#F97362"
+      }
+    },
+    {
+      "text": "Rainfall (mm)",
+      "left": "58%",
+      "top": "15%",
+      "textStyle": {
+        "fontSize": 13,
+        "color": "#0EA5E9"
+      }
+    },
+    {
+      "text": "Wind (km/h)",
+      "left": "8%",
+      "top": "61%",
+      "textStyle": {
+        "fontSize": 13,
+        "color": "#0D9488"
+      }
+    },
+    {
+      "text": "Sunshine (h)",
+      "left": "58%",
+      "top": "61%",
+      "textStyle": {
+        "fontSize": 13,
+        "color": "#F59E0B"
+      }
+    }
+  ],
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "grid": [
+    {
+      "left": "8%",
+      "top": "21%",
+      "width": "38%",
+      "height": "25%"
+    },
+    {
+      "left": "58%",
+      "top": "21%",
+      "width": "38%",
+      "height": "25%"
+    },
+    {
+      "left": "8%",
+      "top": "67%",
+      "width": "38%",
+      "height": "25%"
+    },
+    {
+      "left": "58%",
+      "top": "67%",
+      "width": "38%",
+      "height": "25%"
+    }
+  ],
+  "xAxis": [
+    {
+      "type": "category",
+      "gridIndex": 0,
+      "data": [
+        "J",
+        "F",
+        "M",
+        "A",
+        "M",
+        "J",
+        "J",
+        "A",
+        "S",
+        "O",
+        "N",
+        "D"
+      ],
+      "boundaryGap": false,
+      "axisTick": {
+        "show": false
+      }
+    },
+    {
+      "type": "category",
+      "gridIndex": 1,
+      "data": [
+        "J",
+        "F",
+        "M",
+        "A",
+        "M",
+        "J",
+        "J",
+        "A",
+        "S",
+        "O",
+        "N",
+        "D"
+      ],
+      "boundaryGap": true,
+      "axisTick": {
+        "show": false
+      }
+    },
+    {
+      "type": "category",
+      "gridIndex": 2,
+      "data": [
+        "J",
+        "F",
+        "M",
+        "A",
+        "M",
+        "J",
+        "J",
+        "A",
+        "S",
+        "O",
+        "N",
+        "D"
+      ],
+      "boundaryGap": false,
+      "axisTick": {
+        "show": false
+      }
+    },
+    {
+      "type": "category",
+      "gridIndex": 3,
+      "data": [
+        "J",
+        "F",
+        "M",
+        "A",
+        "M",
+        "J",
+        "J",
+        "A",
+        "S",
+        "O",
+        "N",
+        "D"
+      ],
+      "boundaryGap": false,
+      "axisTick": {
+        "show": false
+      }
+    }
+  ],
+  "yAxis": [
+    {
+      "type": "value",
+      "gridIndex": 0,
+      "splitNumber": 3,
+      "splitLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      }
+    },
+    {
+      "type": "value",
+      "gridIndex": 1,
+      "splitNumber": 3,
+      "splitLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      }
+    },
+    {
+      "type": "value",
+      "gridIndex": 2,
+      "splitNumber": 3,
+      "splitLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      }
+    },
+    {
+      "type": "value",
+      "gridIndex": 3,
+      "splitNumber": 3,
+      "splitLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      }
+    }
+  ],
+  "series": [
+    {
+      "name": "Temperature",
+      "type": "line",
+      "xAxisIndex": 0,
+      "yAxisIndex": 0,
+      "data": [
+        2,
+        3,
+        7,
+        11,
+        15,
+        18,
+        21,
+        20,
+        16,
+        11,
+        6,
+        3
+      ],
+      "color": "#F97362",
+      "smooth": true,
+      "symbol": "none",
+      "lineStyle": {
+        "width": 2.5
+      },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(249, 115, 98, 0.45)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(249, 115, 98, 0.02)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rainfall",
+      "type": "bar",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1,
+      "data": [
+        78,
+        61,
+        55,
+        49,
+        52,
+        46,
+        38,
+        51,
+        63,
+        82,
+        91,
+        85
+      ],
+      "color": "#0EA5E9",
+      "barWidth": "55%",
+      "itemStyle": {
+        "borderRadius": [
+          3,
+          3,
+          0,
+          0
+        ],
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "#0EA5E9"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(14, 165, 233, 0.35)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Wind",
+      "type": "scatter",
+      "xAxisIndex": 2,
+      "yAxisIndex": 2,
+      "data": [
+        24,
+        22,
+        20,
+        17,
+        14,
+        12,
+        11,
+        12,
+        15,
+        19,
+        22,
+        25
+      ],
+      "color": "#0D9488",
+      "symbolSize": 9,
+      "itemStyle": {
+        "opacity": 0.85
+      }
+    },
+    {
+      "name": "Sunshine",
+      "type": "line",
+      "xAxisIndex": 3,
+      "yAxisIndex": 3,
+      "data": [
+        1.8,
+        2.9,
+        4.2,
+        5.8,
+        7.1,
+        7.8,
+        8.2,
+        7.4,
+        5.6,
+        3.7,
+        2.1,
+        1.5
+      ],
+      "color": "#F59E0B",
+      "smooth": true,
+      "symbol": "none",
+      "lineStyle": {
+        "width": 2.5
+      },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(245, 158, 11, 0.45)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(245, 158, 11, 0.02)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

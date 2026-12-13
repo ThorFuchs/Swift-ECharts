@@ -1,0 +1,65 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Tram line 4"
+  },
+  "series": [
+    {
+      "type": "graph",
+      "layout": "none",
+      "symbolSize": 26,
+      "label": {
+        "show": true,
+        "position": "bottom"
+      },
+      "lineStyle": {
+        "width": 3
+      },
+      "data": [
+        {
+          "name": "Depot",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "name": "Market",
+          "x": 100,
+          "y": 30
+        },
+        {
+          "name": "Library",
+          "x": 200,
+          "y": 0
+        },
+        {
+          "name": "Harbour",
+          "x": 300,
+          "y": 40
+        },
+        {
+          "name": "Park",
+          "x": 200,
+          "y": 90
+        }
+      ],
+      "links": [
+        {
+          "source": "Depot",
+          "target": "Market"
+        },
+        {
+          "source": "Market",
+          "target": "Library"
+        },
+        {
+          "source": "Library",
+          "target": "Harbour"
+        },
+        {
+          "source": "Market",
+          "target": "Park"
+        }
+      ]
+    }
+  ]
+}

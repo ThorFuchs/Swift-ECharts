@@ -1,0 +1,66 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Seed swaps between gardens"
+  },
+  "legend": {
+    "bottom": 8
+  },
+  "series": [
+    {
+      "type": "chord",
+      "radius": [
+        "62%",
+        "70%"
+      ],
+      "center": [
+        "50%",
+        "52%"
+      ],
+      "label": {
+        "show": true
+      },
+      "data": [
+        {
+          "name": "North"
+        },
+        {
+          "name": "East"
+        },
+        {
+          "name": "South"
+        },
+        {
+          "name": "West"
+        }
+      ],
+      "links": [
+        {
+          "source": "North",
+          "target": "East",
+          "value": 12
+        },
+        {
+          "source": "East",
+          "target": "South",
+          "value": 7
+        },
+        {
+          "source": "South",
+          "target": "West",
+          "value": 10
+        },
+        {
+          "source": "West",
+          "target": "North",
+          "value": 5
+        },
+        {
+          "source": "North",
+          "target": "South",
+          "value": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "title": {
+    "left": 16,
+    "text": "A library collection",
+    "subtext": "Thousands of items by section and shelf"
+  },
+  "series": [
+    {
+      "type": "sunburst",
+      "center": [
+        "50%",
+        "56%"
+      ],
+      "radius": [
+        0,
+        "86%"
+      ],
+      "sort": "none",
+      "emphasis": {
+        "focus": "ancestor"
+      },
+      "itemStyle": {
+        "borderWidth": 2,
+        "borderColor": "rgba(128, 128, 128, 0.25)"
+      },
+      "levels": [
+        {},
+        {
+          "r0": "0%",
+          "r": "28%",
+          "label": {
+            "rotate": "tangential"
+          }
+        },
+        {
+          "r0": "28%",
+          "r": "62%",
+          "label": {
+            "align": "right"
+          }
+        },
+        {
+          "r0": "62%",
+          "r": "68%",
+          "label": {
+            "position": "outside",
+            "padding": 3,
+            "silent": false,
+            "fontSize": 10
+          },
+          "itemStyle": {
+            "borderWidth": 3
+          }
+        }
+      ],
+      "data": [
+        {
+          "name": "Fiction",
+          "children": [
+            {
+              "name": "Novels",
+              "children": [
+                {
+                  "name": "Crime",
+                  "value": 14
+                },
+                {
+                  "name": "Romance",
+                  "value": 9
+                },
+                {
+                  "name": "Sci-fi",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "name": "Short stories",
+              "children": [
+                {
+                  "name": "Anthologies",
+                  "value": 4
+                },
+                {
+                  "name": "Collections",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Non-fiction",
+          "children": [
+            {
+              "name": "Science",
+              "children": [
+                {
+                  "name": "Nature",
+                  "value": 6
+                },
+                {
+                  "name": "Space",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "name": "History",
+              "children": [
+                {
+                  "name": "Local",
+                  "value": 5
+                },
+                {
+                  "name": "World",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "name": "Cooking",
+              "children": [
+                {
+                  "name": "Baking",
+                  "value": 3
+                },
+                {
+                  "name": "Vegetables",
+                  "value": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Children",
+          "children": [
+            {
+              "name": "Picture books",
+              "children": [
+                {
+                  "name": "Animals",
+                  "value": 6
+                },
+                {
+                  "name": "Bedtime",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "name": "First readers",
+              "children": [
+                {
+                  "name": "Phonics",
+                  "value": 3
+                },
+                {
+                  "name": "Series",
+                  "value": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

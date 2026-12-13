@@ -1,0 +1,220 @@
+{
+  "title": {
+    "text": "City parks",
+    "subtext": "Distance from the centre, visits and visitor rating; bubble area shows park size",
+    "left": 24,
+    "top": 16
+  },
+  "tooltip": {
+    "trigger": "item"
+  },
+  "grid": {
+    "left": 72,
+    "right": 120,
+    "top": 120,
+    "bottom": 56
+  },
+  "xAxis": {
+    "type": "value",
+    "name": "km from centre",
+    "nameLocation": "middle",
+    "nameGap": 30,
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Visits per week (k)",
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "visualMap": {
+    "type": "continuous",
+    "dimension": 3,
+    "min": 4.5,
+    "max": 9.5,
+    "right": 16,
+    "top": "middle",
+    "calculable": false,
+    "text": [
+      "Rating 9.5",
+      "4.5"
+    ],
+    "itemHeight": 140,
+    "precision": 1,
+    "inRange": {
+      "color": [
+        "#0EA5E9",
+        "#8B5CF6",
+        "#E11D48"
+      ]
+    }
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "data": [
+        {
+          "name": "Willowmere",
+          "value": [
+            1.9,
+            18.8,
+            42,
+            7.8
+          ],
+          "symbolSize": 42
+        },
+        {
+          "name": "Harbour Green",
+          "value": [
+            2.6,
+            14.8,
+            18,
+            6.1
+          ],
+          "symbolSize": 31
+        },
+        {
+          "name": "Old Quarry",
+          "value": [
+            0.8,
+            21.9,
+            65,
+            8.9
+          ],
+          "symbolSize": 50,
+          "label": {
+            "show": true,
+            "formatter": "{b}",
+            "position": "top",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "name": "Linden Row",
+          "value": [
+            1.2,
+            12.7,
+            6,
+            5.2
+          ],
+          "symbolSize": 22
+        },
+        {
+          "name": "Foxglove Fields",
+          "value": [
+            2.1,
+            23.8,
+            88,
+            9.3
+          ],
+          "symbolSize": 57,
+          "label": {
+            "show": true,
+            "formatter": "{b}",
+            "position": "top",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "name": "Mill Pond",
+          "value": [
+            1.4,
+            16.5,
+            24,
+            7
+          ],
+          "symbolSize": 34
+        },
+        {
+          "name": "Castle Mound",
+          "value": [
+            3.1,
+            17.8,
+            12,
+            8.2
+          ],
+          "symbolSize": 27
+        },
+        {
+          "name": "Riverside Walk",
+          "value": [
+            3.6,
+            16.5,
+            35,
+            6.6
+          ],
+          "symbolSize": 40
+        },
+        {
+          "name": "Brambles",
+          "value": [
+            0.5,
+            12.2,
+            9,
+            4.8
+          ],
+          "symbolSize": 25
+        },
+        {
+          "name": "Lantern Square",
+          "value": [
+            2.9,
+            13.6,
+            3,
+            5.9
+          ],
+          "symbolSize": 19
+        },
+        {
+          "name": "Heathcliff Common",
+          "value": [
+            1.6,
+            24.4,
+            120,
+            8.6
+          ],
+          "symbolSize": 65,
+          "label": {
+            "show": true,
+            "formatter": "{b}",
+            "position": "top",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "name": "Kestrel Hill",
+          "value": [
+            0.9,
+            18.8,
+            54,
+            7.4
+          ],
+          "symbolSize": 47
+        }
+      ],
+      "itemStyle": {
+        "opacity": 0.9,
+        "borderColor": "rgba(255, 255, 255, 0.7)",
+        "borderWidth": 1.5,
+        "shadowBlur": 12,
+        "shadowColor": "rgba(79, 70, 229, 0.3)"
+      },
+      "emphasis": {
+        "label": {
+          "show": true,
+          "formatter": "{b}",
+          "position": "top"
+        }
+      }
+    }
+  ]
+}

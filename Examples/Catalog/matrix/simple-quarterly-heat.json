@@ -1,0 +1,103 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Visitors by region and quarter (k)"
+  },
+  "matrix": {
+    "top": 70,
+    "bottom": 30,
+    "left": 30,
+    "right": 30,
+    "x": {
+      "data": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ]
+    },
+    "y": {
+      "data": [
+        "Coast",
+        "Hills",
+        "City"
+      ]
+    }
+  },
+  "visualMap": {
+    "min": 0,
+    "max": 60,
+    "show": false
+  },
+  "series": [
+    {
+      "type": "heatmap",
+      "coordinateSystem": "matrix",
+      "label": {
+        "show": true
+      },
+      "data": [
+        [
+          "Q1",
+          "Coast",
+          12
+        ],
+        [
+          "Q2",
+          "Coast",
+          38
+        ],
+        [
+          "Q3",
+          "Coast",
+          58
+        ],
+        [
+          "Q4",
+          "Coast",
+          15
+        ],
+        [
+          "Q1",
+          "Hills",
+          8
+        ],
+        [
+          "Q2",
+          "Hills",
+          22
+        ],
+        [
+          "Q3",
+          "Hills",
+          31
+        ],
+        [
+          "Q4",
+          "Hills",
+          11
+        ],
+        [
+          "Q1",
+          "City",
+          40
+        ],
+        [
+          "Q2",
+          "City",
+          35
+        ],
+        [
+          "Q3",
+          "City",
+          29
+        ],
+        [
+          "Q4",
+          "City",
+          44
+        ]
+      ]
+    }
+  ]
+}

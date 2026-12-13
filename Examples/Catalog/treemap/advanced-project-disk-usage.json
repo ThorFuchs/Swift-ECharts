@@ -1,0 +1,126 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Disk usage of a project folder",
+    "subtext": "Megabytes"
+  },
+  "series": [
+    {
+      "type": "treemap",
+      "top": 70,
+      "bottom": 40,
+      "roam": false,
+      "nodeClick": false,
+      "upperLabel": {
+        "show": true,
+        "height": 22,
+        "color": "#fff"
+      },
+      "breadcrumb": {
+        "show": false
+      },
+      "levels": [
+        {
+          "itemStyle": {
+            "borderWidth": 3,
+            "gapWidth": 2,
+            "borderColor": "#64748B"
+          }
+        },
+        {
+          "colorSaturation": [
+            0.35,
+            0.6
+          ],
+          "itemStyle": {
+            "gapWidth": 1,
+            "borderColorSaturation": 0.6
+          }
+        }
+      ],
+      "data": [
+        {
+          "name": "assets",
+          "children": [
+            {
+              "name": "images",
+              "value": 420
+            },
+            {
+              "name": "audio",
+              "value": 260
+            },
+            {
+              "name": "fonts",
+              "value": 48
+            }
+          ]
+        },
+        {
+          "name": "build",
+          "children": [
+            {
+              "name": "debug",
+              "value": 310
+            },
+            {
+              "name": "release",
+              "value": 190
+            }
+          ]
+        },
+        {
+          "name": "src",
+          "children": [
+            {
+              "name": "core",
+              "value": 36
+            },
+            {
+              "name": "ui",
+              "value": 28
+            },
+            {
+              "name": "net",
+              "value": 12
+            },
+            {
+              "name": "tests",
+              "value": 22
+            }
+          ]
+        },
+        {
+          "name": "docs",
+          "children": [
+            {
+              "name": "guides",
+              "value": 18
+            },
+            {
+              "name": "api",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "name": "vendor",
+          "children": [
+            {
+              "name": "parser",
+              "value": 64
+            },
+            {
+              "name": "crypto",
+              "value": 40
+            },
+            {
+              "name": "zip",
+              "value": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

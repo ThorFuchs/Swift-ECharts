@@ -1,0 +1,99 @@
+{
+  "title": [
+    {
+      "text": "Tickets by type",
+      "left": "25%",
+      "top": 12,
+      "textAlign": "center"
+    },
+    {
+      "text": "Attendance by stage",
+      "left": "75%",
+      "top": 12,
+      "textAlign": "center"
+    }
+  ],
+  "tooltip": {
+    "trigger": "item",
+    "formatter": "{a}<br/>{b}: {c} ({d}%)"
+  },
+  "series": [
+    {
+      "name": "Tickets",
+      "type": "pie",
+      "radius": [
+        "24%",
+        "42%"
+      ],
+      "center": [
+        "27%",
+        "55%"
+      ],
+      "percentPrecision": 0,
+      "label": {
+        "formatter": "{b}\n{d}%",
+        "overflow": "none"
+      },
+      "data": [
+        {
+          "name": "Weekend pass",
+          "value": 5200
+        },
+        {
+          "name": "Day ticket",
+          "value": 3100
+        },
+        {
+          "name": "Camping",
+          "value": 1800
+        },
+        {
+          "name": "Family",
+          "value": 950
+        }
+      ]
+    },
+    {
+      "name": "Stages",
+      "type": "pie",
+      "roseType": "area",
+      "radius": [
+        "8%",
+        "44%"
+      ],
+      "center": [
+        "73%",
+        "55%"
+      ],
+      "itemStyle": {
+        "borderRadius": 4
+      },
+      "label": {
+        "formatter": "{b}",
+        "overflow": "none"
+      },
+      "data": [
+        {
+          "name": "Main stage",
+          "value": 40
+        },
+        {
+          "name": "Forest",
+          "value": 26
+        },
+        {
+          "name": "Lakeside",
+          "value": 22
+        },
+        {
+          "name": "Tent",
+          "value": 16
+        },
+        {
+          "name": "Busker lane",
+          "value": 10
+        }
+      ]
+    }
+  ]
+}

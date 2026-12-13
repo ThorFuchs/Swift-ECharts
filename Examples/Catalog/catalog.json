@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 1,
+  "engine": "echarts",
+  "tiers": [
+    "simple",
+    "advanced",
+    "showcase"
+  ],
+  "types": [
+    {
+      "id": "line",
+      "title": "Line",
+      "symbol": "chart.line.uptrend.xyaxis",
+      "summary": "Values connected in order, for trends over time or any ordered axis.",
+      "examples": [
+        {
+          "file": "line/simple-morning-temperatures.json",
+          "tier": "simple",
+          "title": "Morning temperatures",
+          "summary": "One line of seven daily readings on a category axis.",
+          "features": [
+            "category axis",
+            "value axis",
+            "single series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/advanced-cafe-orders-by-hour.json",
+          "tier": "advanced",
+          "title": "Café orders by hour",
+          "summary": "Three smooth series with a legend, axis names, max/min mark points and an average mark line.",
+          "features": [
+            "multiple series",
+            "smooth lines",
+            "legend",
+            "markPoint",
+            "markLine",
+            "axis names"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/showcase-rooftop-solar-day.json",
+          "tier": "showcase",
+          "title": "Rooftop solar on a summer day",
+          "summary": "A gradient area for generation against a dashed demand line, with a peak-sun mark area, a rich-text peak marker and a battery threshold.",
+          "features": [
+            "gradient area",
+            "markArea",
+            "markPoint with rich text",
+            "markLine",
+            "series palette",
+            "axis formatter"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Bar",
+      "symbol": "chart.bar.fill",
+      "summary": "Rectangles whose length shows a value, for comparing categories.",
+      "examples": [
+        {
+          "file": "bar/simple-books-read.json",
+          "tier": "simple",
+          "title": "Books read per month",
+          "summary": "Six vertical bars on a category axis.",
+          "features": [
+            "category axis",
+            "single series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/advanced-volunteer-hours.json",
+          "tier": "advanced",
+          "title": "Volunteer hours by team",
+          "summary": "Horizontal stacked bars with inside labels, a legend and a shadow axis pointer.",
+          "features": [
+            "stack",
+            "horizontal bars",
+            "inside labels",
+            "legend",
+            "emphasis focus"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/showcase-greenhouse-harvest.json",
+          "tier": "showcase",
+          "title": "Greenhouse harvest by crop",
+          "summary": "Sorted horizontal bars with gradients, rounded ends, background tracks, rich-text value labels and a target line.",
+          "features": [
+            "linear gradient",
+            "showBackground",
+            "rich text labels",
+            "markLine",
+            "borderRadius",
+            "sorted categories"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pie",
+      "title": "Pie",
+      "symbol": "chart.pie.fill",
+      "summary": "Slices of a circle that show each part of a whole.",
+      "examples": [
+        {
+          "file": "pie/simple-how-we-commute.json",
+          "tier": "simple",
+          "title": "How we commute",
+          "summary": "Five slices with a legend.",
+          "features": [
+            "legend",
+            "single series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pie/advanced-festival-tickets.json",
+          "tier": "advanced",
+          "title": "Festival tickets and stages",
+          "summary": "A labelled donut next to a Nightingale rose, with percentage labels and one title per chart.",
+          "features": [
+            "donut",
+            "rose type",
+            "label formatter",
+            "percentPrecision",
+            "two series",
+            "title array"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pie/showcase-home-energy-use.json",
+          "tier": "showcase",
+          "title": "Where the home energy goes",
+          "summary": "A padded donut in the shared palette with rounded slices, rich-text labels and a headline in the middle.",
+          "features": [
+            "donut",
+            "padAngle",
+            "borderRadius",
+            "rich text labels",
+            "series palette",
+            "centred title"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scatter",
+      "title": "Scatter",
+      "symbol": "chart.dots.scatter",
+      "summary": "Points placed by two values, for spotting relationships and clusters.",
+      "examples": [
+        {
+          "file": "scatter/simple-plant-height.json",
+          "tier": "simple",
+          "title": "Plant height and sunlight",
+          "summary": "Eight points on two value axes.",
+          "features": [
+            "value axes",
+            "single series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/advanced-coffee-roasts.json",
+          "tier": "advanced",
+          "title": "Coffee roasts by acidity and body",
+          "summary": "Three groups with different symbols, a legend, average mark lines and a trend line drawn from coordinates.",
+          "features": [
+            "multiple series",
+            "symbols",
+            "legend",
+            "markLine average",
+            "markLine coordinates",
+            "axis names"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/showcase-city-parks.json",
+          "tier": "showcase",
+          "title": "City parks: size, distance and rating",
+          "summary": "A bubble chart with radial-gradient bubbles sized by area, a continuous visual map on rating and labels for the largest parks.",
+          "features": [
+            "bubble size",
+            "radial gradient",
+            "visualMap continuous",
+            "labels",
+            "split lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grids",
+      "title": "Multiple grids and axes",
+      "symbol": "rectangle.split.2x2",
+      "summary": "Several plots in one chart: dual axes, stacked panels and small multiples.",
+      "examples": [
+        {
+          "file": "grids/simple-ice-cream-and-heat.json",
+          "tier": "simple",
+          "title": "Ice cream sales and temperature",
+          "summary": "Bars on the left axis and a line on a second y-axis on the right.",
+          "features": [
+            "two y-axes",
+            "yAxisIndex",
+            "bar and line"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "grids/advanced-long-run.json",
+          "tier": "advanced",
+          "title": "Pace and heart rate on a long run",
+          "summary": "Two stacked grids share one kilometre axis, with a slider that zooms both and a mark area for the hill.",
+          "features": [
+            "two grids",
+            "gridIndex",
+            "inverse axis",
+            "dataZoom on two axes",
+            "mark area"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "grids/showcase-weather-station.json",
+          "tier": "showcase",
+          "title": "Weather station at a glance",
+          "summary": "Four small multiples in a 2 × 2 layout, each with its own grid, title, chart type and accent colour.",
+          "features": [
+            "four grids",
+            "multiple titles",
+            "mixed series types",
+            "gradients",
+            "series palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dataset",
+      "title": "Dataset and transforms",
+      "symbol": "tablecells",
+      "summary": "One shared table of data, mapped to series with encode and reshaped with filter and sort transforms.",
+      "examples": [
+        {
+          "file": "dataset/simple-bakery-week.json",
+          "tier": "simple",
+          "title": "Bakery sales from a table",
+          "summary": "A dataset with a header row; each column after the first becomes a bar series.",
+          "features": [
+            "dataset source",
+            "header row",
+            "automatic series mapping"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "dataset/advanced-hiking-trails.json",
+          "tier": "advanced",
+          "title": "Hiking trails, filtered and sorted",
+          "summary": "A filter transform keeps trails over 8 km and a sort transform orders them by climb; encode picks the columns.",
+          "features": [
+            "filter transform",
+            "sort transform",
+            "fromDatasetIndex",
+            "encode",
+            "two series from one table"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "dataset/showcase-reading-app.json",
+          "tier": "showcase",
+          "title": "Reading minutes by genre",
+          "summary": "One dataset drives a stacked area over months, a sorted ranking and a donut of the latest month, all in the shared palette.",
+          "features": [
+            "shared dataset",
+            "seriesLayoutBy row",
+            "sort transform",
+            "encode itemName",
+            "multiple grids",
+            "series palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "title": "Radar",
+      "symbol": "hexagon",
+      "summary": "Several measures on spokes around a centre, for comparing profiles.",
+      "examples": [
+        {
+          "file": "radar/simple-hiking-boot.json",
+          "tier": "simple",
+          "title": "Hiking boot review",
+          "summary": "One profile over five indicators.",
+          "features": [
+            "indicators",
+            "single series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "radar/advanced-coffee-cupping.json",
+          "tier": "advanced",
+          "title": "Coffee cupping scores",
+          "summary": "Three filled profiles on a circular radar with split areas, a legend and point labels on one series.",
+          "features": [
+            "multiple series",
+            "circle shape",
+            "splitArea",
+            "areaStyle",
+            "legend",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "radar/showcase-exoplanet-habitability.json",
+          "tier": "showcase",
+          "title": "Habitability of three exoplanets",
+          "summary": "Two radar components side by side with gradient fills, rich-text spoke names and a polygon grid in the shared palette.",
+          "features": [
+            "two radar components",
+            "radial gradient fill",
+            "rich text axis names",
+            "polygon shape",
+            "series palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heatmap",
+      "title": "Heatmap",
+      "symbol": "square.grid.3x3.fill",
+      "summary": "A grid of cells coloured by value on two category axes.",
+      "examples": [
+        {
+          "file": "heatmap/simple-meeting-load.json",
+          "tier": "simple",
+          "title": "Meeting load",
+          "summary": "Twelve cells on two category axes, coloured by a visual map.",
+          "features": [
+            "category axes",
+            "visualMap",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "heatmap/advanced-support-tickets.json",
+          "tier": "advanced",
+          "title": "Support tickets by hour",
+          "summary": "A week of hourly counts in 168 cells with a horizontal continuous visual map and split areas.",
+          "features": [
+            "168 cells",
+            "visualMap continuous",
+            "calculable handles",
+            "splitArea",
+            "tooltip position"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "heatmap/showcase-soil-correlation.json",
+          "tier": "showcase",
+          "title": "Soil metrics correlation",
+          "summary": "A triangular correlation matrix with a diverging coral-to-indigo scale, rounded cells and value labels.",
+          "features": [
+            "diverging visualMap",
+            "rounded cells",
+            "label formatter",
+            "inverse axis",
+            "piecewise legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauge",
+      "title": "Gauge",
+      "symbol": "gauge.with.dots.needle.67percent",
+      "summary": "A dial with a pointer or progress arc for one value against a scale.",
+      "examples": [
+        {
+          "file": "gauge/simple-battery.json",
+          "tier": "simple",
+          "title": "Battery charge",
+          "summary": "One gauge with a pointer and a detail value.",
+          "features": [
+            "pointer",
+            "detail formatter"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            400
+          ]
+        },
+        {
+          "file": "gauge/advanced-greenhouse-climate.json",
+          "tier": "advanced",
+          "title": "Greenhouse climate",
+          "summary": "Three gauges with different ranges, a progress arc, a coloured band axis and a compact ring.",
+          "features": [
+            "multiple gauges",
+            "progress arc",
+            "axisLine bands",
+            "startAngle and endAngle",
+            "split number"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "gauge/showcase-e-bike-dashboard.json",
+          "tier": "showcase",
+          "title": "E-bike dashboard",
+          "summary": "A speedometer with a gradient progress arc, a rich-text readout and an inner battery arc in the shared palette.",
+          "features": [
+            "gradient progress",
+            "roundCap",
+            "rich text detail",
+            "two gauges layered",
+            "custom ticks",
+            "hidden pointer"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "funnel",
+      "title": "Funnel",
+      "symbol": "line.3.horizontal.decrease",
+      "summary": "Stages that narrow from top to bottom, for conversion and pipelines.",
+      "examples": [
+        {
+          "file": "funnel/simple-recipe-signups.json",
+          "tier": "simple",
+          "title": "Recipe app sign-ups",
+          "summary": "Five stages sorted from largest to smallest.",
+          "features": [
+            "sorted stages",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "funnel/advanced-shelter-adoptions.json",
+          "tier": "advanced",
+          "title": "Shelter adoptions, this year and last",
+          "summary": "Two funnels side by side, one ascending, with gaps, inside and outside labels and percentage formatting.",
+          "features": [
+            "two funnels",
+            "sort ascending",
+            "gap",
+            "label positions",
+            "label formatter",
+            "funnelAlign"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "funnel/showcase-talk-proposals.json",
+          "tier": "showcase",
+          "title": "Conference talk proposals",
+          "summary": "An expected funnel drawn as a dashed outline behind the actual one, with gradient stages and rich labels.",
+          "features": [
+            "overlaid funnels",
+            "gradient stages",
+            "rich text labels",
+            "dashed outline",
+            "series palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "candlestick",
+      "title": "Candlestick",
+      "symbol": "chart.bar.xaxis",
+      "summary": "Open, close, low and high per period, for prices that move within a day.",
+      "examples": [
+        {
+          "file": "candlestick/simple-saffron-market.json",
+          "tier": "simple",
+          "title": "Saffron at the spice market",
+          "summary": "Eight candlesticks of open, close, low and high.",
+          "features": [
+            "OHLC data",
+            "category axis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "candlestick/advanced-tea-coop-shares.json",
+          "tier": "advanced",
+          "title": "Tea co-op share price",
+          "summary": "Sixty sessions of candlesticks with 5- and 20-day moving averages, a slider data zoom and a cross axis pointer.",
+          "features": [
+            "moving averages",
+            "dataZoom slider",
+            "inside zoom",
+            "axisPointer cross",
+            "scale axis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "candlestick/showcase-orchard-index.json",
+          "tier": "showcase",
+          "title": "Orchard futures with volume",
+          "summary": "Teal and rose candles over a volume panel on a second grid, with high and low mark points and a resistance line.",
+          "features": [
+            "two grids",
+            "custom up/down colours",
+            "volume bars coloured by direction",
+            "markPoint",
+            "markLine",
+            "visualMap pieces"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            520
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boxplot",
+      "title": "Box plot",
+      "symbol": "square.split.1x2",
+      "summary": "Distributions as median, quartiles and whiskers, for comparing spread.",
+      "examples": [
+        {
+          "file": "boxplot/simple-commute-times.json",
+          "tier": "simple",
+          "title": "Commute time by mode",
+          "summary": "Four boxes from precomputed minimum, quartiles and maximum.",
+          "features": [
+            "precomputed statistics",
+            "category axis",
+            "transparent boxes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "boxplot/advanced-sourdough-rise.json",
+          "tier": "advanced",
+          "title": "Sourdough rise time by flour",
+          "summary": "Raw measurements go through the boxplot transform; outliers come out as a second dataset drawn as a scatter series.",
+          "features": [
+            "boxplot transform",
+            "fromTransformResult",
+            "outliers",
+            "horizontal layout",
+            "label-only axis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "boxplot/showcase-sleep-by-age.json",
+          "tier": "showcase",
+          "title": "Sleep on weekdays and weekends",
+          "summary": "Grouped box plots for two conditions in the shared palette, with a recommended-range mark area and a legend.",
+          "features": [
+            "grouped boxes",
+            "series colours",
+            "markArea",
+            "boxWidth",
+            "legend",
+            "dashed split lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treemap",
+      "title": "Treemap",
+      "symbol": "square.grid.2x2.fill",
+      "summary": "Nested rectangles sized by value, for hierarchies and shares.",
+      "examples": [
+        {
+          "file": "treemap/simple-pantry-stock.json",
+          "tier": "simple",
+          "title": "Pantry stock",
+          "summary": "Six rectangles sized by weight.",
+          "features": [
+            "flat data",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "treemap/advanced-project-disk-usage.json",
+          "tier": "advanced",
+          "title": "Disk usage of a project folder",
+          "summary": "Two levels with upper labels as group headers, per-level borders and gaps, and shaded children.",
+          "features": [
+            "nested levels",
+            "upperLabel",
+            "levels styling",
+            "colorSaturation",
+            "borders and gaps"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "treemap/showcase-museum-collection.json",
+          "tier": "showcase",
+          "title": "A museum collection by gallery",
+          "summary": "Rounded tiles in the shared palette with soft-to-strong shading per gallery, rich two-line labels and generous gaps.",
+          "features": [
+            "level palette",
+            "colorAlpha",
+            "rich text labels",
+            "borderRadius",
+            "upperLabel",
+            "gapWidth"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunburst",
+      "title": "Sunburst",
+      "symbol": "circle.circle",
+      "summary": "Rings of a hierarchy around a centre, each slice sized by value.",
+      "examples": [
+        {
+          "file": "sunburst/simple-weekend-time.json",
+          "tier": "simple",
+          "title": "A weekend, hour by hour",
+          "summary": "Two rings: activities and what they were.",
+          "features": [
+            "two levels",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "sunburst/advanced-library-collection.json",
+          "tier": "advanced",
+          "title": "A library collection",
+          "summary": "Three levels with per-level radius, radial and tangential label rotation, and ancestor emphasis.",
+          "features": [
+            "three levels",
+            "levels radius",
+            "label rotate",
+            "emphasis ancestor",
+            "sort none"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "sunburst/showcase-tea-flavour-wheel.json",
+          "tier": "showcase",
+          "title": "A tea flavour wheel",
+          "summary": "A flavour wheel in the shared palette, with rounded segments, a padded centre, rotated labels and a rich-text centre title.",
+          "features": [
+            "series palette",
+            "borderRadius",
+            "inner radius",
+            "radial labels",
+            "rich text title",
+            "levels styling"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            600
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "title": "Tree",
+      "symbol": "list.bullet.indent",
+      "summary": "Parent and child nodes joined by branches, laid out top-down, left-right or radially.",
+      "examples": [
+        {
+          "file": "tree/simple-recipe-book.json",
+          "tier": "simple",
+          "title": "A family recipe book",
+          "summary": "A top-down tree of chapters and recipes.",
+          "features": [
+            "orient top-down",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "tree/advanced-project-modules.json",
+          "tier": "advanced",
+          "title": "Modules of an open-source project",
+          "summary": "A left-to-right tree with polyline edges, collapsed branches, per-node styles and leaf labels on the right.",
+          "features": [
+            "orient left-right",
+            "polyline edges",
+            "collapsed nodes",
+            "initialTreeDepth",
+            "per-node itemStyle"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "tree/showcase-invented-languages.json",
+          "tier": "showcase",
+          "title": "Family tree of invented languages",
+          "summary": "A radial tree with per-branch colours from the shared palette, sized nodes and curved edges.",
+          "features": [
+            "radial layout",
+            "per-branch colours",
+            "symbol sizes",
+            "curved edges",
+            "rich text title"
+          ],
+          "darkSafe": true,
+          "size": [
+            720,
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sankey",
+      "title": "Sankey",
+      "symbol": "arrow.triangle.branch",
+      "summary": "Flows between stages drawn as bands whose width is the amount.",
+      "examples": [
+        {
+          "file": "sankey/simple-monthly-budget.json",
+          "tier": "simple",
+          "title": "A monthly budget",
+          "summary": "Income splits into five spending lines.",
+          "features": [
+            "nodes and links",
+            "link values"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "sankey/advanced-household-water.json",
+          "tier": "advanced",
+          "title": "Household water use",
+          "summary": "Three stages with per-depth colours, gradient links, node alignment and value labels.",
+          "features": [
+            "three stages",
+            "levels by depth",
+            "gradient links",
+            "nodeAlign",
+            "label formatter"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "sankey/showcase-island-energy.json",
+          "tier": "showcase",
+          "title": "Energy on Mirrin Island",
+          "summary": "Sources, carriers and uses in the shared palette, with source-coloured links, rounded nodes and rich-text labels with values.",
+          "features": [
+            "per-node colours",
+            "source-coloured links",
+            "rich text labels",
+            "node width and gap",
+            "emphasis adjacency"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graph",
+      "title": "Graph",
+      "symbol": "point.3.filled.connected.trianglepath.dotted",
+      "summary": "Nodes and links in a network, placed by hand, in a circle or by a force layout.",
+      "examples": [
+        {
+          "file": "graph/simple-tram-stops.json",
+          "tier": "simple",
+          "title": "Tram stops",
+          "summary": "Five stops at fixed positions joined by links.",
+          "features": [
+            "layout none",
+            "fixed positions",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "graph/advanced-book-club.json",
+          "tier": "advanced",
+          "title": "Who read the same books",
+          "summary": "A circular layout with categories and a legend, node sizes by books read and link widths by shared titles.",
+          "features": [
+            "circular layout",
+            "categories",
+            "legend",
+            "rotateLabel",
+            "link width",
+            "node size"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "graph/showcase-contributor-network.json",
+          "tier": "showcase",
+          "title": "Contributors of an open-source project",
+          "summary": "A seeded force layout of contributors and repositories with palette categories, glowing hubs, arrows and curved edges.",
+          "features": [
+            "force layout",
+            "categories",
+            "edge arrows",
+            "shadow glow",
+            "curved edges",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polar-bar",
+      "title": "Polar bar",
+      "symbol": "circle.dashed",
+      "summary": "Bars on a polar coordinate system, as radial bars, rose charts or circular progress.",
+      "examples": [
+        {
+          "file": "polar-bar/simple-daylight-hours.json",
+          "tier": "simple",
+          "title": "Hours of daylight",
+          "summary": "Twelve bars on a category angle axis.",
+          "features": [
+            "polar",
+            "angleAxis category",
+            "radiusAxis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "polar-bar/advanced-wind-rose.json",
+          "tier": "advanced",
+          "title": "Wind rose",
+          "summary": "Stacked polar bars by speed band over sixteen compass directions, with a legend.",
+          "features": [
+            "stacked polar bars",
+            "compass directions",
+            "legend",
+            "startAngle",
+            "axis styling"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "polar-bar/showcase-fitness-goals.json",
+          "tier": "showcase",
+          "title": "Weekly fitness goals",
+          "summary": "Concentric progress rings drawn as rounded polar bars over a background track, with rich labels at each ring start.",
+          "features": [
+            "radial bars",
+            "roundCap",
+            "showBackground",
+            "gradients",
+            "rich text labels",
+            "radiusAxis category"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar heatmap",
+      "symbol": "calendar",
+      "summary": "Days of a calendar coloured by value, for daily habits and activity.",
+      "examples": [
+        {
+          "file": "calendar/simple-march-runs.json",
+          "tier": "simple",
+          "title": "Runs in March",
+          "summary": "One month of days coloured by kilometres run.",
+          "features": [
+            "calendar coordinate",
+            "cellSize",
+            "visualMap"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "calendar/advanced-repository-commits.json",
+          "tier": "advanced",
+          "title": "Commits per day",
+          "summary": "A full year in a horizontal calendar with a piecewise visual map, Monday-first weeks and month labels.",
+          "features": [
+            "full year",
+            "visualMap piecewise",
+            "firstDay",
+            "dayLabel",
+            "monthLabel",
+            "splitLine"
+          ],
+          "darkSafe": true,
+          "size": [
+            960,
+            320
+          ]
+        },
+        {
+          "file": "calendar/showcase-practice-two-years.json",
+          "tier": "showcase",
+          "title": "Two years of cello practice",
+          "summary": "Two stacked calendars with rounded cells in the shared indigo-to-coral ramp, a gradient visual map and the year in rich text.",
+          "features": [
+            "two calendars",
+            "calendarIndex",
+            "visualMap continuous",
+            "rounded cells",
+            "gradient ramp",
+            "yearLabel"
+          ],
+          "darkSafe": true,
+          "size": [
+            960,
+            440
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect-scatter",
+      "title": "Effect scatter",
+      "symbol": "dot.radiowaves.left.and.right",
+      "summary": "Scatter points with a ripple effect that draws attention to a few values.",
+      "examples": [
+        {
+          "file": "effect-scatter/simple-sensor-alerts.json",
+          "tier": "simple",
+          "title": "Sensor alerts",
+          "summary": "Five highlighted readings on value axes.",
+          "features": [
+            "effectScatter",
+            "rippleEffect"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "effect-scatter/advanced-meteor-sightings.json",
+          "tier": "advanced",
+          "title": "Meteor sightings",
+          "summary": "All sightings as a plain scatter, with the five brightest highlighted by an effect scatter and labels.",
+          "features": [
+            "scatter plus effectScatter",
+            "labels",
+            "symbol size",
+            "legend",
+            "stroke ripple"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "effect-scatter/showcase-drone-sweep.json",
+          "tier": "showcase",
+          "title": "Drones on the radar sweep",
+          "summary": "Contacts on a polar radar plot: a gradient sweep sector, quiet contacts as dots and alerts as coral effect scatters with halos.",
+          "features": [
+            "polar coordinate",
+            "effectScatter on polar",
+            "gradient sweep",
+            "halo symbols",
+            "rich text labels",
+            "dark-friendly styling"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            600
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pictorial-bar",
+      "title": "Pictorial bar",
+      "symbol": "cup.and.saucer.fill",
+      "summary": "Bars drawn with repeated or stretched symbols, for friendly counts and comparisons.",
+      "examples": [
+        {
+          "file": "pictorial-bar/simple-cups-of-tea.json",
+          "tier": "simple",
+          "title": "Cups of tea a day",
+          "summary": "Cup symbols drawn from an SVG path repeat to fill each bar to its value.",
+          "features": [
+            "path symbol",
+            "symbolRepeat",
+            "symbolSize"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pictorial-bar/advanced-trees-planted.json",
+          "tier": "advanced",
+          "title": "Trees planted by school",
+          "summary": "Tree symbols repeat to the target as faint placeholders, and a clipped series on top shows what was planted, with value labels.",
+          "features": [
+            "symbolRepeat to a fixed value",
+            "symbolClip",
+            "overlaid series",
+            "barGap -100%",
+            "value labels",
+            "z order"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pictorial-bar/showcase-water-saved.json",
+          "tier": "showcase",
+          "title": "Water saved per household",
+          "summary": "Stretched drop symbols with gradient fills, a rich-text value above each and a dashed goal line, in the shared palette.",
+          "features": [
+            "stretched path symbols",
+            "symbolPosition",
+            "linear gradient",
+            "rich text labels",
+            "markLine",
+            "per-item colours"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parallel",
+      "title": "Parallel coordinates",
+      "symbol": "chart.line.flattrend.xyaxis",
+      "summary": "One vertical axis per measure and one line per item, for comparing many dimensions at once.",
+      "examples": [
+        {
+          "file": "parallel/simple-apartments.json",
+          "tier": "simple",
+          "title": "Apartments for rent",
+          "summary": "Five listings across four measures.",
+          "features": [
+            "parallelAxis",
+            "single series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "parallel/advanced-concept-cars.json",
+          "tier": "advanced",
+          "title": "Concept cars compared",
+          "summary": "Value and category axes together, three series by drivetrain, a legend and axis styling through parallel.parallelAxisDefault.",
+          "features": [
+            "category axis",
+            "multiple series",
+            "legend",
+            "parallelAxisDefault",
+            "inverse axis",
+            "smooth lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "parallel/showcase-coffee-lots.json",
+          "tier": "showcase",
+          "title": "Coffee lots at an auction",
+          "summary": "Thirty lots across six measures, coloured by cupping score through a continuous visual map in the shared palette.",
+          "features": [
+            "visualMap on a dimension",
+            "many lines",
+            "axis styling",
+            "nameTextStyle",
+            "gradient ramp",
+            "line opacity"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theme-river",
+      "title": "Theme river",
+      "symbol": "water.waves",
+      "summary": "Streams that swell and shrink over time, for how a mix of topics changes.",
+      "examples": [
+        {
+          "file": "theme-river/simple-farm-shop.json",
+          "tier": "simple",
+          "title": "Farm shop baskets",
+          "summary": "Three products over six weeks on a time single axis.",
+          "features": [
+            "singleAxis time",
+            "three streams"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "theme-river/advanced-newsroom-topics.json",
+          "tier": "advanced",
+          "title": "Newsroom coverage by topic",
+          "summary": "Six topics over twenty weeks with a legend, a cross axis pointer and labels on the left.",
+          "features": [
+            "legend",
+            "axisPointer line",
+            "labels",
+            "six streams",
+            "boundaryGap"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "theme-river/showcase-garden-birdsong.json",
+          "tier": "showcase",
+          "title": "Birdsong in a garden",
+          "summary": "Seven species across a spring in the shared palette, with soft edges, a monthly time axis and labelled streams.",
+          "features": [
+            "series palette",
+            "stream labels",
+            "border styling",
+            "singleAxis styling",
+            "time axis formatter",
+            "minInterval"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lines",
+      "title": "Lines",
+      "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+      "summary": "Free line segments and polylines between coordinates, such as routes and paths.",
+      "examples": [
+        {
+          "file": "lines/simple-ferry-routes.json",
+          "tier": "simple",
+          "title": "Ferry routes",
+          "summary": "Three straight routes between ports on a cartesian grid.",
+          "features": [
+            "coordinateSystem cartesian2d",
+            "coords",
+            "value axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "lines/advanced-bus-network.json",
+          "tier": "advanced",
+          "title": "Bus network on a city grid",
+          "summary": "Polyline routes in their own colours with arrow ends, stops drawn as a scatter series and labelled termini.",
+          "features": [
+            "polyline",
+            "per-line colours",
+            "arrow symbols",
+            "scatter overlay",
+            "labels",
+            "legend via series names"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "lines/showcase-archipelago-flights.json",
+          "tier": "showcase",
+          "title": "Flights of an island airline",
+          "summary": "Curved routes over a sea grid, line widths by weekly flights, gradient strokes, airport bubbles and rich labels.",
+          "features": [
+            "curveness",
+            "line widths by value",
+            "gradient strokes",
+            "scatter airports",
+            "rich text labels",
+            "hidden axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chord",
+      "title": "Chord",
+      "symbol": "circle.hexagonpath",
+      "summary": "Arcs around a circle joined by ribbons, for flows between groups (new in ECharts 6).",
+      "examples": [
+        {
+          "file": "chord/simple-seed-swaps.json",
+          "tier": "simple",
+          "title": "Seed swaps between gardens",
+          "summary": "Four gardens and the seed packets they swapped.",
+          "features": [
+            "nodes and links",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "chord/advanced-club-transfers.json",
+          "tier": "advanced",
+          "title": "Members moving between clubs",
+          "summary": "Six clubs with gradient ribbons, padding between arcs, a minimum arc angle and outside labels.",
+          "features": [
+            "gradient ribbons",
+            "padAngle",
+            "minAngle",
+            "outside labels",
+            "emphasis adjacency",
+            "clockwise"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "chord/showcase-language-exchange.json",
+          "tier": "showcase",
+          "title": "A language exchange evening",
+          "summary": "Conversation pairs between seven languages in the shared palette, with rounded arcs, source-coloured ribbons and rich labels.",
+          "features": [
+            "series palette",
+            "source-coloured ribbons",
+            "borderRadius",
+            "rich text labels",
+            "padAngle",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matrix",
+      "title": "Matrix",
+      "symbol": "tablecells.badge.ellipsis",
+      "summary": "A table-like coordinate system with header rows and columns that holds cells, marks or small charts (new in ECharts 6).",
+      "examples": [
+        {
+          "file": "matrix/simple-quarterly-heat.json",
+          "tier": "simple",
+          "title": "Visitors by region and quarter",
+          "summary": "A heatmap placed in matrix cells, with plain row and column headers.",
+          "features": [
+            "matrix coordinate",
+            "heatmap in cells",
+            "labels",
+            "visualMap"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "matrix/advanced-clinic-rota.json",
+          "tier": "advanced",
+          "title": "A volunteer rota",
+          "summary": "Nested column headers for weeks and days, row headers, text cells in the body and a corner label.",
+          "features": [
+            "nested headers",
+            "body text cells",
+            "corner cell",
+            "cell styles",
+            "header styles"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "matrix/showcase-recycling-mix.json",
+          "tier": "showcase",
+          "title": "Recycling mix by district and season",
+          "summary": "Small donut charts placed in matrix cells with nested headers, a shared palette and a legend.",
+          "features": [
+            "charts in cells",
+            "coord placement",
+            "nested headers",
+            "series palette",
+            "shared legend",
+            "header styling"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Where a monthly salary goes"
+  },
+  "series": [
+    {
+      "type": "sankey",
+      "top": 60,
+      "bottom": 20,
+      "left": 20,
+      "right": 90,
+      "data": [
+        {
+          "name": "Salary"
+        },
+        {
+          "name": "Rent"
+        },
+        {
+          "name": "Food"
+        },
+        {
+          "name": "Transport"
+        },
+        {
+          "name": "Savings"
+        },
+        {
+          "name": "Fun"
+        }
+      ],
+      "links": [
+        {
+          "source": "Salary",
+          "target": "Rent",
+          "value": 1200
+        },
+        {
+          "source": "Salary",
+          "target": "Food",
+          "value": 520
+        },
+        {
+          "source": "Salary",
+          "target": "Transport",
+          "value": 180
+        },
+        {
+          "source": "Salary",
+          "target": "Savings",
+          "value": 600
+        },
+        {
+          "source": "Salary",
+          "target": "Fun",
+          "value": 300
+        }
+      ]
+    }
+  ]
+}

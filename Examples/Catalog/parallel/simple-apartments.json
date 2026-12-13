@@ -1,0 +1,64 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Apartments for rent"
+  },
+  "parallelAxis": [
+    {
+      "dim": 0,
+      "name": "Rent"
+    },
+    {
+      "dim": 1,
+      "name": "Rooms"
+    },
+    {
+      "dim": 2,
+      "name": "m²"
+    },
+    {
+      "dim": 3,
+      "name": "Minutes to work"
+    }
+  ],
+  "series": [
+    {
+      "type": "parallel",
+      "lineStyle": {
+        "width": 2
+      },
+      "data": [
+        [
+          950,
+          2,
+          54,
+          25
+        ],
+        [
+          1200,
+          3,
+          71,
+          35
+        ],
+        [
+          780,
+          1,
+          38,
+          15
+        ],
+        [
+          1450,
+          4,
+          96,
+          40
+        ],
+        [
+          1050,
+          2,
+          62,
+          10
+        ]
+      ]
+    }
+  ]
+}

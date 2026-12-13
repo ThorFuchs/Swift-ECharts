@@ -1,0 +1,142 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Concept cars compared",
+    "subtext": "Range, acceleration, weight, efficiency class and price"
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "parallel": {
+    "left": 60,
+    "right": 90,
+    "top": 100,
+    "bottom": 40,
+    "parallelAxisDefault": {
+      "nameLocation": "end",
+      "nameGap": 16,
+      "splitNumber": 4
+    }
+  },
+  "parallelAxis": [
+    {
+      "dim": 0,
+      "name": "Range (km)"
+    },
+    {
+      "dim": 1,
+      "name": "0–100 (s)",
+      "inverse": true
+    },
+    {
+      "dim": 2,
+      "name": "Weight (kg)"
+    },
+    {
+      "dim": 3,
+      "name": "Class",
+      "type": "category",
+      "data": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "dim": 4,
+      "name": "Price (k)"
+    }
+  ],
+  "series": [
+    {
+      "name": "Electric",
+      "type": "parallel",
+      "smooth": true,
+      "lineStyle": {
+        "width": 2.5,
+        "opacity": 0.8
+      },
+      "data": [
+        [
+          520,
+          4.2,
+          1840,
+          "A",
+          61
+        ],
+        [
+          410,
+          5.8,
+          1610,
+          "B",
+          48
+        ],
+        [
+          650,
+          3.4,
+          2100,
+          "A",
+          79
+        ]
+      ]
+    },
+    {
+      "name": "Hybrid",
+      "type": "parallel",
+      "smooth": true,
+      "lineStyle": {
+        "width": 2.5,
+        "opacity": 0.8
+      },
+      "data": [
+        [
+          880,
+          7.1,
+          1720,
+          "B",
+          52
+        ],
+        [
+          960,
+          8.4,
+          1550,
+          "C",
+          41
+        ],
+        [
+          790,
+          6.6,
+          1900,
+          "B",
+          59
+        ]
+      ]
+    },
+    {
+      "name": "Hydrogen",
+      "type": "parallel",
+      "smooth": true,
+      "lineStyle": {
+        "width": 2.5,
+        "opacity": 0.8
+      },
+      "data": [
+        [
+          610,
+          6.9,
+          1980,
+          "C",
+          88
+        ],
+        [
+          700,
+          7.8,
+          2050,
+          "B",
+          94
+        ]
+      ]
+    }
+  ]
+}

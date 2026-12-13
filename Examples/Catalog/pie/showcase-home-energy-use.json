@@ -1,0 +1,96 @@
+{
+  "title": {
+    "text": "{n|8.4}{u| MWh}\n{s|per year}",
+    "left": "center",
+    "top": "center",
+    "textStyle": {
+      "rich": {
+        "n": {
+          "fontSize": 36,
+          "lineHeight": 42,
+          "fontWeight": "bold"
+        },
+        "u": {
+          "fontSize": 16,
+          "lineHeight": 42
+        },
+        "s": {
+          "fontSize": 13,
+          "lineHeight": 18,
+          "opacity": 0.6
+        }
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "pie",
+      "radius": [
+        "44%",
+        "66%"
+      ],
+      "padAngle": 3,
+      "percentPrecision": 0,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ],
+      "itemStyle": {
+        "borderRadius": 8
+      },
+      "label": {
+        "formatter": "{name|{b}}\n{pct|{d}%}",
+        "lineHeight": 18,
+        "rich": {
+          "name": {
+            "fontSize": 13
+          },
+          "pct": {
+            "fontSize": 15,
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "labelLine": {
+        "length": 14,
+        "length2": 18,
+        "smooth": true
+      },
+      "data": [
+        {
+          "name": "Heating",
+          "value": 3200
+        },
+        {
+          "name": "Hot water",
+          "value": 1500
+        },
+        {
+          "name": "Cooking",
+          "value": 1100
+        },
+        {
+          "name": "Laundry",
+          "value": 900
+        },
+        {
+          "name": "Lighting",
+          "value": 650
+        },
+        {
+          "name": "Electronics",
+          "value": 600
+        },
+        {
+          "name": "Other",
+          "value": 450
+        }
+      ]
+    }
+  ]
+}

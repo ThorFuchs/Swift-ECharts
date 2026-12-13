@@ -1,0 +1,47 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Hiking boot review"
+  },
+  "radar": {
+    "indicator": [
+      {
+        "name": "Grip",
+        "max": 10
+      },
+      {
+        "name": "Comfort",
+        "max": 10
+      },
+      {
+        "name": "Weight",
+        "max": 10
+      },
+      {
+        "name": "Waterproofing",
+        "max": 10
+      },
+      {
+        "name": "Durability",
+        "max": 10
+      }
+    ]
+  },
+  "series": [
+    {
+      "type": "radar",
+      "data": [
+        {
+          "name": "Trailmaster",
+          "value": [
+            8,
+            7,
+            5,
+            9,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "title": {
+    "text": "Reading minutes by genre",
+    "subtext": "Readers of a reading app, thousands of minutes",
+    "left": 24,
+    "top": 12
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "top": 18,
+    "right": 24,
+    "itemGap": 14
+  },
+  "dataset": [
+    {
+      "source": [
+        [
+          "Genre",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        [
+          "Mystery",
+          82,
+          88,
+          91,
+          95,
+          99,
+          104
+        ],
+        [
+          "Fantasy",
+          64,
+          70,
+          77,
+          81,
+          90,
+          97
+        ],
+        [
+          "History",
+          40,
+          42,
+          39,
+          45,
+          47,
+          44
+        ],
+        [
+          "Poetry",
+          12,
+          15,
+          21,
+          18,
+          16,
+          19
+        ],
+        [
+          "Travel",
+          22,
+          21,
+          26,
+          35,
+          48,
+          61
+        ]
+      ]
+    },
+    {
+      "transform": {
+        "type": "sort",
+        "config": {
+          "dimension": "Jun",
+          "order": "asc"
+        }
+      }
+    }
+  ],
+  "grid": [
+    {
+      "left": 56,
+      "right": "46%",
+      "top": 96,
+      "bottom": 48
+    },
+    {
+      "left": "68%",
+      "right": 40,
+      "top": "62%",
+      "bottom": 40
+    }
+  ],
+  "xAxis": [
+    {
+      "type": "category",
+      "gridIndex": 0,
+      "boundaryGap": false
+    },
+    {
+      "type": "value",
+      "gridIndex": 1,
+      "splitNumber": 2,
+      "splitLine": {
+        "show": false
+      }
+    }
+  ],
+  "yAxis": [
+    {
+      "type": "value",
+      "gridIndex": 0,
+      "splitLine": {
+        "lineStyle": {
+          "type": "dashed",
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      }
+    },
+    {
+      "type": "category",
+      "gridIndex": 1,
+      "axisTick": {
+        "show": false
+      }
+    }
+  ],
+  "series": [
+    {
+      "type": "line",
+      "seriesLayoutBy": "row",
+      "stack": "all",
+      "smooth": true,
+      "symbol": "none",
+      "color": "#4F46E5",
+      "lineStyle": {
+        "width": 1.5
+      },
+      "areaStyle": {
+        "opacity": 0.75
+      }
+    },
+    {
+      "type": "line",
+      "seriesLayoutBy": "row",
+      "stack": "all",
+      "smooth": true,
+      "symbol": "none",
+      "color": "#0D9488",
+      "lineStyle": {
+        "width": 1.5
+      },
+      "areaStyle": {
+        "opacity": 0.75
+      }
+    },
+    {
+      "type": "line",
+      "seriesLayoutBy": "row",
+      "stack": "all",
+      "smooth": true,
+      "symbol": "none",
+      "color": "#F97362",
+      "lineStyle": {
+        "width": 1.5
+      },
+      "areaStyle": {
+        "opacity": 0.75
+      }
+    },
+    {
+      "type": "line",
+      "seriesLayoutBy": "row",
+      "stack": "all",
+      "smooth": true,
+      "symbol": "none",
+      "color": "#F59E0B",
+      "lineStyle": {
+        "width": 1.5
+      },
+      "areaStyle": {
+        "opacity": 0.75
+      }
+    },
+    {
+      "type": "line",
+      "seriesLayoutBy": "row",
+      "stack": "all",
+      "smooth": true,
+      "symbol": "none",
+      "color": "#8B5CF6",
+      "lineStyle": {
+        "width": 1.5
+      },
+      "areaStyle": {
+        "opacity": 0.75
+      }
+    },
+    {
+      "type": "bar",
+      "datasetIndex": 1,
+      "xAxisIndex": 1,
+      "yAxisIndex": 1,
+      "encode": {
+        "x": "Jun",
+        "y": "Genre"
+      },
+      "barWidth": 10,
+      "colorBy": "data",
+      "color": [
+        "#F59E0B",
+        "#F97362",
+        "#8B5CF6",
+        "#0D9488",
+        "#4F46E5"
+      ],
+      "itemStyle": {
+        "borderRadius": 5
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "fontSize": 11
+      },
+      "tooltip": {
+        "show": false
+      }
+    },
+    {
+      "type": "pie",
+      "radius": [
+        "18%",
+        "27%"
+      ],
+      "center": [
+        "78%",
+        "35%"
+      ],
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ],
+      "padAngle": 2,
+      "percentPrecision": 0,
+      "itemStyle": {
+        "borderRadius": 4
+      },
+      "encode": {
+        "itemName": "Genre",
+        "value": "Jun"
+      },
+      "label": {
+        "formatter": "{d}%",
+        "fontSize": 11
+      },
+      "labelLine": {
+        "length": 6,
+        "length2": 6
+      }
+    }
+  ]
+}

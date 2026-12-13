@@ -1,0 +1,171 @@
+{
+  "title": {
+    "text": "Sleep on weekdays and weekends",
+    "subtext": "Hours per night by age group, sleep diary study",
+    "left": 24,
+    "top": 16
+  },
+  "tooltip": {
+    "trigger": "item"
+  },
+  "legend": {
+    "right": 24,
+    "top": 24
+  },
+  "grid": {
+    "left": 56,
+    "right": 32,
+    "top": 96,
+    "bottom": 48
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "18–24",
+      "25–34",
+      "35–49",
+      "50–64",
+      "65+"
+    ],
+    "axisTick": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 4,
+    "max": 11,
+    "name": "hours",
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "Weekdays",
+      "type": "boxplot",
+      "boxWidth": [
+        10,
+        28
+      ],
+      "color": "#4F46E5",
+      "itemStyle": {
+        "color": "rgba(79, 70, 229, 0.18)",
+        "borderColor": "#4F46E5",
+        "borderWidth": 2
+      },
+      "data": [
+        [
+          5.4,
+          6.5,
+          7,
+          7.4,
+          8.4
+        ],
+        [
+          5.8,
+          6.4,
+          6.8,
+          7.1,
+          7.8
+        ],
+        [
+          5.5,
+          6.4,
+          6.8,
+          7,
+          7.6
+        ],
+        [
+          5.5,
+          6.3,
+          6.9,
+          7.2,
+          8
+        ],
+        [
+          5.6,
+          6.7,
+          7.1,
+          7.5,
+          8.8
+        ]
+      ],
+      "markArea": {
+        "silent": true,
+        "itemStyle": {
+          "color": "rgba(13, 148, 136, 0.1)"
+        },
+        "label": {
+          "color": "#0D9488",
+          "position": "insideTopLeft"
+        },
+        "data": [
+          [
+            {
+              "name": "Recommended 7–9 h",
+              "yAxis": 7
+            },
+            {
+              "yAxis": 9
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Weekends",
+      "type": "boxplot",
+      "boxWidth": [
+        10,
+        28
+      ],
+      "color": "#F97362",
+      "itemStyle": {
+        "color": "rgba(249, 115, 98, 0.2)",
+        "borderColor": "#F97362",
+        "borderWidth": 2
+      },
+      "data": [
+        [
+          6.8,
+          8.1,
+          8.9,
+          9.6,
+          10.4
+        ],
+        [
+          6.2,
+          7.5,
+          8.1,
+          8.8,
+          9.8
+        ],
+        [
+          5.7,
+          6.8,
+          7.5,
+          8.3,
+          9.6
+        ],
+        [
+          5.8,
+          6.4,
+          7.1,
+          7.9,
+          8.9
+        ],
+        [
+          5.7,
+          6.1,
+          7.2,
+          7.8,
+          9
+        ]
+      ]
+    }
+  ]
+}

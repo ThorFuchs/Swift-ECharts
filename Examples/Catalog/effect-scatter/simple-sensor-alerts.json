@@ -1,0 +1,45 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Sensor alerts"
+  },
+  "xAxis": {
+    "type": "value",
+    "name": "Hour"
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "°C"
+  },
+  "series": [
+    {
+      "type": "effectScatter",
+      "symbolSize": 16,
+      "rippleEffect": {
+        "scale": 3
+      },
+      "data": [
+        [
+          2,
+          31
+        ],
+        [
+          7,
+          34
+        ],
+        [
+          11,
+          38
+        ],
+        [
+          15,
+          35
+        ],
+        [
+          21,
+          30
+        ]
+      ]
+    }
+  ]
+}

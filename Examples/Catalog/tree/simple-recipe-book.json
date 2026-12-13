@@ -1,0 +1,65 @@
+{
+  "title": {
+    "left": 16,
+    "text": "A family recipe book"
+  },
+  "series": [
+    {
+      "type": "tree",
+      "orient": "TB",
+      "top": 70,
+      "bottom": 60,
+      "left": 40,
+      "right": 40,
+      "symbolSize": 10,
+      "label": {
+        "position": "top"
+      },
+      "leaves": {
+        "label": {
+          "position": "bottom"
+        }
+      },
+      "data": [
+        {
+          "name": "Recipes",
+          "children": [
+            {
+              "name": "Soups",
+              "children": [
+                {
+                  "name": "Lentil"
+                },
+                {
+                  "name": "Leek"
+                }
+              ]
+            },
+            {
+              "name": "Mains",
+              "children": [
+                {
+                  "name": "Stew"
+                },
+                {
+                  "name": "Pie"
+                },
+                {
+                  "name": "Risotto"
+                }
+              ]
+            },
+            {
+              "name": "Desserts",
+              "children": [
+                {
+                  "name": "Crumble"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

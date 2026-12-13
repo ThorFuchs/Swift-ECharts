@@ -1,0 +1,581 @@
+{
+  "title": {
+    "text": "Recycling mix by district and season",
+    "subtext": "Share of collected tonnes",
+    "left": 24,
+    "top": 16
+  },
+  "legend": {
+    "right": 24,
+    "top": 24,
+    "data": [
+      "Paper",
+      "Glass",
+      "Plastic",
+      "Food"
+    ]
+  },
+  "matrix": {
+    "top": 90,
+    "bottom": 24,
+    "left": 24,
+    "right": 24,
+    "x": {
+      "data": [
+        {
+          "value": "Cold",
+          "children": [
+            "Winter",
+            "Spring"
+          ]
+        },
+        {
+          "value": "Warm",
+          "children": [
+            "Summer",
+            "Autumn"
+          ]
+        }
+      ],
+      "label": {
+        "fontWeight": "bold"
+      }
+    },
+    "y": {
+      "data": [
+        "Old Town",
+        "Riverside",
+        "Uplands"
+      ],
+      "label": {
+        "fontWeight": "bold"
+      }
+    },
+    "backgroundStyle": {
+      "borderColor": "rgba(128, 128, 128, 0.35)"
+    },
+    "body": {
+      "itemStyle": {
+        "borderColor": "rgba(128, 128, 128, 0.2)"
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Winter",
+        "Old Town"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 36
+        },
+        {
+          "name": "Glass",
+          "value": 13
+        },
+        {
+          "name": "Plastic",
+          "value": 24
+        },
+        {
+          "name": "Food",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Spring",
+        "Old Town"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 30
+        },
+        {
+          "name": "Glass",
+          "value": 13
+        },
+        {
+          "name": "Plastic",
+          "value": 17
+        },
+        {
+          "name": "Food",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Summer",
+        "Old Town"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 25
+        },
+        {
+          "name": "Glass",
+          "value": 17
+        },
+        {
+          "name": "Plastic",
+          "value": 30
+        },
+        {
+          "name": "Food",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Autumn",
+        "Old Town"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 31
+        },
+        {
+          "name": "Glass",
+          "value": 19
+        },
+        {
+          "name": "Plastic",
+          "value": 28
+        },
+        {
+          "name": "Food",
+          "value": 20
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Winter",
+        "Riverside"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 41
+        },
+        {
+          "name": "Glass",
+          "value": 17
+        },
+        {
+          "name": "Plastic",
+          "value": 25
+        },
+        {
+          "name": "Food",
+          "value": 21
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Spring",
+        "Riverside"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 35
+        },
+        {
+          "name": "Glass",
+          "value": 12
+        },
+        {
+          "name": "Plastic",
+          "value": 24
+        },
+        {
+          "name": "Food",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Summer",
+        "Riverside"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 20
+        },
+        {
+          "name": "Glass",
+          "value": 11
+        },
+        {
+          "name": "Plastic",
+          "value": 18
+        },
+        {
+          "name": "Food",
+          "value": 23
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Autumn",
+        "Riverside"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 21
+        },
+        {
+          "name": "Glass",
+          "value": 24
+        },
+        {
+          "name": "Plastic",
+          "value": 14
+        },
+        {
+          "name": "Food",
+          "value": 18
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Winter",
+        "Uplands"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 22
+        },
+        {
+          "name": "Glass",
+          "value": 14
+        },
+        {
+          "name": "Plastic",
+          "value": 21
+        },
+        {
+          "name": "Food",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Spring",
+        "Uplands"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 31
+        },
+        {
+          "name": "Glass",
+          "value": 14
+        },
+        {
+          "name": "Plastic",
+          "value": 22
+        },
+        {
+          "name": "Food",
+          "value": 21
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Summer",
+        "Uplands"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 26
+        },
+        {
+          "name": "Glass",
+          "value": 24
+        },
+        {
+          "name": "Plastic",
+          "value": 28
+        },
+        {
+          "name": "Food",
+          "value": 18
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "matrix",
+      "coord": [
+        "Autumn",
+        "Uplands"
+      ],
+      "radius": [
+        "48%",
+        "86%"
+      ],
+      "padAngle": 2,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B"
+      ],
+      "itemStyle": {
+        "borderRadius": 3
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Paper",
+          "value": 36
+        },
+        {
+          "name": "Glass",
+          "value": 18
+        },
+        {
+          "name": "Plastic",
+          "value": 15
+        },
+        {
+          "name": "Food",
+          "value": 26
+        }
+      ]
+    }
+  ]
+}

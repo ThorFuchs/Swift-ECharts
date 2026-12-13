@@ -1,0 +1,292 @@
+{
+  "title": [
+    {
+      "text": "Habitability of three exoplanets",
+      "subtext": "Survey scores from 0 to 100",
+      "left": 24,
+      "top": 16
+    },
+    {
+      "text": "Ocean world Thessaly b",
+      "left": "26%",
+      "top": "90%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 13,
+        "color": "#0D9488"
+      }
+    },
+    {
+      "text": "Rocky worlds Orrin c and d",
+      "left": "74%",
+      "top": "90%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 13,
+        "color": "#8B5CF6"
+      }
+    }
+  ],
+  "legend": {
+    "right": 24,
+    "top": 24,
+    "data": [
+      "Orrin c",
+      "Orrin d"
+    ]
+  },
+  "radar": [
+    {
+      "indicator": [
+        {
+          "name": "Water",
+          "max": 100
+        },
+        {
+          "name": "Warmth",
+          "max": 100
+        },
+        {
+          "name": "Gravity",
+          "max": 100
+        },
+        {
+          "name": "Air",
+          "max": 100
+        },
+        {
+          "name": "Magnetism",
+          "max": 100
+        },
+        {
+          "name": "Calm star",
+          "max": 100
+        }
+      ],
+      "radius": "50%",
+      "splitNumber": 5,
+      "axisName": {
+        "formatter": "{n|{value}}",
+        "rich": {
+          "n": {
+            "fontSize": 12,
+            "padding": [
+              2,
+              6
+            ],
+            "borderRadius": 8,
+            "backgroundColor": "rgba(128, 128, 128, 0.14)"
+          }
+        }
+      },
+      "splitLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      },
+      "splitArea": {
+        "areaStyle": {
+          "color": [
+            "rgba(128, 128, 128, 0.02)",
+            "rgba(128, 128, 128, 0.07)"
+          ]
+        }
+      },
+      "axisLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      },
+      "center": [
+        "26%",
+        "54%"
+      ]
+    },
+    {
+      "indicator": [
+        {
+          "name": "Water",
+          "max": 100
+        },
+        {
+          "name": "Warmth",
+          "max": 100
+        },
+        {
+          "name": "Gravity",
+          "max": 100
+        },
+        {
+          "name": "Air",
+          "max": 100
+        },
+        {
+          "name": "Magnetism",
+          "max": 100
+        },
+        {
+          "name": "Calm star",
+          "max": 100
+        }
+      ],
+      "radius": "50%",
+      "splitNumber": 5,
+      "axisName": {
+        "formatter": "{n|{value}}",
+        "rich": {
+          "n": {
+            "fontSize": 12,
+            "padding": [
+              2,
+              6
+            ],
+            "borderRadius": 8,
+            "backgroundColor": "rgba(128, 128, 128, 0.14)"
+          }
+        }
+      },
+      "splitLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      },
+      "splitArea": {
+        "areaStyle": {
+          "color": [
+            "rgba(128, 128, 128, 0.02)",
+            "rgba(128, 128, 128, 0.07)"
+          ]
+        }
+      },
+      "axisLine": {
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.25)"
+        }
+      },
+      "center": [
+        "74%",
+        "54%"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "type": "radar",
+      "radarIndex": 0,
+      "color": "#0D9488",
+      "symbol": "circle",
+      "symbolSize": 6,
+      "lineStyle": {
+        "width": 2.5
+      },
+      "data": [
+        {
+          "name": "Thessaly b",
+          "value": [
+            86,
+            72,
+            64,
+            58,
+            80,
+            91
+          ],
+          "areaStyle": {
+            "color": {
+              "type": "radial",
+              "x": 0.5,
+              "y": 0.5,
+              "r": 0.7,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(13, 148, 136, 0.05)"
+                },
+                {
+                  "offset": 1,
+                  "color": "rgba(13, 148, 136, 0.55)"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "radar",
+      "radarIndex": 1,
+      "symbol": "none",
+      "lineStyle": {
+        "width": 2.5
+      },
+      "data": [
+        {
+          "name": "Orrin c",
+          "value": [
+            41,
+            88,
+            79,
+            70,
+            35,
+            66
+          ],
+          "itemStyle": {
+            "color": "#8B5CF6"
+          },
+          "areaStyle": {
+            "color": {
+              "type": "radial",
+              "x": 0.5,
+              "y": 0.5,
+              "r": 0.7,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(139, 92, 246, 0.05)"
+                },
+                {
+                  "offset": 1,
+                  "color": "rgba(139, 92, 246, 0.55)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Orrin d",
+          "value": [
+            62,
+            45,
+            92,
+            38,
+            72,
+            66
+          ],
+          "itemStyle": {
+            "color": "#F97362"
+          },
+          "lineStyle": {
+            "type": "dashed"
+          },
+          "areaStyle": {
+            "color": {
+              "type": "radial",
+              "x": 0.5,
+              "y": 0.5,
+              "r": 0.7,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(249, 115, 98, 0.05)"
+                },
+                {
+                  "offset": 1,
+                  "color": "rgba(249, 115, 98, 0.55)"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

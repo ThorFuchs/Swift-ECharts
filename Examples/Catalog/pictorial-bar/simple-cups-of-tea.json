@@ -1,0 +1,47 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Cups of tea a day"
+  },
+  "grid": {
+    "left": 90,
+    "right": 40
+  },
+  "xAxis": {
+    "type": "value",
+    "max": 6,
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "data": [
+      "Morgan",
+      "Priya",
+      "Sam",
+      "Tove"
+    ],
+    "axisTick": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "pictorialBar",
+      "symbol": "path://M4 6 H22 V16 A7 7 0 0 1 15 23 H11 A7 7 0 0 1 4 16 Z M22 9 H25 A3 3 0 0 1 25 15 H22 Z",
+      "symbolRepeat": true,
+      "symbolSize": [
+        26,
+        24
+      ],
+      "symbolMargin": 6,
+      "data": [
+        2,
+        5,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Bus network on a city grid",
+    "subtext": "Blocks of 200 m"
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "grid": {
+    "left": 48,
+    "right": 32,
+    "top": 80,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 20,
+    "interval": 2,
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 16,
+    "interval": 2,
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "Route 1",
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "polyline": true,
+      "color": "#4F46E5",
+      "symbol": [
+        "none",
+        "arrow"
+      ],
+      "symbolSize": 10,
+      "lineStyle": {
+        "width": 4,
+        "opacity": 0.9,
+        "cap": "round",
+        "join": "round"
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              12,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 2",
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "polyline": true,
+      "color": "#F97362",
+      "symbol": [
+        "none",
+        "arrow"
+      ],
+      "symbolSize": 10,
+      "lineStyle": {
+        "width": 4,
+        "opacity": 0.9,
+        "cap": "round",
+        "join": "round"
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              1,
+              11
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              15,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 3",
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "polyline": true,
+      "color": "#0D9488",
+      "symbol": [
+        "none",
+        "arrow"
+      ],
+      "symbolSize": 10,
+      "lineStyle": {
+        "width": 4,
+        "opacity": 0.9,
+        "cap": "round",
+        "join": "round"
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              14,
+              11
+            ],
+            [
+              18,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stops",
+      "type": "scatter",
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#fff",
+        "borderColor": "#64748B",
+        "borderWidth": 2
+      },
+      "z": 5,
+      "data": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          18,
+          11
+        ]
+      ]
+    }
+  ]
+}

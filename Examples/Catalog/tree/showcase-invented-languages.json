@@ -1,0 +1,430 @@
+{
+  "title": {
+    "text": "{t|Proto-Vael}\n{s|and its descendants}",
+    "left": 24,
+    "top": 16,
+    "textStyle": {
+      "rich": {
+        "t": {
+          "fontSize": 20,
+          "lineHeight": 26,
+          "fontWeight": "bold"
+        },
+        "s": {
+          "fontSize": 12,
+          "lineHeight": 18,
+          "opacity": 0.65
+        }
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "tree",
+      "layout": "radial",
+      "top": "12%",
+      "bottom": "12%",
+      "symbol": "circle",
+      "initialTreeDepth": -1,
+      "lineStyle": {
+        "width": 2,
+        "curveness": 0.5
+      },
+      "label": {
+        "fontSize": 12
+      },
+      "data": [
+        {
+          "name": "Proto-Vael",
+          "symbolSize": 22,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "borderColor": "#F59E0B"
+          },
+          "label": {
+            "fontWeight": "bold",
+            "fontSize": 13
+          },
+          "children": [
+            {
+              "name": "Coastal",
+              "itemStyle": {
+                "color": "#0D9488",
+                "borderColor": "#0D9488"
+              },
+              "lineStyle": {
+                "color": "rgba(13, 148, 136, 0.6)"
+              },
+              "symbolSize": 15,
+              "children": [
+                {
+                  "name": "Saltic",
+                  "itemStyle": {
+                    "color": "#0D9488",
+                    "borderColor": "#0D9488"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(13, 148, 136, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Old Saltic",
+                      "itemStyle": {
+                        "color": "#0D9488",
+                        "borderColor": "#0D9488"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(13, 148, 136, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Marrow",
+                      "itemStyle": {
+                        "color": "#0D9488",
+                        "borderColor": "#0D9488"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(13, 148, 136, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Tidewick",
+                      "itemStyle": {
+                        "color": "#0D9488",
+                        "borderColor": "#0D9488"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(13, 148, 136, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                },
+                {
+                  "name": "Brine",
+                  "itemStyle": {
+                    "color": "#0D9488",
+                    "borderColor": "#0D9488"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(13, 148, 136, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Low Brine",
+                      "itemStyle": {
+                        "color": "#0D9488",
+                        "borderColor": "#0D9488"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(13, 148, 136, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "High Brine",
+                      "itemStyle": {
+                        "color": "#0D9488",
+                        "borderColor": "#0D9488"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(13, 148, 136, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Highland",
+              "itemStyle": {
+                "color": "#4F46E5",
+                "borderColor": "#4F46E5"
+              },
+              "lineStyle": {
+                "color": "rgba(79, 70, 229, 0.6)"
+              },
+              "symbolSize": 15,
+              "children": [
+                {
+                  "name": "Cairnish",
+                  "itemStyle": {
+                    "color": "#4F46E5",
+                    "borderColor": "#4F46E5"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(79, 70, 229, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Peakspeech",
+                      "itemStyle": {
+                        "color": "#4F46E5",
+                        "borderColor": "#4F46E5"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(79, 70, 229, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Scree",
+                      "itemStyle": {
+                        "color": "#4F46E5",
+                        "borderColor": "#4F46E5"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(79, 70, 229, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Ridgecant",
+                      "itemStyle": {
+                        "color": "#4F46E5",
+                        "borderColor": "#4F46E5"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(79, 70, 229, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                },
+                {
+                  "name": "Fellic",
+                  "itemStyle": {
+                    "color": "#4F46E5",
+                    "borderColor": "#4F46E5"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(79, 70, 229, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Tarnish",
+                      "itemStyle": {
+                        "color": "#4F46E5",
+                        "borderColor": "#4F46E5"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(79, 70, 229, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Moss",
+                      "itemStyle": {
+                        "color": "#4F46E5",
+                        "borderColor": "#4F46E5"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(79, 70, 229, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "River",
+              "itemStyle": {
+                "color": "#F97362",
+                "borderColor": "#F97362"
+              },
+              "lineStyle": {
+                "color": "rgba(249, 115, 98, 0.6)"
+              },
+              "symbolSize": 15,
+              "children": [
+                {
+                  "name": "Delta",
+                  "itemStyle": {
+                    "color": "#F97362",
+                    "borderColor": "#F97362"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(249, 115, 98, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Silt",
+                      "itemStyle": {
+                        "color": "#F97362",
+                        "borderColor": "#F97362"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(249, 115, 98, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Reedtongue",
+                      "itemStyle": {
+                        "color": "#F97362",
+                        "borderColor": "#F97362"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(249, 115, 98, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Ford",
+                      "itemStyle": {
+                        "color": "#F97362",
+                        "borderColor": "#F97362"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(249, 115, 98, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                },
+                {
+                  "name": "Upland",
+                  "itemStyle": {
+                    "color": "#F97362",
+                    "borderColor": "#F97362"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(249, 115, 98, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Springer",
+                      "itemStyle": {
+                        "color": "#F97362",
+                        "borderColor": "#F97362"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(249, 115, 98, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Rill",
+                      "itemStyle": {
+                        "color": "#F97362",
+                        "borderColor": "#F97362"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(249, 115, 98, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Forest",
+              "itemStyle": {
+                "color": "#8B5CF6",
+                "borderColor": "#8B5CF6"
+              },
+              "lineStyle": {
+                "color": "rgba(139, 92, 246, 0.6)"
+              },
+              "symbolSize": 15,
+              "children": [
+                {
+                  "name": "Loamic",
+                  "itemStyle": {
+                    "color": "#8B5CF6",
+                    "borderColor": "#8B5CF6"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(139, 92, 246, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Barkish",
+                      "itemStyle": {
+                        "color": "#8B5CF6",
+                        "borderColor": "#8B5CF6"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(139, 92, 246, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Fernspeak",
+                      "itemStyle": {
+                        "color": "#8B5CF6",
+                        "borderColor": "#8B5CF6"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(139, 92, 246, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                },
+                {
+                  "name": "Canopy",
+                  "itemStyle": {
+                    "color": "#8B5CF6",
+                    "borderColor": "#8B5CF6"
+                  },
+                  "lineStyle": {
+                    "color": "rgba(139, 92, 246, 0.6)"
+                  },
+                  "symbolSize": 10,
+                  "children": [
+                    {
+                      "name": "Bough",
+                      "itemStyle": {
+                        "color": "#8B5CF6",
+                        "borderColor": "#8B5CF6"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(139, 92, 246, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Leafcant",
+                      "itemStyle": {
+                        "color": "#8B5CF6",
+                        "borderColor": "#8B5CF6"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(139, 92, 246, 0.6)"
+                      },
+                      "symbolSize": 6
+                    },
+                    {
+                      "name": "Hollow",
+                      "itemStyle": {
+                        "color": "#8B5CF6",
+                        "borderColor": "#8B5CF6"
+                      },
+                      "lineStyle": {
+                        "color": "rgba(139, 92, 246, 0.6)"
+                      },
+                      "symbolSize": 6
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
