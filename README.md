@@ -78,6 +78,13 @@ let svg = try EChartsEngine.shared.svg(source, options: options)
 Functions can't be expressed in JSON, so use ECharts' string templates such as
 `"{b}: {c}"` for formatters. Maps need GeoJSON, which isn't bundled.
 
+Output is a still image with animation off, so effects that exist only as
+animation don't show: the ripples of an `effectScatter` series stay hidden
+under their symbols, and the moving symbols and trails of a `lines` effect
+aren't drawn. Problems in the bundled ECharts that the package doesn't
+patch, such as low-contrast default chord labels in the light theme, are listed
+in [Known upstream issues](Documentation/KNOWN-UPSTREAM-ISSUES.md).
+
 ## Examples
 
 [`Examples/Catalog`](Examples/Catalog) holds the official example catalogue:
