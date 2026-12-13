@@ -63,8 +63,10 @@ let svg = try EChartsEngine.shared.svg(source, options: options)
 ```
 
 - **Themes.** `.default`, `.dark`, or `.custom(EChartsThemeColors(palette:background:text:axis:grid:))`.
-  `lockTheme` (default `true`) ignores the chart's top-level `color`,
-  `backgroundColor`, `darkMode` and `textStyle`, so the app's style applies.
+  `lockTheme` (default `true`) ignores the chart's top-level `backgroundColor`,
+  `darkMode` and `textStyle`, so the app's background, text and axis colours
+  and font apply. A top-level `color` palette still colours the series, as a
+  `color` on each series would, in place of the theme's palette.
 - **Diagnostics.** `EChartsError.parse` carries an `EChartsDiagnostic`; JSON
   errors and rejected resources have a line, column and UTF-16 offset.
 - **Caching.** Artwork and rejected charts are cached by the exact source bytes

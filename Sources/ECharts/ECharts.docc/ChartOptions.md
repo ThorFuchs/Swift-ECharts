@@ -29,9 +29,12 @@ let options = EChartsOptions(width: 640, height: 360, theme: .custom(colors), fo
 ```
 
 By default, ``EChartsOptions/lockTheme`` keeps the app's style: the chart's
-top-level `color`, `backgroundColor`, `darkMode` and `textStyle` are ignored,
-while colors on series, axes and data items still apply. The background is
-transparent unless a custom theme sets one.
+top-level `backgroundColor`, `darkMode` and `textStyle` are ignored, so the
+theme's background, text and axis colors and the font apply. The chart's own
+colors still apply: a top-level `color` palette colors the series in place of
+the theme's palette, as a `color` on each series would, and colors on series,
+axes and data items apply too. The background is transparent unless a custom
+theme sets one.
 
 ## Rely on reproducible output
 

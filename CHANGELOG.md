@@ -11,6 +11,12 @@
   The hyperlink keys `link` and `sublink` are still rejected everywhere else:
   ECharts opens them from titles and from treemap and sunburst nodes, and
   inherits them from the series and the top level.
+- `lockTheme` no longer drops a chart's top-level `color` palette: it colours
+  the series, as a `color` on each series already did, in place of the theme's
+  palette. The chart's `backgroundColor`, `darkMode` and `textStyle` are still
+  ignored, so the theme's background, text and axis colours and the app's font
+  apply. `ArtworkKey.currentRevision` is 3 on macOS and iOS (2 elsewhere), so
+  stored artwork is drawn again.
 
 ## 0.2.0 (2026-12-13)
 

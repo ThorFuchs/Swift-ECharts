@@ -13,10 +13,11 @@ public struct ArtworkKey: Hashable, Codable, Sendable {
     /// The renderer's output revision. It changes when artwork for the same
     /// inputs changes, so entries from an older version of the package miss.
     public static let currentRevision: Int = {
+        // +1: the chart's top-level `color` applies under `lockTheme`.
         #if canImport(VectorKit)
-        2  // PDF from Swift-VectorKit
+        3  // PDF from Swift-VectorKit
         #else
-        1
+        2
         #endif
     }()
 
