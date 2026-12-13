@@ -8,9 +8,11 @@ import JSON
 /// [Swift-JSON](https://github.com/thorfuchs/Swift-JSON) with finite limits.
 /// JSON can't contain JavaScript functions, so no chart can run code. Duplicate
 /// keys are rejected, so the engine never has to pick one of two values. Strings
-/// that refer to an external resource and the `link` and `sublink` keys are
-/// rejected, so a chart never loads anything and its SVG contains no external
-/// references. Errors carry the UTF-16 offset of the problem.
+/// that refer to an external resource and the hyperlink keys `link` and
+/// `sublink` are rejected, so a chart never loads or opens anything and its SVG
+/// contains no external references. The one exception is `link` directly in an
+/// `axisPointer` object, which links axis pointers by axis index, id or name and
+/// must be an array or object. Errors carry the UTF-16 offset of the problem.
 enum ChartSource {
     /// The deepest nesting of objects and arrays accepted.
     static let maximumDepth = 128
@@ -18,8 +20,25 @@ enum ChartSource {
     /// URL schemes and prefixes that refer to a resource outside the chart.
     static let externalPrefixes = ["image://", "http:", "https:", "data:", "file:", "ftp:", "blob:", "javascript:", "//"]
 
-    /// Keys that turn titles into links.
+    /// Keys whose value ECharts 6.1 opens with `window.open`: `title.link` and
+    /// `title.sublink`, and `link` on treemap and sunburst nodes (with
+    /// `nodeClick: "link"`). ECharts' option inheritance reads them from the
+    /// series, its levels and the top level too, so they are rejected anywhere.
     static let linkKeys: Set<String> = ["link", "sublink"]
+
+    /// Whether `key` in an object that is the value of `parentKey` (or an item of
+    /// an array that is) is a hyperlink. `axisPointer.link` only groups axes, and
+    /// ECharts reads no URL from it, so an array or object there is allowed.
+    static func isLink(_ key: String, value: JSON, parentKey: String?) -> Bool {
+        guard linkKeys.contains(key) else { return false }
+        if key == "link", parentKey == "axisPointer" {
+            switch value {
+            case .array, .object: return false
+            default: return true
+            }
+        }
+        return true
+    }
 
     /// The parser limits: Swift-JSON's balanced profile with the chart depth bound
     /// and the offline work quotas, so a data-heavy chart up to
@@ -68,7 +87,8 @@ enum ChartSource {
     }
 
     /// The first rejected string or key in document order.
-    static func firstViolation(in value: JSON, path: inout [JSONLocationComponent]) -> Violation? {
+    /// `parentKey` is the key whose value contains `value`, looking through arrays.
+    static func firstViolation(in value: JSON, path: inout [JSONLocationComponent], parentKey: String? = nil) -> Violation? {
         switch value {
         case .string(let text) where isExternalReference(text):
             return Violation(message: "External resources aren't allowed in a chart: \"\(text.prefix(60))\"", path: path, kind: .value)
@@ -76,16 +96,16 @@ enum ChartSource {
             for member in object {
                 path.append(.key(member.key))
                 defer { path.removeLast() }
-                if linkKeys.contains(member.key.string) {
+                if isLink(member.key.string, value: member.value, parentKey: parentKey) {
                     return Violation(message: "Links aren't allowed in a chart: \"\(member.key.string)\"", path: path, kind: .memberKey)
                 }
-                if let found = firstViolation(in: member.value, path: &path) { return found }
+                if let found = firstViolation(in: member.value, path: &path, parentKey: member.key.string) { return found }
             }
         case .array(let items):
             for (index, item) in items.enumerated() {
                 path.append(.index(index))
                 defer { path.removeLast() }
-                if let found = firstViolation(in: item, path: &path) { return found }
+                if let found = firstViolation(in: item, path: &path, parentKey: parentKey) { return found }
             }
         default:
             break

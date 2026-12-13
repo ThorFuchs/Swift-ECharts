@@ -88,7 +88,9 @@ copies the catalogue into its app.
 ## How it works
 
 1. Swift validates the JSON with exact positions and rejects external
-   resources (`http:`, `https:`, `data:`, `file:`, `image://`, `url(`, link keys).
+   resources (`http:`, `https:`, `data:`, `file:`, `image://`, `url(`) and the
+   hyperlink keys `link` and `sublink`; `axisPointer.link`, which only links axes
+   across grids, is allowed.
 2. A long-lived JavaScriptCore context runs ECharts' server-side SVG renderer
    with animation off, a fixed random seed and CoreText text measurement, and
    renames generated names under the chart's ID prefix.

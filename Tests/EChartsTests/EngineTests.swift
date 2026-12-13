@@ -51,6 +51,13 @@ import Testing
         #expect(series.contains("#0000ff"))
     }
 
+    @Test func axisPointerLinkRenders() throws {
+        let source = ##"{"axisPointer": {"link": [{"xAxisIndex": "all"}]}, "grid": [{"bottom": "55%"}, {"top": "55%"}], "xAxis": [{"data": ["a", "b"]}, {"data": ["a", "b"], "gridIndex": 1}], "yAxis": [{}, {"gridIndex": 1}], "series": [{"type": "line", "data": [1, 2]}, {"type": "bar", "data": [2, 1], "xAxisIndex": 1, "yAxisIndex": 1}]}"##
+        try ChartSource.validate(source)
+        let svg = try engine.svg(source)
+        #expect(svg.contains("<path") && XMLParser(data: Data(svg.utf8)).parse())
+    }
+
     @Test func themesApply() throws {
         let colors = EChartsThemeColors(palette: ["#123456"], background: "#fefefe", text: "#abcdef", axis: "#654321", grid: "#eeeeee")
         let custom = try engine.svg(Samples.bar, options: EChartsOptions(theme: .custom(colors)))

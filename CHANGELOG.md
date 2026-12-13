@@ -7,6 +7,10 @@
   `catalog.json` manifest that Swift-Diagram-Gallery copies. `CatalogTests`
   checks the manifest and renders every example to SVG in both themes and to
   PDF artwork.
+- `axisPointer.link` is allowed, so axis pointers can be linked across grids.
+  The hyperlink keys `link` and `sublink` are still rejected everywhere else:
+  ECharts opens them from titles and from treemap and sunburst nodes, and
+  inherits them from the series and the top level.
 
 ## 0.2.0 (2026-12-13)
 
