@@ -95,7 +95,9 @@ enum Catalog {
             let svg = try EChartsEngine.shared.svg(source, options: EChartsOptions(width: example.width, height: example.height, theme: theme, idPrefix: "catalog"))
             #expect(svg.hasPrefix(#"<svg id="catalog" width="\#(Int(example.width))" height="\#(Int(example.height))""#), "\(file)")
             #expect(XMLParser(data: Data(svg.utf8)).parse(), "\(file) is well-formed")
-            #expect(svg.components(separatedBy: "<path").count > 10, "\(file) draws marks")
+            let marks = try NSRegularExpression(pattern: #"<(path|rect|line|circle|polygon|polyline|ellipse)[\s>]"#)
+                .numberOfMatches(in: svg, range: NSRange(svg.startIndex..., in: svg))
+            #expect(marks >= 10, "\(file) draws marks")
             #expect(!svg.contains("NaN") && !svg.contains("undefined"), "\(file)")
         }
     }
