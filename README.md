@@ -114,6 +114,18 @@ with hardware and load):
   Simulator and builds for the visionOS Simulator.
 - SwiftUI, WebKit and JavaScriptCore; Linux and tvOS aren't supported.
 
+## Security and limits
+
+Charts are strict JSON, so they can't contain JavaScript functions. Strings that
+refer to an external resource and the `link` keys are rejected, so a chart never
+loads anything. The package writes and escapes the SVG itself, and
+JavaScriptCore runs ECharts without a DOM, network or file access. Sources are
+limited to 1,000,000 characters and 128 levels of nesting.
+
+See the [security guide](Sources/ECharts/ECharts.docc/SecurityAndLimits.md) for
+the details and their limits, and report vulnerabilities privately as described
+in [SECURITY.md](SECURITY.md).
+
 ## Documentation
 
 The DocC reference and guides are published on the
