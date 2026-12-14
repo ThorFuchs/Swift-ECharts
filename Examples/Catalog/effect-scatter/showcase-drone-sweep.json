@@ -1,0 +1,287 @@
+{
+  "title": {
+    "text": "Harbour airspace",
+    "subtext": "Contacts within 5 km, alerts in coral",
+    "left": 24,
+    "top": 16
+  },
+  "polar": {
+    "radius": "78%",
+    "center": [
+      "50%",
+      "55%"
+    ]
+  },
+  "angleAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 360,
+    "startAngle": 90,
+    "interval": 45,
+    "clockwise": true,
+    "axisLabel": {
+      "formatter": "{value}°"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(13, 148, 136, 0.25)"
+      }
+    },
+    "axisLine": {
+      "lineStyle": {
+        "color": "rgba(13, 148, 136, 0.6)"
+      }
+    }
+  },
+  "radiusAxis": {
+    "min": 0,
+    "max": 5,
+    "interval": 1,
+    "axisLabel": {
+      "formatter": "{value} km",
+      "fontSize": 10
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(13, 148, 136, 0.25)",
+        "type": "dashed"
+      }
+    },
+    "axisLine": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "name": "Sweep",
+      "type": "pie",
+      "silent": true,
+      "radius": [
+        0,
+        "78%"
+      ],
+      "center": [
+        "50%",
+        "55%"
+      ],
+      "startAngle": 90,
+      "clockwise": true,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 38,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(13, 148, 136, 0)"
+                },
+                {
+                  "offset": 1,
+                  "color": "rgba(13, 148, 136, 0.35)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "value": 322,
+          "itemStyle": {
+            "color": "rgba(0, 0, 0, 0)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Contacts",
+      "type": "scatter",
+      "coordinateSystem": "polar",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#0D9488",
+        "opacity": 0.85
+      },
+      "data": [
+        [
+          2.41,
+          9
+        ],
+        [
+          0.88,
+          61
+        ],
+        [
+          4.12,
+          87
+        ],
+        [
+          1.88,
+          33
+        ],
+        [
+          2.69,
+          187
+        ],
+        [
+          2.37,
+          185
+        ],
+        [
+          2.63,
+          124
+        ],
+        [
+          1.62,
+          2
+        ],
+        [
+          3.17,
+          126
+        ],
+        [
+          3.71,
+          319
+        ],
+        [
+          3.26,
+          149
+        ],
+        [
+          4.01,
+          91
+        ],
+        [
+          4.22,
+          65
+        ],
+        [
+          2.13,
+          63
+        ],
+        [
+          1.57,
+          50
+        ],
+        [
+          3.3,
+          237
+        ],
+        [
+          2.09,
+          325
+        ],
+        [
+          1.41,
+          300
+        ],
+        [
+          3.43,
+          115
+        ],
+        [
+          2.66,
+          233
+        ],
+        [
+          2.31,
+          78
+        ],
+        [
+          1.15,
+          257
+        ]
+      ]
+    },
+    {
+      "name": "Halo",
+      "type": "scatter",
+      "coordinateSystem": "polar",
+      "symbolSize": 34,
+      "silent": true,
+      "itemStyle": {
+        "color": "rgba(249, 115, 98, 0.18)",
+        "borderColor": "rgba(249, 115, 98, 0.5)",
+        "borderWidth": 1
+      },
+      "data": [
+        [
+          3.6,
+          48
+        ],
+        [
+          1.9,
+          162
+        ],
+        [
+          4.4,
+          296
+        ]
+      ]
+    },
+    {
+      "name": "Alerts",
+      "type": "effectScatter",
+      "coordinateSystem": "polar",
+      "symbolSize": 13,
+      "rippleEffect": {
+        "scale": 3.5,
+        "brushType": "stroke"
+      },
+      "itemStyle": {
+        "color": "#F97362",
+        "shadowBlur": 12,
+        "shadowColor": "rgba(249, 115, 98, 0.8)"
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 14,
+        "formatter": "{n|{b}}",
+        "rich": {
+          "n": {
+            "fontSize": 12,
+            "fontWeight": "bold",
+            "color": "#fff",
+            "backgroundColor": "#F97362",
+            "padding": [
+              3,
+              6
+            ],
+            "borderRadius": 6
+          }
+        }
+      },
+      "data": [
+        {
+          "name": "VX-12",
+          "value": [
+            3.6,
+            48
+          ]
+        },
+        {
+          "name": "Kite",
+          "value": [
+            1.9,
+            162
+          ]
+        },
+        {
+          "name": "Swift-3",
+          "value": [
+            4.4,
+            296
+          ]
+        }
+      ]
+    }
+  ]
+}

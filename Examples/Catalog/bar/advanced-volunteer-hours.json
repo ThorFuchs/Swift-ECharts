@@ -1,0 +1,111 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Volunteer hours by team",
+    "subtext": "Per quarter, community garden project"
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "shadow"
+    }
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "grid": {
+    "left": 110,
+    "right": 40,
+    "top": 80,
+    "bottom": 32
+  },
+  "xAxis": {
+    "type": "value",
+    "name": "Hours"
+  },
+  "yAxis": {
+    "type": "category",
+    "data": [
+      "Composting",
+      "Seed library",
+      "Irrigation",
+      "Workshops",
+      "Harvest"
+    ]
+  },
+  "series": [
+    {
+      "name": "Q1",
+      "type": "bar",
+      "stack": "total",
+      "label": {
+        "show": true
+      },
+      "emphasis": {
+        "focus": "series"
+      },
+      "data": [
+        22,
+        14,
+        8,
+        30,
+        4
+      ]
+    },
+    {
+      "name": "Q2",
+      "type": "bar",
+      "stack": "total",
+      "label": {
+        "show": true
+      },
+      "emphasis": {
+        "focus": "series"
+      },
+      "data": [
+        30,
+        18,
+        26,
+        24,
+        20
+      ]
+    },
+    {
+      "name": "Q3",
+      "type": "bar",
+      "stack": "total",
+      "label": {
+        "show": true
+      },
+      "emphasis": {
+        "focus": "series"
+      },
+      "data": [
+        18,
+        20,
+        40,
+        12,
+        46
+      ]
+    },
+    {
+      "name": "Q4",
+      "type": "bar",
+      "stack": "total",
+      "label": {
+        "show": true
+      },
+      "emphasis": {
+        "focus": "series"
+      },
+      "data": [
+        26,
+        16,
+        12,
+        34,
+        28
+      ]
+    }
+  ]
+}

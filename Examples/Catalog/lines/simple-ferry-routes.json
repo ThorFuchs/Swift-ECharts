@@ -1,0 +1,63 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Ferry routes (km)"
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 40
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 30
+  },
+  "series": [
+    {
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "lineStyle": {
+        "width": 3
+      },
+      "data": [
+        {
+          "coords": [
+            [
+              5,
+              5
+            ],
+            [
+              20,
+              22
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              20,
+              22
+            ],
+            [
+              35,
+              12
+            ]
+          ]
+        },
+        {
+          "coords": [
+            [
+              5,
+              5
+            ],
+            [
+              35,
+              12
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

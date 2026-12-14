@@ -1,0 +1,119 @@
+{
+  "title": [
+    {
+      "text": "Shelter adoptions",
+      "subtext": "Share of enquiries reaching each stage",
+      "left": 16
+    },
+    {
+      "text": "Last year",
+      "left": "27%",
+      "top": 72,
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 13
+      }
+    },
+    {
+      "text": "This year",
+      "left": "73%",
+      "top": 72,
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 13
+      }
+    }
+  ],
+  "tooltip": {
+    "trigger": "item",
+    "formatter": "{a}<br/>{b}: {c}%"
+  },
+  "legend": {
+    "bottom": 8,
+    "data": [
+      "Enquiries",
+      "Applications",
+      "Home visits",
+      "Trial stays",
+      "Adoptions"
+    ]
+  },
+  "series": [
+    {
+      "name": "Last year",
+      "type": "funnel",
+      "left": "6%",
+      "width": "42%",
+      "top": 100,
+      "bottom": 60,
+      "gap": 3,
+      "funnelAlign": "right",
+      "label": {
+        "position": "left",
+        "formatter": "{c}%"
+      },
+      "data": [
+        {
+          "name": "Enquiries",
+          "value": 100
+        },
+        {
+          "name": "Applications",
+          "value": 61
+        },
+        {
+          "name": "Home visits",
+          "value": 38
+        },
+        {
+          "name": "Trial stays",
+          "value": 25
+        },
+        {
+          "name": "Adoptions",
+          "value": 18
+        }
+      ]
+    },
+    {
+      "name": "This year",
+      "type": "funnel",
+      "left": "52%",
+      "width": "42%",
+      "top": 100,
+      "bottom": 60,
+      "gap": 3,
+      "funnelAlign": "left",
+      "label": {
+        "position": "inside",
+        "formatter": "{c}%",
+        "color": "#fff",
+        "fontWeight": "bold",
+        "textBorderColor": "rgba(0, 0, 0, 0.35)",
+        "textBorderWidth": 2
+      },
+      "data": [
+        {
+          "name": "Enquiries",
+          "value": 100
+        },
+        {
+          "name": "Applications",
+          "value": 68
+        },
+        {
+          "name": "Home visits",
+          "value": 49
+        },
+        {
+          "name": "Trial stays",
+          "value": 36
+        },
+        {
+          "name": "Adoptions",
+          "value": 29
+        }
+      ]
+    }
+  ]
+}

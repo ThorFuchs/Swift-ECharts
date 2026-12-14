@@ -1,0 +1,64 @@
+{
+  "title": {
+    "left": 16,
+    "text": "A weekend, hour by hour"
+  },
+  "series": [
+    {
+      "type": "sunburst",
+      "radius": [
+        0,
+        "75%"
+      ],
+      "center": [
+        "50%",
+        "55%"
+      ],
+      "data": [
+        {
+          "name": "Rest",
+          "children": [
+            {
+              "name": "Sleep",
+              "value": 17
+            },
+            {
+              "name": "Naps",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Out",
+          "children": [
+            {
+              "name": "Hike",
+              "value": 5
+            },
+            {
+              "name": "Market",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Home",
+          "children": [
+            {
+              "name": "Cooking",
+              "value": 4
+            },
+            {
+              "name": "Reading",
+              "value": 3
+            },
+            {
+              "name": "Chores",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

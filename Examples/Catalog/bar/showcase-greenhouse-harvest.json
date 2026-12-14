@@ -1,0 +1,164 @@
+{
+  "title": {
+    "text": "Greenhouse harvest by crop",
+    "subtext": "Kilograms picked this season",
+    "left": 24,
+    "top": 16
+  },
+  "grid": {
+    "left": 120,
+    "right": 96,
+    "top": 84,
+    "bottom": 36
+  },
+  "xAxis": {
+    "type": "value",
+    "max": 500,
+    "splitLine": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "inverse": true,
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "fontSize": 13
+    },
+    "data": [
+      "Tomatoes",
+      "Cucumbers",
+      "Peppers",
+      "Courgettes",
+      "Lettuce",
+      "Herbs"
+    ]
+  },
+  "series": [
+    {
+      "type": "bar",
+      "barWidth": 22,
+      "showBackground": true,
+      "backgroundStyle": {
+        "color": "rgba(128, 128, 128, 0.1)",
+        "borderRadius": 11
+      },
+      "itemStyle": {
+        "borderRadius": 11,
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 1,
+          "y2": 0,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "#0D9488"
+            },
+            {
+              "offset": 1,
+              "color": "#0EA5E9"
+            }
+          ]
+        }
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 10,
+        "formatter": "{v|{c}} {u|kg}",
+        "rich": {
+          "v": {
+            "fontSize": 14,
+            "fontWeight": "bold"
+          },
+          "u": {
+            "fontSize": 11,
+            "opacity": 0.7
+          }
+        }
+      },
+      "data": [
+        {
+          "value": 462,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#F97362"
+                },
+                {
+                  "offset": 1,
+                  "color": "#E11D48"
+                }
+              ]
+            }
+          }
+        },
+        380,
+        296,
+        254,
+        188,
+        {
+          "value": 96,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#8B5CF6"
+                },
+                {
+                  "offset": 1,
+                  "color": "#4F46E5"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "markLine": {
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#F59E0B",
+          "type": [
+            6,
+            4
+          ],
+          "width": 2
+        },
+        "label": {
+          "formatter": "Target {c} kg",
+          "position": "end",
+          "color": "#F59E0B",
+          "fontWeight": "bold"
+        },
+        "data": [
+          {
+            "xAxis": 300
+          }
+        ]
+      }
+    }
+  ]
+}

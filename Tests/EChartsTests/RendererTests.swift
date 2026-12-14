@@ -26,7 +26,7 @@ extension WebKitTestSuite {
 
     #if canImport(VectorKit)
     @Test func pdfComesFromVectorKitOffTheMainActor() async throws {
-        #expect(ArtworkKey.currentRevision == 2 && EChartsRenderer.engineVersion.hasSuffix(".2"))
+        #expect(ArtworkKey.currentRevision == 3 && EChartsRenderer.engineVersion.hasSuffix(".3"))
         let artwork = try await EChartsRenderer().render(Samples.pie, options: EChartsOptions(width: 321, height: 123))
         let page = try #require(PDFDocument(data: artwork.pdf)?.page(at: 0))
         let box = page.bounds(for: .mediaBox)

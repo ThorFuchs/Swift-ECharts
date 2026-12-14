@@ -1,0 +1,98 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Trees planted by school",
+    "subtext": "Each tree is 10 saplings; target 200"
+  },
+  "grid": {
+    "left": 96,
+    "right": 64,
+    "top": 80,
+    "bottom": 32
+  },
+  "xAxis": {
+    "type": "value",
+    "max": 200,
+    "splitLine": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "data": [
+      "Hillcrest",
+      "Brookside",
+      "Oakfield",
+      "Marsh Lane",
+      "St Wren"
+    ],
+    "inverse": true,
+    "axisTick": {
+      "show": false
+    },
+    "axisLine": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "pictorialBar",
+      "symbol": "path://M12 0 L22 12 H16 L24 22 H14 V30 H10 V22 H0 L8 12 H2 Z",
+      "symbolRepeat": "fixed",
+      "symbolClip": true,
+      "symbolSize": [
+        18,
+        24
+      ],
+      "symbolMargin": "25%",
+      "symbolBoundingData": 200,
+      "itemStyle": {
+        "color": "#0D9488"
+      },
+      "z": 10,
+      "label": {
+        "show": true,
+        "position": "right",
+        "offset": [
+          8,
+          0
+        ],
+        "formatter": "{c}",
+        "fontWeight": "bold"
+      },
+      "data": [
+        142,
+        96,
+        180,
+        64,
+        118
+      ]
+    },
+    {
+      "type": "pictorialBar",
+      "symbol": "path://M12 0 L22 12 H16 L24 22 H14 V30 H10 V22 H0 L8 12 H2 Z",
+      "symbolRepeat": "fixed",
+      "symbolSize": [
+        18,
+        24
+      ],
+      "symbolMargin": "25%",
+      "symbolBoundingData": 200,
+      "itemStyle": {
+        "color": "rgba(128, 128, 128, 0.18)"
+      },
+      "barGap": "-100%",
+      "z": 5,
+      "data": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  ]
+}

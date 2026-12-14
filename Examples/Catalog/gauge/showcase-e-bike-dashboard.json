@@ -1,0 +1,193 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "startAngle": 215,
+      "endAngle": -35,
+      "min": 0,
+      "max": 45,
+      "splitNumber": 9,
+      "radius": "86%",
+      "center": [
+        "50%",
+        "56%"
+      ],
+      "progress": {
+        "show": true,
+        "width": 18,
+        "roundCap": true,
+        "itemStyle": {
+          "color": {
+            "type": "linear",
+            "x": 0,
+            "y": 0,
+            "x2": 1,
+            "y2": 0,
+            "colorStops": [
+              {
+                "offset": 0,
+                "color": "#0D9488"
+              },
+              {
+                "offset": 1,
+                "color": "#4F46E5"
+              }
+            ]
+          }
+        }
+      },
+      "axisLine": {
+        "roundCap": true,
+        "lineStyle": {
+          "width": 18,
+          "color": [
+            [
+              1,
+              "rgba(128, 128, 128, 0.16)"
+            ]
+          ]
+        }
+      },
+      "pointer": {
+        "show": false
+      },
+      "axisTick": {
+        "distance": -30,
+        "length": 6,
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.6)",
+          "width": 1
+        }
+      },
+      "splitLine": {
+        "distance": -34,
+        "length": 12,
+        "lineStyle": {
+          "color": "rgba(128, 128, 128, 0.8)",
+          "width": 2
+        }
+      },
+      "axisLabel": {
+        "distance": 4,
+        "fontSize": 12
+      },
+      "title": {
+        "show": false
+      },
+      "detail": {
+        "offsetCenter": [
+          0,
+          "0%"
+        ],
+        "formatter": "{v|{value}}{u| km/h}\n{s|Assist: Tour}",
+        "rich": {
+          "v": {
+            "fontSize": 40,
+            "fontWeight": "bold"
+          },
+          "u": {
+            "fontSize": 14,
+            "padding": [
+              0,
+              0,
+              8,
+              0
+            ]
+          },
+          "s": {
+            "fontSize": 13,
+            "color": "#0D9488",
+            "padding": [
+              6,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "data": [
+        {
+          "value": 27
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "startAngle": 215,
+      "endAngle": -35,
+      "min": 0,
+      "max": 100,
+      "radius": "62%",
+      "center": [
+        "50%",
+        "56%"
+      ],
+      "progress": {
+        "show": true,
+        "width": 6,
+        "roundCap": true,
+        "itemStyle": {
+          "color": {
+            "type": "linear",
+            "x": 0,
+            "y": 0,
+            "x2": 1,
+            "y2": 0,
+            "colorStops": [
+              {
+                "offset": 0,
+                "color": "#F97362"
+              },
+              {
+                "offset": 1,
+                "color": "#F59E0B"
+              }
+            ]
+          }
+        }
+      },
+      "axisLine": {
+        "roundCap": true,
+        "lineStyle": {
+          "width": 6,
+          "color": [
+            [
+              1,
+              "rgba(128, 128, 128, 0.12)"
+            ]
+          ]
+        }
+      },
+      "pointer": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "splitLine": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false
+      },
+      "title": {
+        "offsetCenter": [
+          0,
+          "92%"
+        ],
+        "fontSize": 13,
+        "color": "#F59E0B"
+      },
+      "detail": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 64,
+          "name": "Battery 64%"
+        }
+      ]
+    }
+  ]
+}

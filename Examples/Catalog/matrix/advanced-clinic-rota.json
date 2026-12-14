@@ -1,0 +1,238 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Repair café volunteer rota",
+    "subtext": "Three weeks, early and late shifts"
+  },
+  "matrix": {
+    "top": 80,
+    "bottom": 24,
+    "left": 24,
+    "right": 24,
+    "x": {
+      "data": [
+        {
+          "value": "Week 1",
+          "children": [
+            "W1 Mon",
+            "W1 Wed",
+            "W1 Fri"
+          ]
+        },
+        {
+          "value": "Week 2",
+          "children": [
+            "W2 Mon",
+            "W2 Wed",
+            "W2 Fri"
+          ]
+        },
+        {
+          "value": "Week 3",
+          "children": [
+            "W3 Mon",
+            "W3 Wed",
+            "W3 Fri"
+          ]
+        }
+      ],
+      "label": {
+        "fontWeight": "bold"
+      }
+    },
+    "y": {
+      "data": [
+        "Asha",
+        "Bruno",
+        "Chen",
+        "Dara"
+      ]
+    },
+    "corner": {
+      "data": [
+        {
+          "coord": [
+            -1,
+            -1
+          ],
+          "value": "Volunteer"
+        }
+      ],
+      "label": {
+        "color": "#94A3B8"
+      }
+    },
+    "body": {
+      "data": [
+        {
+          "coord": [
+            "W1 Mon",
+            "Asha"
+          ],
+          "value": "Early",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W1 Wed",
+            "Bruno"
+          ],
+          "value": "Late",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W1 Fri",
+            "Chen"
+          ],
+          "value": "Early",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W1 Mon",
+            "Dara"
+          ],
+          "value": "Late",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W2 Mon",
+            "Bruno"
+          ],
+          "value": "Early",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W2 Wed",
+            "Asha"
+          ],
+          "value": "Late",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W2 Fri",
+            "Dara"
+          ],
+          "value": "Early",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W2 Wed",
+            "Chen"
+          ],
+          "value": "Early",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W3 Mon",
+            "Chen"
+          ],
+          "value": "Late",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W3 Fri",
+            "Asha"
+          ],
+          "value": "Early",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W3 Wed",
+            "Dara"
+          ],
+          "value": "Late",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "coord": [
+            "W3 Fri",
+            "Bruno"
+          ],
+          "value": "Late",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "fontWeight": "bold"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "title": {
+    "text": "Rooftop solar on a summer day",
+    "subtext": "Generation and household demand, kilowatts",
+    "left": 24,
+    "top": 16
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "right": 24,
+    "top": 24,
+    "itemGap": 20
+  },
+  "grid": {
+    "left": 64,
+    "right": 32,
+    "top": 96,
+    "bottom": 44
+  },
+  "xAxis": {
+    "type": "category",
+    "boundaryGap": false,
+    "data": [
+      "5:00",
+      "6:00",
+      "7:00",
+      "8:00",
+      "9:00",
+      "10:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00"
+    ],
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "axisLabel": {
+      "formatter": "{value} kW"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "Generation",
+      "type": "line",
+      "smooth": 0.4,
+      "symbol": "none",
+      "color": "#F59E0B",
+      "lineStyle": {
+        "width": 3
+      },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": "rgba(245, 158, 11, 0.55)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(245, 158, 11, 0.02)"
+            }
+          ]
+        }
+      },
+      "data": [
+        0,
+        0.2,
+        0.9,
+        1.9,
+        3,
+        4.1,
+        4.9,
+        5.5,
+        5.8,
+        5.6,
+        5.1,
+        4.2,
+        3.1,
+        2,
+        1,
+        0.3,
+        0
+      ],
+      "markArea": {
+        "itemStyle": {
+          "color": "rgba(245, 158, 11, 0.1)"
+        },
+        "label": {
+          "position": "insideBottom",
+          "distance": 12,
+          "color": "#F59E0B",
+          "fontWeight": "bold"
+        },
+        "data": [
+          [
+            {
+              "name": "Peak sun",
+              "xAxis": "11:00"
+            },
+            {
+              "xAxis": "15:00"
+            }
+          ]
+        ]
+      },
+      "markPoint": {
+        "symbol": "pin",
+        "symbolSize": 62,
+        "itemStyle": {
+          "color": "#F59E0B"
+        },
+        "label": {
+          "formatter": "{v|{c}}\n{u|kW}",
+          "rich": {
+            "v": {
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#fff"
+            },
+            "u": {
+              "fontSize": 9,
+              "color": "#fff"
+            }
+          }
+        },
+        "data": [
+          {
+            "type": "max",
+            "name": "Peak"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Demand",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "color": "#4F46E5",
+      "lineStyle": {
+        "width": 2,
+        "type": "dashed"
+      },
+      "data": [
+        0.6,
+        0.9,
+        1.6,
+        1.4,
+        1,
+        0.9,
+        1.1,
+        1.4,
+        1.2,
+        1,
+        1.1,
+        1.3,
+        1.8,
+        2.6,
+        3.2,
+        2.7,
+        1.6
+      ],
+      "markLine": {
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#0D9488",
+          "type": "solid",
+          "width": 1.5
+        },
+        "label": {
+          "formatter": "Battery full above {c} kW",
+          "position": "insideEndTop",
+          "color": "#0D9488"
+        },
+        "data": [
+          {
+            "yAxis": 4.5
+          }
+        ]
+      }
+    }
+  ]
+}

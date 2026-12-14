@@ -10,8 +10,14 @@ with animation off. Before ECharts sees a chart,
 RFC 8259 JSON with finite limits; comments, trailing commas, `NaN` and duplicate
 keys are errors with a position. Then the package rejects any string
 that refers to an external resource (`http:`, `https:`, `data:`, `file:`,
-`image://`, `//`, `javascript:` or `url(`) and the `link` and `sublink` keys,
-so a chart never loads anything and its SVG contains no external references.
+`image://`, `//`, `javascript:` or `url(`) and the hyperlink keys `link` and
+`sublink` at any depth, so a chart never loads or opens anything and its SVG
+contains no external references. ECharts 6.1 opens these with `window.open`
+from a title and from treemap and sunburst nodes, and inherits them from the
+series and the top level, so they are rejected wherever they appear. The one
+exception is `link` directly in an `axisPointer` object, such as
+`"axisPointer": {"link": [{"xAxisIndex": "all"}]}`: it only links axis pointers
+across grids by axis index, id or name, and must be an array or object.
 Strings that only mention a URL in the middle of a title are text and are allowed.
 
 ## Output

@@ -33,6 +33,7 @@ jobs:
         run: >-
           python3 -c 'import json, sys; [json.load(open(p, encoding="utf-8")) for p in sys.argv[1:]]'
           Upstream.json Scripts/upstream/package.json Scripts/upstream/package-lock.json
+          Examples/Catalog/catalog.json Examples/Catalog/*/*.json
 
   apple:
     name: Apple platforms / Xcode 27.2

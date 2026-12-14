@@ -1,0 +1,165 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Greenhouse climate",
+    "subtext": "Live readings, bay 3"
+  },
+  "series": [
+    {
+      "type": "gauge",
+      "center": [
+        "18%",
+        "58%"
+      ],
+      "radius": "40%",
+      "min": 0,
+      "max": 40,
+      "splitNumber": 4,
+      "progress": {
+        "show": true,
+        "width": 10
+      },
+      "axisLine": {
+        "lineStyle": {
+          "width": 10
+        }
+      },
+      "axisLabel": {
+        "distance": 16
+      },
+      "pointer": {
+        "width": 4
+      },
+      "detail": {
+        "formatter": "{value} °C",
+        "fontSize": 18,
+        "offsetCenter": [
+          0,
+          "70%"
+        ]
+      },
+      "title": {
+        "offsetCenter": [
+          0,
+          "100%"
+        ]
+      },
+      "data": [
+        {
+          "value": 24,
+          "name": "Temperature"
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "center": [
+        "50%",
+        "58%"
+      ],
+      "radius": "40%",
+      "min": 0,
+      "max": 100,
+      "splitNumber": 5,
+      "axisLine": {
+        "lineStyle": {
+          "width": 12,
+          "color": [
+            [
+              0.4,
+              "#F97362"
+            ],
+            [
+              0.8,
+              "#0D9488"
+            ],
+            [
+              1,
+              "#0EA5E9"
+            ]
+          ]
+        }
+      },
+      "pointer": {
+        "itemStyle": {
+          "color": "auto"
+        }
+      },
+      "detail": {
+        "formatter": "{value}%",
+        "fontSize": 18,
+        "offsetCenter": [
+          0,
+          "70%"
+        ],
+        "color": "inherit"
+      },
+      "title": {
+        "offsetCenter": [
+          0,
+          "100%"
+        ]
+      },
+      "data": [
+        {
+          "value": 66,
+          "name": "Humidity"
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "center": [
+        "82%",
+        "58%"
+      ],
+      "radius": "34%",
+      "startAngle": 90,
+      "endAngle": -270,
+      "min": 0,
+      "max": 1500,
+      "pointer": {
+        "show": false
+      },
+      "progress": {
+        "show": true,
+        "roundCap": true,
+        "width": 14
+      },
+      "axisLine": {
+        "lineStyle": {
+          "width": 14
+        }
+      },
+      "splitLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false
+      },
+      "detail": {
+        "formatter": "{value}",
+        "fontSize": 22,
+        "offsetCenter": [
+          0,
+          "-5%"
+        ]
+      },
+      "title": {
+        "offsetCenter": [
+          0,
+          "30%"
+        ]
+      },
+      "data": [
+        {
+          "value": 940,
+          "name": "CO₂ ppm"
+        }
+      ]
+    }
+  ]
+}

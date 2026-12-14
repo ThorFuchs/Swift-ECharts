@@ -2,12 +2,32 @@
 
 ## 0.2.0 (2026-12-14)
 
+- An example catalogue in `Examples/Catalog`: 78 original charts, a simple, an
+  advanced and a showcase example for each of 26 chart types, with a
+  `catalog.json` manifest that Swift-Diagram-Gallery copies. `CatalogTests`
+  checks the manifest and renders every example to SVG in both themes and to
+  PDF artwork.
+- `axisPointer.link` is allowed, so axis pointers can be linked across grids.
+  The hyperlink keys `link` and `sublink` are still rejected everywhere else:
+  ECharts opens them from titles and from treemap and sunburst nodes, and
+  inherits them from the series and the top level.
+- `lockTheme` no longer drops a chart's top-level `color` palette: it colours
+  the series, as a `color` on each series already did, in place of the theme's
+  palette. The chart's `backgroundColor`, `darkMode` and `textStyle` are still
+  ignored, so the theme's background, text and axis colours and the app's font
+  apply. `ArtworkKey.currentRevision` is 3 on macOS and iOS (2 elsewhere), so
+  stored artwork is drawn again.
+
+## 0.2.0 (2026-12-13)
+
 - On macOS and iOS, the PDF of `Artwork` comes from
   [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0 instead
   of WebKit: drawn off the main actor, with searchable text, and without
   starting a web view. visionOS keeps the WebKit path, because VectorKit's Rust
   bridge isn't built for it. `ArtworkKey.currentRevision` is 2 on macOS and iOS,
   so stored artwork from 0.1.0 is drawn again.
+- The engine package contract is the portfolio-wide version, shared with
+  Swift-Vega-Lite, Swift-PlantUML, Swift-AntV and the native packages.
 
 ## 0.1.0 (2026-12-11)
 

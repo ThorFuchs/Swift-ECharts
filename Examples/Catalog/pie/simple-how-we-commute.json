@@ -1,0 +1,37 @@
+{
+  "title": {
+    "text": "How we commute",
+    "left": "center"
+  },
+  "legend": {
+    "bottom": 8
+  },
+  "series": [
+    {
+      "type": "pie",
+      "radius": "60%",
+      "data": [
+        {
+          "name": "Bike",
+          "value": 34
+        },
+        {
+          "name": "Walk",
+          "value": 21
+        },
+        {
+          "name": "Bus",
+          "value": 18
+        },
+        {
+          "name": "Train",
+          "value": 15
+        },
+        {
+          "name": "Car",
+          "value": 12
+        }
+      ]
+    }
+  ]
+}

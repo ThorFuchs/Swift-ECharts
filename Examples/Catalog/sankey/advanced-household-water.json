@@ -1,0 +1,157 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Household water use",
+    "subtext": "Litres per day, a family of four"
+  },
+  "tooltip": {
+    "trigger": "item"
+  },
+  "series": [
+    {
+      "type": "sankey",
+      "top": 80,
+      "bottom": 20,
+      "left": 20,
+      "right": 110,
+      "nodeAlign": "justify",
+      "nodeGap": 12,
+      "lineStyle": {
+        "color": "gradient",
+        "curveness": 0.5,
+        "opacity": 0.35
+      },
+      "label": {
+        "formatter": "{b}"
+      },
+      "levels": [
+        {
+          "depth": 0,
+          "itemStyle": {
+            "color": "#0EA5E9"
+          }
+        },
+        {
+          "depth": 1,
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        },
+        {
+          "depth": 2,
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        }
+      ],
+      "data": [
+        {
+          "name": "Mains"
+        },
+        {
+          "name": "Rain tank"
+        },
+        {
+          "name": "Kitchen"
+        },
+        {
+          "name": "Bathroom"
+        },
+        {
+          "name": "Laundry"
+        },
+        {
+          "name": "Garden"
+        },
+        {
+          "name": "Drinking"
+        },
+        {
+          "name": "Dishes"
+        },
+        {
+          "name": "Shower"
+        },
+        {
+          "name": "Toilet"
+        },
+        {
+          "name": "Washing"
+        },
+        {
+          "name": "Beds"
+        },
+        {
+          "name": "Lawn"
+        }
+      ],
+      "links": [
+        {
+          "source": "Mains",
+          "target": "Kitchen",
+          "value": 90
+        },
+        {
+          "source": "Mains",
+          "target": "Bathroom",
+          "value": 310
+        },
+        {
+          "source": "Mains",
+          "target": "Laundry",
+          "value": 70
+        },
+        {
+          "source": "Rain tank",
+          "target": "Garden",
+          "value": 140
+        },
+        {
+          "source": "Rain tank",
+          "target": "Laundry",
+          "value": 30
+        },
+        {
+          "source": "Rain tank",
+          "target": "Bathroom",
+          "value": 40
+        },
+        {
+          "source": "Kitchen",
+          "target": "Drinking",
+          "value": 20
+        },
+        {
+          "source": "Kitchen",
+          "target": "Dishes",
+          "value": 70
+        },
+        {
+          "source": "Bathroom",
+          "target": "Shower",
+          "value": 210
+        },
+        {
+          "source": "Bathroom",
+          "target": "Toilet",
+          "value": 140
+        },
+        {
+          "source": "Laundry",
+          "target": "Washing",
+          "value": 100
+        },
+        {
+          "source": "Garden",
+          "target": "Beds",
+          "value": 90
+        },
+        {
+          "source": "Garden",
+          "target": "Lawn",
+          "value": 50
+        }
+      ]
+    }
+  ]
+}

@@ -9,8 +9,8 @@ authors:
 repository-code: https://github.com/ThorFuchs/Swift-ECharts
 url: https://swiftpackageindex.com/ThorFuchs/Swift-ECharts
 license: Apache-2.0
-version: 0.1.0
-date-released: 2026-12-11
+version: 0.2.0
+date-released: 2026-12-13
 keywords:
   - swift
   - swiftui

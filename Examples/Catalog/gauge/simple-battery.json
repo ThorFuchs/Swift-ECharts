@@ -1,0 +1,16 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "detail": {
+        "formatter": "{value}%"
+      },
+      "data": [
+        {
+          "value": 72,
+          "name": "Battery"
+        }
+      ]
+    }
+  ]
+}

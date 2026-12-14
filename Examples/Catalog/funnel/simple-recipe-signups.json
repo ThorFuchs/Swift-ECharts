@@ -1,0 +1,38 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Recipe app sign-ups"
+  },
+  "legend": {
+    "bottom": 8
+  },
+  "series": [
+    {
+      "type": "funnel",
+      "top": 60,
+      "bottom": 50,
+      "data": [
+        {
+          "name": "Visited",
+          "value": 100
+        },
+        {
+          "name": "Browsed recipes",
+          "value": 72
+        },
+        {
+          "name": "Saved a recipe",
+          "value": 45
+        },
+        {
+          "name": "Created account",
+          "value": 24
+        },
+        {
+          "name": "Subscribed",
+          "value": 9
+        }
+      ]
+    }
+  ]
+}

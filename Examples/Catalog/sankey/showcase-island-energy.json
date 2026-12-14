@@ -1,0 +1,199 @@
+{
+  "title": {
+    "text": "Energy on Mirrin Island",
+    "subtext": "Gigawatt-hours a year, from source to use",
+    "left": 24,
+    "top": 16
+  },
+  "tooltip": {
+    "trigger": "item"
+  },
+  "series": [
+    {
+      "type": "sankey",
+      "top": 90,
+      "bottom": 24,
+      "left": 24,
+      "right": 130,
+      "nodeWidth": 14,
+      "nodeGap": 14,
+      "layoutIterations": 64,
+      "emphasis": {
+        "focus": "adjacency"
+      },
+      "itemStyle": {
+        "borderRadius": 4,
+        "borderWidth": 0
+      },
+      "lineStyle": {
+        "color": "source",
+        "opacity": 0.3,
+        "curveness": 0.55
+      },
+      "label": {
+        "formatter": "{n|{b}}",
+        "rich": {
+          "n": {
+            "fontSize": 13
+          }
+        }
+      },
+      "data": [
+        {
+          "name": "Wind",
+          "itemStyle": {
+            "color": "#0EA5E9"
+          }
+        },
+        {
+          "name": "Solar",
+          "itemStyle": {
+            "color": "#F59E0B"
+          }
+        },
+        {
+          "name": "Tidal",
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        },
+        {
+          "name": "Imported fuel",
+          "itemStyle": {
+            "color": "#E11D48"
+          }
+        },
+        {
+          "name": "Grid",
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "name": "Heat network",
+          "itemStyle": {
+            "color": "#F97362"
+          }
+        },
+        {
+          "name": "Fuel depot",
+          "itemStyle": {
+            "color": "#8B5CF6"
+          }
+        },
+        {
+          "name": "Homes",
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "name": "Harbour",
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        },
+        {
+          "name": "Farms",
+          "itemStyle": {
+            "color": "#F59E0B"
+          }
+        },
+        {
+          "name": "Ferries",
+          "itemStyle": {
+            "color": "#8B5CF6"
+          }
+        },
+        {
+          "name": "Losses",
+          "itemStyle": {
+            "color": "#94A3B8"
+          }
+        }
+      ],
+      "links": [
+        {
+          "source": "Wind",
+          "target": "Grid",
+          "value": 48
+        },
+        {
+          "source": "Solar",
+          "target": "Grid",
+          "value": 22
+        },
+        {
+          "source": "Solar",
+          "target": "Heat network",
+          "value": 6
+        },
+        {
+          "source": "Tidal",
+          "target": "Grid",
+          "value": 18
+        },
+        {
+          "source": "Imported fuel",
+          "target": "Fuel depot",
+          "value": 30
+        },
+        {
+          "source": "Imported fuel",
+          "target": "Heat network",
+          "value": 10
+        },
+        {
+          "source": "Grid",
+          "target": "Homes",
+          "value": 38
+        },
+        {
+          "source": "Grid",
+          "target": "Harbour",
+          "value": 20
+        },
+        {
+          "source": "Grid",
+          "target": "Farms",
+          "value": 16
+        },
+        {
+          "source": "Grid",
+          "target": "Losses",
+          "value": 8
+        },
+        {
+          "source": "Grid",
+          "target": "Heat network",
+          "value": 6
+        },
+        {
+          "source": "Heat network",
+          "target": "Homes",
+          "value": 18
+        },
+        {
+          "source": "Heat network",
+          "target": "Losses",
+          "value": 4
+        },
+        {
+          "source": "Fuel depot",
+          "target": "Ferries",
+          "value": 22
+        },
+        {
+          "source": "Fuel depot",
+          "target": "Farms",
+          "value": 6
+        },
+        {
+          "source": "Fuel depot",
+          "target": "Losses",
+          "value": 2
+        }
+      ]
+    }
+  ]
+}

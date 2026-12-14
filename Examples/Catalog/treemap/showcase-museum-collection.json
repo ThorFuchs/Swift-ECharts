@@ -1,0 +1,201 @@
+{
+  "title": {
+    "text": "A museum collection by gallery",
+    "subtext": "Objects on display, Harbourside Museum of Making",
+    "left": 24,
+    "top": 16
+  },
+  "series": [
+    {
+      "type": "treemap",
+      "top": 84,
+      "left": 24,
+      "right": 24,
+      "bottom": 24,
+      "roam": false,
+      "nodeClick": false,
+      "breadcrumb": {
+        "show": false
+      },
+      "upperLabel": {
+        "show": true,
+        "height": 26,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontWeight": "bold",
+        "fontSize": 13,
+        "padding": [
+          0,
+          8
+        ]
+      },
+      "label": {
+        "formatter": "{n|{b}}\n{v|{c}}",
+        "rich": {
+          "n": {
+            "fontSize": 13,
+            "lineHeight": 18,
+            "color": "#fff"
+          },
+          "v": {
+            "fontSize": 20,
+            "lineHeight": 26,
+            "fontWeight": "bold",
+            "color": "#fff"
+          }
+        },
+        "position": "insideTopLeft",
+        "padding": 8
+      },
+      "levels": [
+        {
+          "color": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362",
+            "#F59E0B",
+            "#8B5CF6",
+            "#0EA5E9",
+            "#E11D48"
+          ],
+          "upperLabel": {
+            "show": false
+          },
+          "itemStyle": {
+            "gapWidth": 8,
+            "borderWidth": 0,
+            "borderColor": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0)"
+          }
+        },
+        {
+          "colorAlpha": [
+            0.55,
+            0.95
+          ],
+          "itemStyle": {
+            "borderWidth": 4,
+            "gapWidth": 3,
+            "borderRadius": 10
+          }
+        },
+        {
+          "itemStyle": {
+            "borderRadius": 6,
+            "borderWidth": 0
+          }
+        }
+      ],
+      "data": [
+        {
+          "name": "Textiles",
+          "children": [
+            {
+              "name": "Weaving",
+              "value": 340
+            },
+            {
+              "name": "Embroidery",
+              "value": 210
+            },
+            {
+              "name": "Dyes",
+              "value": 95
+            }
+          ],
+          "itemStyle": {
+            "borderColor": "#4F46E5"
+          }
+        },
+        {
+          "name": "Clocks",
+          "children": [
+            {
+              "name": "Pendulum",
+              "value": 180
+            },
+            {
+              "name": "Pocket",
+              "value": 150
+            },
+            {
+              "name": "Marine",
+              "value": 60
+            }
+          ],
+          "itemStyle": {
+            "borderColor": "#0D9488"
+          }
+        },
+        {
+          "name": "Ceramics",
+          "children": [
+            {
+              "name": "Glazes",
+              "value": 260
+            },
+            {
+              "name": "Tiles",
+              "value": 120
+            }
+          ],
+          "itemStyle": {
+            "borderColor": "#F97362"
+          }
+        },
+        {
+          "name": "Tools",
+          "children": [
+            {
+              "name": "Woodwork",
+              "value": 160
+            },
+            {
+              "name": "Metalwork",
+              "value": 110
+            },
+            {
+              "name": "Printing",
+              "value": 90
+            }
+          ],
+          "itemStyle": {
+            "borderColor": "#F59E0B"
+          }
+        },
+        {
+          "name": "Maps & globes",
+          "children": [
+            {
+              "name": "Charts",
+              "value": 140
+            },
+            {
+              "name": "Globes",
+              "value": 70
+            }
+          ],
+          "itemStyle": {
+            "borderColor": "#8B5CF6"
+          }
+        },
+        {
+          "name": "Instruments",
+          "children": [
+            {
+              "name": "Strings",
+              "value": 120
+            },
+            {
+              "name": "Brass",
+              "value": 80
+            }
+          ],
+          "itemStyle": {
+            "borderColor": "#0EA5E9"
+          }
+        }
+      ]
+    }
+  ]
+}

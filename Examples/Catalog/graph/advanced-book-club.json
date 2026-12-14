@@ -1,0 +1,216 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Who read the same books",
+    "subtext": "Shared titles between book club members this year"
+  },
+  "legend": {
+    "bottom": 8,
+    "data": [
+      "Tuesday club",
+      "Saturday club",
+      "Online club"
+    ]
+  },
+  "series": [
+    {
+      "type": "graph",
+      "layout": "circular",
+      "circular": {
+        "rotateLabel": true
+      },
+      "top": 80,
+      "bottom": 60,
+      "categories": [
+        {
+          "name": "Tuesday club"
+        },
+        {
+          "name": "Saturday club"
+        },
+        {
+          "name": "Online club"
+        }
+      ],
+      "label": {
+        "show": true,
+        "position": "right"
+      },
+      "lineStyle": {
+        "color": "source",
+        "curveness": 0.3,
+        "opacity": 0.6
+      },
+      "data": [
+        {
+          "name": "Ada",
+          "category": 0,
+          "symbolSize": 11
+        },
+        {
+          "name": "Bram",
+          "category": 1,
+          "symbolSize": 25
+        },
+        {
+          "name": "Cleo",
+          "category": 2,
+          "symbolSize": 12
+        },
+        {
+          "name": "Dev",
+          "category": 0,
+          "symbolSize": 18
+        },
+        {
+          "name": "Elif",
+          "category": 1,
+          "symbolSize": 26
+        },
+        {
+          "name": "Femi",
+          "category": 2,
+          "symbolSize": 11
+        },
+        {
+          "name": "Gus",
+          "category": 0,
+          "symbolSize": 22
+        },
+        {
+          "name": "Hana",
+          "category": 1,
+          "symbolSize": 12
+        },
+        {
+          "name": "Ivo",
+          "category": 2,
+          "symbolSize": 15
+        },
+        {
+          "name": "Juno",
+          "category": 0,
+          "symbolSize": 28
+        },
+        {
+          "name": "Kai",
+          "category": 1,
+          "symbolSize": 19
+        },
+        {
+          "name": "Lena",
+          "category": 2,
+          "symbolSize": 13
+        },
+        {
+          "name": "Milo",
+          "category": 0,
+          "symbolSize": 10
+        },
+        {
+          "name": "Nell",
+          "category": 1,
+          "symbolSize": 13
+        }
+      ],
+      "links": [
+        {
+          "source": "Ada",
+          "target": "Cleo",
+          "value": 2,
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Ada",
+          "target": "Dev",
+          "value": 4,
+          "lineStyle": {
+            "width": 4
+          }
+        },
+        {
+          "source": "Ada",
+          "target": "Gus",
+          "value": 2,
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Ada",
+          "target": "Juno",
+          "value": 3,
+          "lineStyle": {
+            "width": 3
+          }
+        },
+        {
+          "source": "Bram",
+          "target": "Hana",
+          "value": 1,
+          "lineStyle": {
+            "width": 1
+          }
+        },
+        {
+          "source": "Cleo",
+          "target": "Gus",
+          "value": 1,
+          "lineStyle": {
+            "width": 1
+          }
+        },
+        {
+          "source": "Dev",
+          "target": "Elif",
+          "value": 2,
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Dev",
+          "target": "Juno",
+          "value": 3,
+          "lineStyle": {
+            "width": 3
+          }
+        },
+        {
+          "source": "Elif",
+          "target": "Hana",
+          "value": 4,
+          "lineStyle": {
+            "width": 4
+          }
+        },
+        {
+          "source": "Elif",
+          "target": "Nell",
+          "value": 1,
+          "lineStyle": {
+            "width": 1
+          }
+        },
+        {
+          "source": "Femi",
+          "target": "Ivo",
+          "value": 3,
+          "lineStyle": {
+            "width": 3
+          }
+        },
+        {
+          "source": "Gus",
+          "target": "Nell",
+          "value": 2,
+          "lineStyle": {
+            "width": 2
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -40,15 +40,37 @@ import Testing
         #expect(derived.hasPrefix(#"<svg id="echarts-"#))
     }
 
-    @Test func lockedThemeIgnoresTheChartsColors() throws {
-        let source = ##"{"color": ["#ff0000"], "backgroundColor": "#00ff00", "xAxis": {"data": ["a", "b"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1, 2]}]}"##
+    @Test func lockedThemeIgnoresTheChartsThemeColors() throws {
+        let source = ##"{"backgroundColor": "#00ff00", "darkMode": true, "xAxis": {"data": ["a", "b"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1, 2]}]}"##
         let locked = try engine.svg(source)
-        #expect(!locked.contains("#ff0000") && !locked.contains("#00ff00"))
+        #expect(!locked.contains("#00ff00"))
         let unlocked = try engine.svg(source, options: EChartsOptions(lockTheme: false))
-        #expect(unlocked.contains("#ff0000") && unlocked.contains("#00ff00"))
+        #expect(unlocked.contains("#00ff00"))
         // A series' own color applies even when locked.
         let series = try engine.svg(##"{"xAxis": {"data": ["a"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1], "itemStyle": {"color": "#0000ff"}}]}"##)
         #expect(series.contains("#0000ff"))
+    }
+
+    @Test func lockedThemeKeepsTheChartsPalette() throws {
+        // A top-level palette colours the series, like a color on each series; the theme keeps text and axes.
+        let source = ##"{"color": ["#ff0000", "#00aa00"], "xAxis": {"data": ["a", "b"]}, "yAxis": {}, "series": [{"type": "bar", "data": [1, 2]}, {"type": "bar", "data": [2, 1]}]}"##
+        for theme in [EChartsTheme.default, .dark] {
+            let svg = try engine.svg(source, options: EChartsOptions(theme: theme))
+            #expect(svg.contains("#ff0000") && svg.contains("#00aa00"), "\(theme)")
+        }
+        let colors = EChartsThemeColors(palette: ["#123456"], background: "#fefefe", text: "#abcdef", axis: "#654321")
+        let custom = try engine.svg(source, options: EChartsOptions(theme: .custom(colors)))
+        #expect(custom.contains("#ff0000") && !custom.contains("#123456"), "the chart's palette replaces the theme's")
+        for color in ["#fefefe", "#abcdef", "#654321"] { #expect(custom.contains(color), "\(color)") }
+        let themed = try engine.svg(Samples.bar, options: EChartsOptions(theme: .custom(colors)))
+        #expect(themed.contains("#123456"), "without its own palette, a chart uses the theme's")
+    }
+
+    @Test func axisPointerLinkRenders() throws {
+        let source = ##"{"axisPointer": {"link": [{"xAxisIndex": "all"}]}, "grid": [{"bottom": "55%"}, {"top": "55%"}], "xAxis": [{"data": ["a", "b"]}, {"data": ["a", "b"], "gridIndex": 1}], "yAxis": [{}, {"gridIndex": 1}], "series": [{"type": "line", "data": [1, 2]}, {"type": "bar", "data": [2, 1], "xAxisIndex": 1, "yAxisIndex": 1}]}"##
+        try ChartSource.validate(source)
+        let svg = try engine.svg(source)
+        #expect(svg.contains("<path") && XMLParser(data: Data(svg.utf8)).parse())
     }
 
     @Test func themesApply() throws {

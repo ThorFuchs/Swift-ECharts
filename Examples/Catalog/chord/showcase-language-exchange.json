@@ -1,0 +1,150 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
+  "title": {
+    "text": "A language exchange evening",
+    "subtext": "Conversations between learners, by language pair",
+    "left": 24,
+    "top": 16
+  },
+  "legend": {
+    "orient": "vertical",
+    "right": 24,
+    "top": "middle",
+    "itemGap": 12
+  },
+  "series": [
+    {
+      "type": "chord",
+      "radius": [
+        "60%",
+        "68%"
+      ],
+      "center": [
+        "42%",
+        "56%"
+      ],
+      "padAngle": 3,
+      "itemStyle": {
+        "borderRadius": 4,
+        "borderWidth": 0
+      },
+      "lineStyle": {
+        "color": "source",
+        "opacity": 0.4
+      },
+      "emphasis": {
+        "focus": "adjacency"
+      },
+      "label": {
+        "show": true,
+        "position": "outside",
+        "distance": 10,
+        "formatter": "{n|{b}}",
+        "rich": {
+          "n": {
+            "fontSize": 13,
+            "fontWeight": "bold"
+          }
+        }
+      },
+      "data": [
+        {
+          "name": "Spanish"
+        },
+        {
+          "name": "Japanese"
+        },
+        {
+          "name": "German"
+        },
+        {
+          "name": "Swahili"
+        },
+        {
+          "name": "Portuguese"
+        },
+        {
+          "name": "Korean"
+        },
+        {
+          "name": "Finnish"
+        }
+      ],
+      "links": [
+        {
+          "source": "Spanish",
+          "target": "Japanese",
+          "value": 14
+        },
+        {
+          "source": "Spanish",
+          "target": "German",
+          "value": 9
+        },
+        {
+          "source": "Spanish",
+          "target": "Portuguese",
+          "value": 18
+        },
+        {
+          "source": "Japanese",
+          "target": "Korean",
+          "value": 16
+        },
+        {
+          "source": "Japanese",
+          "target": "German",
+          "value": 6
+        },
+        {
+          "source": "German",
+          "target": "Finnish",
+          "value": 8
+        },
+        {
+          "source": "Swahili",
+          "target": "Spanish",
+          "value": 7
+        },
+        {
+          "source": "Swahili",
+          "target": "Portuguese",
+          "value": 5
+        },
+        {
+          "source": "Portuguese",
+          "target": "Korean",
+          "value": 6
+        },
+        {
+          "source": "Korean",
+          "target": "Finnish",
+          "value": 4
+        },
+        {
+          "source": "Finnish",
+          "target": "Japanese",
+          "value": 5
+        },
+        {
+          "source": "German",
+          "target": "Swahili",
+          "value": 3
+        },
+        {
+          "source": "Spanish",
+          "target": "Korean",
+          "value": 8
+        }
+      ]
+    }
+  ]
+}

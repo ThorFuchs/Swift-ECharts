@@ -1,0 +1,177 @@
+{
+  "color": [
+    "#0D9488",
+    "#F59E0B",
+    "#F97362",
+    "#8B5CF6",
+    "#4F46E5"
+  ],
+  "title": {
+    "text": "{t|Tea}\n{s|flavour wheel}",
+    "left": "center",
+    "top": "center",
+    "textStyle": {
+      "rich": {
+        "t": {
+          "fontSize": 26,
+          "lineHeight": 32,
+          "fontWeight": "bold"
+        },
+        "s": {
+          "fontSize": 12,
+          "lineHeight": 16,
+          "opacity": 0.65
+        }
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "sunburst",
+      "radius": [
+        "16%",
+        "88%"
+      ],
+      "sort": "none",
+      "itemStyle": {
+        "borderRadius": 6,
+        "borderWidth": 2,
+        "borderColor": "rgba(0, 0, 0, 0)"
+      },
+      "label": {
+        "color": "#fff",
+        "fontSize": 12,
+        "minAngle": 6
+      },
+      "levels": [
+        {},
+        {
+          "r0": "16%",
+          "r": "42%",
+          "label": {
+            "rotate": "tangential",
+            "fontWeight": "bold",
+            "fontSize": 13
+          }
+        },
+        {
+          "r0": "43%",
+          "r": "88%",
+          "label": {
+            "rotate": "radial",
+            "align": "right",
+            "padding": [
+              0,
+              6,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "data": [
+        {
+          "name": "Green",
+          "children": [
+            {
+              "name": "Grassy",
+              "value": 5
+            },
+            {
+              "name": "Seaweed",
+              "value": 3
+            },
+            {
+              "name": "Pea shoot",
+              "value": 3
+            },
+            {
+              "name": "Chestnut",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "name": "Sweet",
+          "children": [
+            {
+              "name": "Honey",
+              "value": 4
+            },
+            {
+              "name": "Caramel",
+              "value": 3
+            },
+            {
+              "name": "Malt",
+              "value": 3
+            },
+            {
+              "name": "Vanilla",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Fruity",
+          "children": [
+            {
+              "name": "Stone fruit",
+              "value": 4
+            },
+            {
+              "name": "Citrus",
+              "value": 3
+            },
+            {
+              "name": "Berry",
+              "value": 3
+            },
+            {
+              "name": "Muscat",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Floral",
+          "children": [
+            {
+              "name": "Jasmine",
+              "value": 4
+            },
+            {
+              "name": "Rose",
+              "value": 2
+            },
+            {
+              "name": "Orchid",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Roasty",
+          "children": [
+            {
+              "name": "Toast",
+              "value": 3
+            },
+            {
+              "name": "Smoke",
+              "value": 3
+            },
+            {
+              "name": "Cocoa",
+              "value": 2
+            },
+            {
+              "name": "Wood",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Members moving between clubs",
+    "subtext": "A school year, from club to club"
+  },
+  "tooltip": {
+    "trigger": "item"
+  },
+  "series": [
+    {
+      "type": "chord",
+      "radius": [
+        "58%",
+        "64%"
+      ],
+      "center": [
+        "50%",
+        "56%"
+      ],
+      "padAngle": 4,
+      "minAngle": 8,
+      "clockwise": true,
+      "startAngle": 90,
+      "emphasis": {
+        "focus": "adjacency"
+      },
+      "lineStyle": {
+        "color": "gradient",
+        "opacity": 0.35
+      },
+      "label": {
+        "show": true,
+        "position": "outside",
+        "fontSize": 13
+      },
+      "data": [
+        {
+          "name": "Chess"
+        },
+        {
+          "name": "Choir"
+        },
+        {
+          "name": "Climbing"
+        },
+        {
+          "name": "Cycling"
+        },
+        {
+          "name": "Drama"
+        },
+        {
+          "name": "Robotics"
+        }
+      ],
+      "links": [
+        {
+          "source": "Chess",
+          "target": "Choir",
+          "value": 7
+        },
+        {
+          "source": "Chess",
+          "target": "Climbing",
+          "value": 13
+        },
+        {
+          "source": "Chess",
+          "target": "Drama",
+          "value": 11
+        },
+        {
+          "source": "Choir",
+          "target": "Cycling",
+          "value": 9
+        },
+        {
+          "source": "Choir",
+          "target": "Robotics",
+          "value": 10
+        },
+        {
+          "source": "Climbing",
+          "target": "Chess",
+          "value": 3
+        },
+        {
+          "source": "Climbing",
+          "target": "Robotics",
+          "value": 5
+        },
+        {
+          "source": "Cycling",
+          "target": "Chess",
+          "value": 4
+        },
+        {
+          "source": "Cycling",
+          "target": "Climbing",
+          "value": 4
+        },
+        {
+          "source": "Cycling",
+          "target": "Robotics",
+          "value": 15
+        },
+        {
+          "source": "Drama",
+          "target": "Choir",
+          "value": 4
+        },
+        {
+          "source": "Drama",
+          "target": "Climbing",
+          "value": 15
+        },
+        {
+          "source": "Drama",
+          "target": "Robotics",
+          "value": 6
+        },
+        {
+          "source": "Robotics",
+          "target": "Climbing",
+          "value": 7
+        },
+        {
+          "source": "Robotics",
+          "target": "Cycling",
+          "value": 6
+        }
+      ]
+    }
+  ]
+}

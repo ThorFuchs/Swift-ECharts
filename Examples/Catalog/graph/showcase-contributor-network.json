@@ -1,0 +1,396 @@
+{
+  "title": {
+    "text": "Contributors of an open-source project",
+    "subtext": "Main repository (solid) and occasional ones (dashed)",
+    "left": 24,
+    "top": 16
+  },
+  "legend": {
+    "right": 24,
+    "top": 24,
+    "orient": "vertical",
+    "data": [
+      "parser",
+      "renderer",
+      "cli",
+      "docs"
+    ]
+  },
+  "series": [
+    {
+      "type": "graph",
+      "layout": "force",
+      "top": 90,
+      "bottom": 30,
+      "zoom": 0.8,
+      "color": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ],
+      "force": {
+        "repulsion": 340,
+        "edgeLength": [
+          50,
+          100
+        ],
+        "gravity": 0.16,
+        "layoutAnimation": false
+      },
+      "categories": [
+        {
+          "name": "parser"
+        },
+        {
+          "name": "renderer"
+        },
+        {
+          "name": "cli"
+        },
+        {
+          "name": "docs"
+        }
+      ],
+      "edgeSymbol": [
+        "none",
+        "arrow"
+      ],
+      "edgeSymbolSize": 7,
+      "lineStyle": {
+        "color": "target",
+        "opacity": 0.55,
+        "curveness": 0.15
+      },
+      "data": [
+        {
+          "name": "parser",
+          "category": 0,
+          "symbolSize": 56,
+          "label": {
+            "show": true,
+            "fontWeight": "bold",
+            "fontSize": 11,
+            "color": "#fff"
+          },
+          "itemStyle": {
+            "shadowBlur": 18,
+            "shadowColor": "rgba(79, 70, 229, 0.6)",
+            "borderColor": "rgba(255, 255, 255, 0.8)",
+            "borderWidth": 2
+          }
+        },
+        {
+          "name": "renderer",
+          "category": 1,
+          "symbolSize": 56,
+          "label": {
+            "show": true,
+            "fontWeight": "bold",
+            "fontSize": 11,
+            "color": "#fff"
+          },
+          "itemStyle": {
+            "shadowBlur": 18,
+            "shadowColor": "rgba(13, 148, 136, 0.6)",
+            "borderColor": "rgba(255, 255, 255, 0.8)",
+            "borderWidth": 2
+          }
+        },
+        {
+          "name": "cli",
+          "category": 2,
+          "symbolSize": 56,
+          "label": {
+            "show": true,
+            "fontWeight": "bold",
+            "fontSize": 11,
+            "color": "#fff"
+          },
+          "itemStyle": {
+            "shadowBlur": 18,
+            "shadowColor": "rgba(249, 115, 98, 0.6)",
+            "borderColor": "rgba(255, 255, 255, 0.8)",
+            "borderWidth": 2
+          }
+        },
+        {
+          "name": "docs",
+          "category": 3,
+          "symbolSize": 56,
+          "label": {
+            "show": true,
+            "fontWeight": "bold",
+            "fontSize": 11,
+            "color": "#fff"
+          },
+          "itemStyle": {
+            "shadowBlur": 18,
+            "shadowColor": "rgba(245, 158, 11, 0.6)",
+            "borderColor": "rgba(255, 255, 255, 0.8)",
+            "borderWidth": 2
+          }
+        },
+        {
+          "name": "Ada",
+          "category": 0,
+          "symbolSize": 14,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Bram",
+          "category": 1,
+          "symbolSize": 13,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Cleo",
+          "category": 2,
+          "symbolSize": 19,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Dev",
+          "category": 3,
+          "symbolSize": 15,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Elif",
+          "category": 0,
+          "symbolSize": 13,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Femi",
+          "category": 1,
+          "symbolSize": 19,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Gus",
+          "category": 2,
+          "symbolSize": 15,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Hana",
+          "category": 3,
+          "symbolSize": 15,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Ivo",
+          "category": 0,
+          "symbolSize": 18,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Juno",
+          "category": 1,
+          "symbolSize": 21,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Kai",
+          "category": 2,
+          "symbolSize": 17,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Lena",
+          "category": 3,
+          "symbolSize": 14,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Milo",
+          "category": 0,
+          "symbolSize": 15,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        },
+        {
+          "name": "Nell",
+          "category": 1,
+          "symbolSize": 14,
+          "label": {
+            "show": true,
+            "position": "right",
+            "fontSize": 11
+          }
+        }
+      ],
+      "links": [
+        {
+          "source": "Ada",
+          "target": "parser",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Bram",
+          "target": "renderer",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Cleo",
+          "target": "cli",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Dev",
+          "target": "docs",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Elif",
+          "target": "parser",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Femi",
+          "target": "renderer",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Gus",
+          "target": "cli",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Hana",
+          "target": "docs",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Ivo",
+          "target": "parser",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Ivo",
+          "target": "cli",
+          "lineStyle": {
+            "width": 1,
+            "type": "dashed"
+          }
+        },
+        {
+          "source": "Juno",
+          "target": "renderer",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Kai",
+          "target": "cli",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Lena",
+          "target": "docs",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Milo",
+          "target": "parser",
+          "lineStyle": {
+            "width": 2
+          }
+        },
+        {
+          "source": "Milo",
+          "target": "docs",
+          "lineStyle": {
+            "width": 1,
+            "type": "dashed"
+          }
+        },
+        {
+          "source": "Nell",
+          "target": "renderer",
+          "lineStyle": {
+            "width": 2
+          }
+        }
+      ]
+    }
+  ]
+}

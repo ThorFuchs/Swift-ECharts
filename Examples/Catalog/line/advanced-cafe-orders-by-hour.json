@@ -1,0 +1,140 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Café orders by hour",
+    "subtext": "Average weekday, last quarter"
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "grid": {
+    "left": 56,
+    "right": 32,
+    "top": 80,
+    "bottom": 48
+  },
+  "xAxis": {
+    "type": "category",
+    "boundaryGap": false,
+    "data": [
+      "06:00",
+      "07:00",
+      "08:00",
+      "09:00",
+      "10:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00"
+    ],
+    "name": "Hour",
+    "nameLocation": "middle",
+    "nameGap": 30
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Orders"
+  },
+  "series": [
+    {
+      "name": "Espresso drinks",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        12,
+        38,
+        64,
+        52,
+        30,
+        24,
+        28,
+        22,
+        18,
+        20,
+        26,
+        19,
+        12,
+        8,
+        4
+      ],
+      "markPoint": {
+        "data": [
+          {
+            "type": "max",
+            "name": "Peak"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tea",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        4,
+        9,
+        14,
+        16,
+        15,
+        12,
+        14,
+        18,
+        22,
+        25,
+        21,
+        14,
+        9,
+        6,
+        3
+      ]
+    },
+    {
+      "name": "Pastries",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        6,
+        22,
+        35,
+        28,
+        16,
+        11,
+        20,
+        24,
+        14,
+        12,
+        16,
+        12,
+        7,
+        4,
+        2
+      ],
+      "markLine": {
+        "precision": 0,
+        "label": {
+          "formatter": "avg {c}",
+          "position": "insideEndTop"
+        },
+        "data": [
+          {
+            "type": "average",
+            "name": "Average"
+          }
+        ],
+        "lineStyle": {
+          "type": "dashed"
+        }
+      }
+    }
+  ]
+}
