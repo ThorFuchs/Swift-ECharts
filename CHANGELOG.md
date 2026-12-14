@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-14)
 
 - On macOS and iOS, the PDF of `Artwork` comes from
   [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0 instead
