@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (2026-12-14)
+## 0.2.1 (2026-12-14)
 
 - An example catalogue in `Examples/Catalog`: 78 original charts, a simple, an
   advanced and a showcase example for each of 26 chart types, with a
@@ -18,7 +18,7 @@
   apply. `ArtworkKey.currentRevision` is 3 on macOS and iOS (2 elsewhere), so
   stored artwork is drawn again.
 
-## 0.2.0 (2026-12-13)
+## 0.2.0 (2026-12-14)
 
 - On macOS and iOS, the PDF of `Artwork` comes from
   [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0 instead
