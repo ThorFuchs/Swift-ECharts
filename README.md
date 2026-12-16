@@ -1,5 +1,6 @@
 # Swift-ECharts
 
+[![Version](https://img.shields.io/github/v/tag/ThorFuchs/Swift-ECharts?sort=semver&filter=%21bridge-%2A&label=version)](https://github.com/ThorFuchs/Swift-ECharts/tags)
 [![CI](https://github.com/ThorFuchs/Swift-ECharts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-ECharts/actions/workflows/ci.yml)
 [![Swift 6.4](https://img.shields.io/badge/Swift-6.4-orange.svg)](https://www.swift.org)
 [![Platforms](https://img.shields.io/badge/platforms-macOS%2015%20%7C%20iOS%2018%20%7C%20visionOS%202-lightgrey.svg)](#requirements)
@@ -133,6 +134,18 @@ with hardware and load):
   Simulator and builds for the visionOS Simulator.
 - SwiftUI, WebKit and JavaScriptCore; Linux and tvOS aren't supported.
 
+## Security and limits
+
+Charts are strict JSON, so they can't contain JavaScript functions. Strings that
+refer to an external resource and the `link` keys are rejected, so a chart never
+loads anything. The package writes and escapes the SVG itself, and
+JavaScriptCore runs ECharts without a DOM, network or file access. Sources are
+limited to 1,000,000 characters and 128 levels of nesting.
+
+See the [security guide](Sources/ECharts/ECharts.docc/SecurityAndLimits.md) for
+the details and their limits, and report vulnerabilities privately as described
+in [SECURITY.md](SECURITY.md).
+
 ## Documentation
 
 The DocC reference and guides are published on the
@@ -141,9 +154,27 @@ Run `Scripts/build-docc.sh` to validate and build them locally.
 
 ## Related projects
 
+Swift-ECharts is one engine of the Swift diagram family.
+[Swift-Diagrams](https://github.com/ThorFuchs/Swift-Diagrams) puts it and the
+other engines behind one API, and
+[Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery)
+shows them side by side.
+
+| Package | What it is |
+| --- | --- |
+| [Swift-Diagrams](https://github.com/ThorFuchs/Swift-Diagrams) | One API for every engine below: a registry that finds the engine by fence or file extension, shared request, artwork and error types, and the adapters. Apps that show more than one kind of diagram depend on this. |
+| [Swift-Mermaid](https://github.com/ThorFuchs/Swift-Mermaid) | Mermaid diagrams (flowcharts, sequence, class, state, Gantt and more), drawn by bundled Mermaid in offscreen WebKit. |
+| [Swift-PlantUML](https://github.com/ThorFuchs/Swift-PlantUML) | PlantUML diagrams, drawn by PlantUML's JavaScript build in JavaScriptCore with Graphviz from Swift-GraphViz. |
+| [Swift-GraphViz](https://github.com/ThorFuchs/Swift-GraphViz) | DOT graphs with all eight Graphviz layout engines, from a Rust port of Graphviz linked into the app. |
+| [Swift-Vega-Lite](https://github.com/ThorFuchs/Swift-Vega-Lite) | Vega-Lite charts from JSON, drawn in JavaScriptCore. |
+| [Swift-AntV](https://github.com/ThorFuchs/Swift-AntV) | AntV G2 charts from JSON, drawn in JavaScriptCore. |
+| [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) | SVG to vector PDF and PNG without WebKit; the shared rendering core of the engines. |
+| [Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery) | A macOS demo app with every engine's examples side by side and a playground. |
+
+Beyond diagrams:
+
 | Package | Relationship |
 | --- | --- |
-| [Swift-Mermaid](https://github.com/ThorFuchs/Swift-Mermaid) | Mermaid diagrams for SwiftUI with the same design and contract. |
 | [Swift-KaTeX](https://github.com/ThorFuchs/Swift-KaTeX) | TeX mathematics for SwiftUI with the same design and contract. |
 | [Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) | The strict, bounded JSON parser that validates every chart. |
 | [Swift-MD](https://github.com/ThorFuchs/Swift-MD) | A Swift Markdown compiler with HTML and document export; a host can render `echarts` code blocks here. |
