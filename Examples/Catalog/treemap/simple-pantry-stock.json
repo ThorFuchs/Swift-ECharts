@@ -1,0 +1,43 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Pantry stock (kg)"
+  },
+  "series": [
+    {
+      "type": "treemap",
+      "top": 50,
+      "roam": false,
+      "nodeClick": false,
+      "breadcrumb": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "Flour",
+          "value": 6
+        },
+        {
+          "name": "Rice",
+          "value": 4
+        },
+        {
+          "name": "Oats",
+          "value": 2.5
+        },
+        {
+          "name": "Lentils",
+          "value": 1.5
+        },
+        {
+          "name": "Sugar",
+          "value": 1.2
+        },
+        {
+          "name": "Coffee",
+          "value": 0.8
+        }
+      ]
+    }
+  ]
+}

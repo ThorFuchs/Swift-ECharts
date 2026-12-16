@@ -43,8 +43,9 @@ function preparePlatform() {
   platformReady = true;
 }
 
-// Theme keys the chart may not set while the theme is locked.
-const LOCKED_KEYS = ['color', 'backgroundColor', 'darkMode', 'textStyle'];
+// Theme keys the chart may not set while the theme is locked. The top-level `color` palette isn't one: it only
+// colours the series, as a `color` on each series would, while the background, text and axes stay the theme's.
+const LOCKED_KEYS = ['backgroundColor', 'darkMode', 'textStyle'];
 
 function customTheme(colors) {
   const text = colors.text;

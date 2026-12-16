@@ -1,0 +1,438 @@
+{
+  "title": {
+    "text": "Flights of Isles Air",
+    "subtext": "Weekly return flights between the islands",
+    "left": 24,
+    "top": 16
+  },
+  "grid": {
+    "left": 24,
+    "right": 24,
+    "top": 80,
+    "bottom": 24
+  },
+  "xAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 90,
+    "show": false
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 80,
+    "show": false
+  },
+  "series": [
+    {
+      "type": "lines",
+      "coordinateSystem": "cartesian2d",
+      "zlevel": 1,
+      "data": [
+        {
+          "coords": [
+            [
+              10,
+              30
+            ],
+            [
+              32,
+              52
+            ]
+          ],
+          "value": 21,
+          "lineStyle": {
+            "width": 6.25,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              10,
+              30
+            ],
+            [
+              36,
+              12
+            ]
+          ],
+          "value": 9,
+          "lineStyle": {
+            "width": 3.25,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              32,
+              52
+            ],
+            [
+              58,
+              40
+            ]
+          ],
+          "value": 18,
+          "lineStyle": {
+            "width": 5.5,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              58,
+              40
+            ],
+            [
+              80,
+              64
+            ]
+          ],
+          "value": 12,
+          "lineStyle": {
+            "width": 4,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              58,
+              40
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "value": 14,
+          "lineStyle": {
+            "width": 4.5,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              32,
+              52
+            ],
+            [
+              52,
+              70
+            ]
+          ],
+          "value": 7,
+          "lineStyle": {
+            "width": 2.75,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              10,
+              30
+            ],
+            [
+              58,
+              40
+            ]
+          ],
+          "value": 24,
+          "lineStyle": {
+            "width": 7,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              36,
+              12
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "value": 6,
+          "lineStyle": {
+            "width": 2.5,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "coords": [
+            [
+              52,
+              70
+            ],
+            [
+              80,
+              64
+            ]
+          ],
+          "value": 5,
+          "lineStyle": {
+            "width": 2.25,
+            "curveness": 0.25,
+            "opacity": 0.8,
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 1,
+              "y2": 0,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "#0EA5E9"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "z": 3,
+      "zlevel": 2,
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 10,
+        "formatter": "{n|{b}}",
+        "rich": {
+          "n": {
+            "fontSize": 12,
+            "fontWeight": "bold",
+            "padding": [
+              2,
+              6
+            ],
+            "borderRadius": 6,
+            "backgroundColor": "rgba(128, 128, 128, 0.16)"
+          }
+        }
+      },
+      "itemStyle": {
+        "color": "#F59E0B",
+        "borderColor": "rgba(255, 255, 255, 0.9)",
+        "borderWidth": 2,
+        "shadowBlur": 10,
+        "shadowColor": "rgba(245, 158, 11, 0.6)"
+      },
+      "data": [
+        {
+          "name": "Haven",
+          "value": [
+            10,
+            30
+          ],
+          "symbolSize": 18
+        },
+        {
+          "name": "Gull",
+          "value": [
+            32,
+            52
+          ],
+          "symbolSize": 15.333333333333334
+        },
+        {
+          "name": "Port Ash",
+          "value": [
+            58,
+            40
+          ],
+          "symbolSize": 22.666666666666668
+        },
+        {
+          "name": "Fern",
+          "value": [
+            80,
+            64
+          ],
+          "symbolSize": 10
+        },
+        {
+          "name": "Tarn",
+          "value": [
+            74,
+            18
+          ],
+          "symbolSize": 10
+        },
+        {
+          "name": "Skerry",
+          "value": [
+            36,
+            12
+          ],
+          "symbolSize": 10
+        },
+        {
+          "name": "Wick",
+          "value": [
+            52,
+            70
+          ],
+          "symbolSize": 10
+        }
+      ]
+    }
+  ]
+}

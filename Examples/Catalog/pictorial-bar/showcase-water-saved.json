@@ -1,0 +1,185 @@
+{
+  "title": {
+    "text": "Water saved per household",
+    "subtext": "Litres saved after the rain-butt scheme, by season",
+    "left": 24,
+    "top": 16
+  },
+  "grid": {
+    "left": 64,
+    "right": 40,
+    "top": 110,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisLabel": {
+      "fontSize": 13
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "max": 4000,
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    },
+    "axisLabel": {
+      "formatter": "{value} L"
+    }
+  },
+  "series": [
+    {
+      "type": "pictorialBar",
+      "symbol": "path://M12 0 C12 0 24 14 24 21 A12 12 0 0 1 0 21 C0 14 12 0 12 0 Z",
+      "symbolSize": [
+        "56%",
+        "100%"
+      ],
+      "symbolPosition": "end",
+      "barCategoryGap": "30%",
+      "label": {
+        "show": true,
+        "position": "top",
+        "distance": 8,
+        "formatter": "{v|{c}}{u| L}",
+        "rich": {
+          "v": {
+            "fontSize": 18,
+            "fontWeight": "bold"
+          },
+          "u": {
+            "fontSize": 12,
+            "opacity": 0.7
+          }
+        }
+      },
+      "data": [
+        {
+          "value": 1800,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 0,
+              "y2": 1,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(14, 165, 233, 0.55)"
+                },
+                {
+                  "offset": 1,
+                  "color": "#0EA5E9"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "value": 3400,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 0,
+              "y2": 1,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(79, 70, 229, 0.55)"
+                },
+                {
+                  "offset": 1,
+                  "color": "#4F46E5"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "value": 2300,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 0,
+              "y2": 1,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(13, 148, 136, 0.55)"
+                },
+                {
+                  "offset": 1,
+                  "color": "#0D9488"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "value": 1200,
+          "itemStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 0,
+              "y2": 1,
+              "colorStops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(139, 92, 246, 0.55)"
+                },
+                {
+                  "offset": 1,
+                  "color": "#8B5CF6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "markLine": {
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#F59E0B",
+          "type": [
+            6,
+            4
+          ],
+          "width": 2
+        },
+        "label": {
+          "formatter": "Goal {c} L",
+          "position": "insideEndTop",
+          "color": "#F59E0B",
+          "fontWeight": "bold"
+        },
+        "data": [
+          {
+            "yAxis": 2500
+          }
+        ]
+      }
+    }
+  ]
+}

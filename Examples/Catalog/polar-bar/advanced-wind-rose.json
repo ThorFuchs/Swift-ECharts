@@ -1,0 +1,160 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Wind rose, Ravensholm ridge",
+    "subtext": "Share of hours, last year"
+  },
+  "legend": {
+    "bottom": 8
+  },
+  "polar": {
+    "radius": [
+      "6%",
+      "70%"
+    ],
+    "center": [
+      "50%",
+      "54%"
+    ]
+  },
+  "angleAxis": {
+    "type": "category",
+    "data": [
+      "N",
+      "NNE",
+      "NE",
+      "ENE",
+      "E",
+      "ESE",
+      "SE",
+      "SSE",
+      "S",
+      "SSW",
+      "SW",
+      "WSW",
+      "W",
+      "WNW",
+      "NW",
+      "NNW"
+    ],
+    "startAngle": 101.25,
+    "axisTick": {
+      "show": false
+    }
+  },
+  "radiusAxis": {
+    "axisLabel": {
+      "formatter": "{value}%",
+      "fontSize": 10
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitNumber": 3
+  },
+  "series": [
+    {
+      "name": "0–10 km/h",
+      "type": "bar",
+      "coordinateSystem": "polar",
+      "stack": "wind",
+      "barCategoryGap": "8%",
+      "data": [
+        1.5,
+        1,
+        1,
+        0.75,
+        1,
+        1.25,
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        5.5,
+        4.5,
+        3.5,
+        2.5,
+        2
+      ]
+    },
+    {
+      "name": "10–20 km/h",
+      "type": "bar",
+      "coordinateSystem": "polar",
+      "stack": "wind",
+      "barCategoryGap": "8%",
+      "data": [
+        1.05,
+        0.7,
+        0.7,
+        0.52,
+        0.7,
+        0.88,
+        1.05,
+        1.4,
+        2.1,
+        2.8,
+        3.5,
+        3.85,
+        3.15,
+        2.45,
+        1.75,
+        1.4
+      ]
+    },
+    {
+      "name": "20–30 km/h",
+      "type": "bar",
+      "coordinateSystem": "polar",
+      "stack": "wind",
+      "barCategoryGap": "8%",
+      "data": [
+        0.6,
+        0.4,
+        0.4,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.8,
+        1.2,
+        1.6,
+        2,
+        2.2,
+        1.8,
+        1.4,
+        1,
+        0.8
+      ]
+    },
+    {
+      "name": "30+ km/h",
+      "type": "bar",
+      "coordinateSystem": "polar",
+      "stack": "wind",
+      "barCategoryGap": "8%",
+      "data": [
+        0.24,
+        0.16,
+        0.16,
+        0.12,
+        0.16,
+        0.2,
+        0.24,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.88,
+        0.72,
+        0.56,
+        0.4,
+        0.32
+      ]
+    }
+  ]
+}

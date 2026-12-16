@@ -27,10 +27,12 @@ public struct EChartsOptions: Hashable, Sendable, Codable {
     public var fontFamily: String?
     /// Whether the chart source is prevented from changing the theme.
     ///
-    /// When `true` (the default), the top-level `color`, `backgroundColor`,
-    /// `darkMode` and `textStyle` keys of the chart are ignored, so the app's
-    /// theme and font always apply. Colors set on individual series, axes or
-    /// data items still apply.
+    /// When `true` (the default), the top-level `backgroundColor`, `darkMode`
+    /// and `textStyle` keys of the chart are ignored, so the theme's background,
+    /// text and axis colors and the app's font always apply. The chart's own
+    /// colors still apply: a top-level `color` palette colors the series in place
+    /// of the theme's palette, as a `color` on each series would, and so do
+    /// colors on individual series, axes or data items.
     public var lockTheme: Bool
     /// The prefix for the SVG's root `id` and its generated class names,
     /// clip paths and gradients, or `nil` to derive one from the source and options.

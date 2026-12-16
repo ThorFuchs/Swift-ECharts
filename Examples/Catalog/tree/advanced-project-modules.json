@@ -1,0 +1,125 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Modules of an open-source map tile server"
+  },
+  "series": [
+    {
+      "type": "tree",
+      "top": 60,
+      "bottom": 20,
+      "left": 90,
+      "right": 150,
+      "symbolSize": 9,
+      "edgeShape": "polyline",
+      "edgeForkPosition": "60%",
+      "initialTreeDepth": 3,
+      "label": {
+        "position": "left",
+        "verticalAlign": "middle",
+        "align": "right"
+      },
+      "leaves": {
+        "label": {
+          "position": "right",
+          "align": "left"
+        }
+      },
+      "lineStyle": {
+        "width": 1.5
+      },
+      "data": [
+        {
+          "name": "tilekit",
+          "children": [
+            {
+              "name": "core",
+              "children": [
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "projection"
+                },
+                {
+                  "name": "cache",
+                  "children": [
+                    {
+                      "name": "memory"
+                    },
+                    {
+                      "name": "disk"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "render",
+              "children": [
+                {
+                  "name": "raster"
+                },
+                {
+                  "name": "vector",
+                  "children": [
+                    {
+                      "name": "style"
+                    },
+                    {
+                      "name": "labels"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "server",
+              "children": [
+                {
+                  "name": "http"
+                },
+                {
+                  "name": "auth"
+                },
+                {
+                  "name": "metrics"
+                }
+              ]
+            },
+            {
+              "name": "plugins",
+              "collapsed": true,
+              "itemStyle": {
+                "color": "#F59E0B",
+                "borderColor": "#F59E0B"
+              },
+              "children": [
+                {
+                  "name": "terrain"
+                },
+                {
+                  "name": "heatmap"
+                },
+                {
+                  "name": "weather"
+                }
+              ]
+            },
+            {
+              "name": "tools",
+              "children": [
+                {
+                  "name": "seed"
+                },
+                {
+                  "name": "import"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

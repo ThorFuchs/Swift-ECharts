@@ -1,0 +1,56 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Commute time by mode (minutes)"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Walk",
+      "Bike",
+      "Bus",
+      "Train"
+    ]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "type": "boxplot",
+      "itemStyle": {
+        "color": "transparent"
+      },
+      "data": [
+        [
+          8,
+          12,
+          16,
+          22,
+          31
+        ],
+        [
+          9,
+          13,
+          17,
+          20,
+          27
+        ],
+        [
+          14,
+          22,
+          28,
+          35,
+          52
+        ],
+        [
+          18,
+          24,
+          29,
+          33,
+          41
+        ]
+      ]
+    }
+  ]
+}

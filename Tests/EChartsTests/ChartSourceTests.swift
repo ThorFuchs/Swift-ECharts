@@ -55,6 +55,13 @@ import Testing
         #"{"series": [{"type": "scatter", "symbol": "image://https://example.com/a.png"}]}"#,
         #"{"title": {"text": "x", "link": "https://example.com"}}"#,
         #"{"title": {"text": "x", "sublink": "x"}}"#,
+        #"{"link": "page.html", "title": {"text": "x"}}"#,
+        #"{"series": [{"type": "treemap", "nodeClick": "link", "data": [{"name": "a", "value": 1, "link": "page.html"}]}]}"#,
+        #"{"series": [{"type": "sunburst", "levels": [{"link": "page.html"}]}]}"#,
+        #"{"axisPointer": {"link": "page.html"}}"#,
+        #"{"axisPointer": {"link": [{"xAxisIndex": "all", "link": []}]}}"#,
+        #"{"xAxis": {"axisPointer": {"sublink": []}}}"#,
+        #"{"axisPointer": {"link": [{"xAxisIndex": "https://example.com"}]}}"#,
         #"{"graphic": [{"type": "image", "style": {"image": "data:image/png;base64,AAAA"}}]}"#,
         #"{"a": "  HTTP://example.com"}"#,
         #"{"a": "https://example.com"}"#,
@@ -75,6 +82,25 @@ import Testing
         #expect(found.line == 2 && found.column == 25)
         let offset = try #require(found.utf16Offset)
         #expect(source[String.Index(utf16Offset: offset, in: source)...].hasPrefix("\"image://"))
+    }
+
+    @Test func titleLinkIsLocated() throws {
+        let source = "{\n  \"title\": {\"text\": \"x\", \"link\": \"page.html\"}\n}"
+        let found = try #require(diagnostic(source))
+        #expect(found.message == #"Links aren't allowed in a chart: "link""#)
+        #expect(found.line == 2 && found.column == 26, "\(found)")
+        let offset = try #require(found.utf16Offset)
+        #expect(source[String.Index(utf16Offset: offset, in: source)...].hasPrefix(#""link""#))
+    }
+
+    @Test(arguments: [
+        #"{"axisPointer": {"link": [{"xAxisIndex": "all"}]}}"#,
+        #"{"axisPointer": {"link": {"xAxisIndex": [0, 1]}}}"#,
+        #"{"axisPointer": [{"link": [{"xAxisId": ["a", "b"]}, {"yAxisName": "y"}]}]}"#,
+        #"{"tooltip": {"axisPointer": {"type": "cross", "link": [{"xAxisIndex": "all"}]}}}"#,
+    ])
+    func axisPointerLinksAreAllowed(_ source: String) throws {
+        try ChartSource.validate(source)
     }
 
     @Test func textMentioningAURLIsAllowed() throws {

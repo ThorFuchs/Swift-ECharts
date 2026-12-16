@@ -1,0 +1,58 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Ice cream sales and temperature"
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ]
+  },
+  "yAxis": [
+    {
+      "type": "value",
+      "name": "Cones"
+    },
+    {
+      "type": "value",
+      "name": "°C"
+    }
+  ],
+  "series": [
+    {
+      "name": "Cones sold",
+      "type": "bar",
+      "data": [
+        420,
+        610,
+        980,
+        1340,
+        1280,
+        760
+      ]
+    },
+    {
+      "name": "Avg. temperature",
+      "type": "line",
+      "yAxisIndex": 1,
+      "data": [
+        13,
+        17,
+        21,
+        25,
+        24,
+        19
+      ]
+    }
+  ]
+}

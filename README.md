@@ -64,8 +64,10 @@ let svg = try EChartsEngine.shared.svg(source, options: options)
 ```
 
 - **Themes.** `.default`, `.dark`, or `.custom(EChartsThemeColors(palette:background:text:axis:grid:))`.
-  `lockTheme` (default `true`) ignores the chart's top-level `color`,
-  `backgroundColor`, `darkMode` and `textStyle`, so the app's style applies.
+  `lockTheme` (default `true`) ignores the chart's top-level `backgroundColor`,
+  `darkMode` and `textStyle`, so the app's background, text and axis colours
+  and font apply. A top-level `color` palette still colours the series, as a
+  `color` on each series would, in place of the theme's palette.
 - **Diagnostics.** `EChartsError.parse` carries an `EChartsDiagnostic`; JSON
   errors and rejected resources have a line, column and UTF-16 offset.
 - **Caching.** Artwork and rejected charts are cached by the exact source bytes
@@ -77,10 +79,28 @@ let svg = try EChartsEngine.shared.svg(source, options: options)
 Functions can't be expressed in JSON, so use ECharts' string templates such as
 `"{b}: {c}"` for formatters. Maps need GeoJSON, which isn't bundled.
 
+Output is a still image with animation off, so effects that exist only as
+animation don't show: the ripples of an `effectScatter` series stay hidden
+under their symbols, and the moving symbols and trails of a `lines` effect
+aren't drawn. Problems in the bundled ECharts that the package doesn't
+patch, such as low-contrast default chord labels in the light theme, are listed
+in [Known upstream issues](Documentation/KNOWN-UPSTREAM-ISSUES.md).
+
+## Examples
+
+[`Examples/Catalog`](Examples/Catalog) holds the official example catalogue:
+26 chart types, from line and bar charts to chord diagrams and the matrix
+coordinate system, each with a simple, an advanced and a showcase example, and
+a `catalog.json` manifest that describes them. The tests render every example,
+and [Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery)
+copies the catalogue into its app.
+
 ## How it works
 
 1. Swift validates the JSON with exact positions and rejects external
-   resources (`http:`, `https:`, `data:`, `file:`, `image://`, `url(`, link keys).
+   resources (`http:`, `https:`, `data:`, `file:`, `image://`, `url(`) and the
+   hyperlink keys `link` and `sublink`; `axisPointer.link`, which only links axes
+   across grids, is allowed.
 2. A long-lived JavaScriptCore context runs ECharts' server-side SVG renderer
    with animation off, a fixed random seed and CoreText text measurement, and
    renames generated names under the chart's ID prefix.

@@ -1,0 +1,33 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Books read per month"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "type": "bar",
+      "data": [
+        3,
+        2,
+        4,
+        1,
+        5,
+        3
+      ]
+    }
+  ]
+}

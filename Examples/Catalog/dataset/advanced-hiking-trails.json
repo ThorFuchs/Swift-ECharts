@@ -1,0 +1,153 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Trails longer than 8 km",
+    "subtext": "Sorted by total climb; dots show length"
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "dataset": [
+    {
+      "dimensions": [
+        "trail",
+        "km",
+        "climb",
+        "region"
+      ],
+      "source": [
+        [
+          "Larch Ridge",
+          12.4,
+          820,
+          "North"
+        ],
+        [
+          "Ferny Gully",
+          6.1,
+          240,
+          "South"
+        ],
+        [
+          "Sky Lakes",
+          18.9,
+          1240,
+          "North"
+        ],
+        [
+          "Old Drove",
+          9.3,
+          310,
+          "East"
+        ],
+        [
+          "Saltmarsh Loop",
+          7.2,
+          40,
+          "East"
+        ],
+        [
+          "Cairn Traverse",
+          15.6,
+          1080,
+          "West"
+        ],
+        [
+          "Beech Hollow",
+          4.8,
+          150,
+          "South"
+        ],
+        [
+          "Two Tarns",
+          11,
+          640,
+          "West"
+        ],
+        [
+          "Moorland Way",
+          21.3,
+          560,
+          "North"
+        ],
+        [
+          "Quarry Steps",
+          8.6,
+          720,
+          "East"
+        ]
+      ]
+    },
+    {
+      "transform": {
+        "type": "filter",
+        "config": {
+          "dimension": "km",
+          ">": 8
+        }
+      }
+    },
+    {
+      "fromDatasetIndex": 1,
+      "transform": {
+        "type": "sort",
+        "config": {
+          "dimension": "climb",
+          "order": "desc"
+        }
+      }
+    }
+  ],
+  "grid": {
+    "left": 64,
+    "right": 64,
+    "top": 80,
+    "bottom": 56
+  },
+  "xAxis": {
+    "type": "category",
+    "axisLabel": {
+      "interval": 0,
+      "rotate": 20
+    }
+  },
+  "yAxis": [
+    {
+      "type": "value",
+      "name": "Climb (m)"
+    },
+    {
+      "type": "value",
+      "name": "Length (km)",
+      "splitLine": {
+        "show": false
+      }
+    }
+  ],
+  "series": [
+    {
+      "name": "Climb",
+      "type": "bar",
+      "datasetIndex": 2,
+      "encode": {
+        "x": "trail",
+        "y": "climb"
+      }
+    },
+    {
+      "name": "Length",
+      "type": "scatter",
+      "datasetIndex": 2,
+      "yAxisIndex": 1,
+      "symbolSize": 14,
+      "encode": {
+        "x": "trail",
+        "y": "km"
+      }
+    }
+  ]
+}

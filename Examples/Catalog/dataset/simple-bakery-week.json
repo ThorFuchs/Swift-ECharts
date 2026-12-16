@@ -1,0 +1,59 @@
+{
+  "title": {
+    "left": 16,
+    "text": "Bakery sales this week"
+  },
+  "legend": {
+    "top": 8,
+    "right": 16
+  },
+  "dataset": {
+    "source": [
+      [
+        "Day",
+        "Bread",
+        "Croissants",
+        "Muffins"
+      ],
+      [
+        "Mon",
+        42,
+        30,
+        18
+      ],
+      [
+        "Wed",
+        38,
+        26,
+        22
+      ],
+      [
+        "Fri",
+        55,
+        41,
+        25
+      ],
+      [
+        "Sat",
+        71,
+        58,
+        36
+      ]
+    ]
+  },
+  "xAxis": {
+    "type": "category"
+  },
+  "yAxis": {},
+  "series": [
+    {
+      "type": "bar"
+    },
+    {
+      "type": "bar"
+    },
+    {
+      "type": "bar"
+    }
+  ]
+}
