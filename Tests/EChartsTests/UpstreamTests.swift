@@ -40,12 +40,5 @@ import Testing
         #expect(notice.contains("Apache ECharts") && notice.contains("The Apache Software Foundation"))
     }
 
-    @Test func sharedHostMatchesTheContract() throws {
-        let contract = try String(contentsOf: Self.root.appending(path: "Documentation/ENGINE-PACKAGE-CONTRACT.md"), encoding: .utf8)
-        let pattern = try NSRegularExpression(pattern: "`WebRenderHost.swift` SHA-256: `([0-9a-f]{64})`")
-        let match = try #require(pattern.firstMatch(in: contract, range: NSRange(contract.startIndex..., in: contract)))
-        let recorded = String(contract[Range(match.range(at: 1), in: contract)!])
-        #expect(try Self.sha256(Self.root.appending(path: "Sources/ECharts/WebRenderHost.swift")) == recorded)
-    }
 }
 #endif

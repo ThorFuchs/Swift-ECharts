@@ -6,9 +6,10 @@ against `main`.
 
 ## Set up
 
-Use macOS with Xcode 27.2 or newer (Swift 6.4). The only Swift dependency is
-[Swift-JSON](https://github.com/ThorFuchs/Swift-JSON); the tests need JavaScriptCore and a working WebKit content
-process.
+Use macOS with Xcode 27.2 or newer (Swift 6.4). The Swift dependencies are
+[Swift-JSON](https://github.com/ThorFuchs/Swift-JSON),
+[Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) and
+[Swift-DiagramKit](https://github.com/ThorFuchs/Swift-DiagramKit); the tests need JavaScriptCore.
 
 ```sh
 swift build
@@ -30,8 +31,7 @@ manifests; see the [workflow](.github/workflows/ci.yml).
 - Add an entry under the unreleased version in [CHANGELOG.md](CHANGELOG.md),
   and call out anything that breaks source compatibility.
 - Follow the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
-  shared with Swift-Mermaid and Swift-KaTeX. `WebRenderHost.swift` is the
-  shared host: change it in every package together and update the checksum.
+  shared with Swift-Mermaid and Swift-KaTeX.
 - Keep rendering deterministic, and keep input JSON-only: never accept
   JavaScript functions or external resources.
 - Keep shell scripts `shellcheck`-clean and files in the style of
