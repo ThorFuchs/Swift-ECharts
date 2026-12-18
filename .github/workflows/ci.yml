@@ -28,7 +28,7 @@ jobs:
       - name: Check Python scripts
         run: PYTHONDONTWRITEBYTECODE=1 python3 -m py_compile Scripts/*.py
       - name: Check the page and engine scripts
-        run: node --check Sources/ECharts/Resources/render.js && node --check Sources/ECharts/Resources/engine.js
+        run: node --check Sources/ECharts/Resources/engine.js
       - name: Check JSON manifests
         run: >-
           python3 -c 'import json, sys; [json.load(open(p, encoding="utf-8")) for p in sys.argv[1:]]'

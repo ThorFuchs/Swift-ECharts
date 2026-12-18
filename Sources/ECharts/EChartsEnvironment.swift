@@ -9,7 +9,7 @@ extension EnvironmentValues {
 extension View {
     /// Uses a renderer for chart views in this view hierarchy.
     ///
-    /// The renderer owns its own WebKit view and cache. An ``EChartView`` uses
+    /// The renderer owns its own cache. An ``EChartView`` uses
     /// this renderer unless its initializer names a renderer other than
     /// ``EChartsRenderer/shared``. Without this modifier, views use the shared renderer.
     ///

@@ -10,8 +10,8 @@ them together.
 | --- | --- | --- | --- |
 | Swift-Mermaid | Mermaid | WebKit | WebKit |
 | Swift-KaTeX | KaTeX | JavaScriptCore, WebKit for artwork | WebKit |
-| Swift-ECharts | Apache ECharts | JavaScriptCore | Swift-VectorKit (WebKit on visionOS) |
-| Swift-Vega-Lite | Vega-Lite and Vega | JavaScriptCore | Swift-VectorKit (WebKit on visionOS) |
+| Swift-ECharts | Apache ECharts | JavaScriptCore | Swift-VectorKit |
+| Swift-Vega-Lite | Vega-Lite and Vega | JavaScriptCore | Swift-VectorKit |
 | Swift-PlantUML | PlantUML (JavaScript build) | JavaScriptCore with a DOM prelude; Graphviz from Swift-GraphViz | Swift-VectorKit |
 | Swift-AntV | AntV G2 | JavaScriptCore with a DOM prelude | Swift-VectorKit |
 | Swift-GraphViz | graphviz-pure | native Rust | Swift-VectorKit |
@@ -26,9 +26,8 @@ determinism, security, upstream, licences and the repository.
 ## Platforms
 
 Every package supports macOS 15 and iOS 18 or later, and visionOS 2 or later
-where its dependencies allow it. Packages that link a Rust bridge don't
-support visionOS yet: Rust's visionOS targets are tier 3, without a prebuilt
-standard library. The floor is the same everywhere, so no package raises it
+where its dependencies allow it. Swift-VectorKit's Rust bridge supports
+visionOS from 0.3.0 on, since Rust 1.95 made the visionOS targets tier 2. The floor is the same everywhere, so no package raises it
 on its own; raising it is a breaking change in every package at once.
 
 ## Architecture
@@ -52,7 +51,7 @@ is kept as an option for later; no package needs it now.
 Engines produce SVG, and Swift-VectorKit turns it into vector PDF and PNG, off
 the main actor, with searchable text. The SVG in `Artwork` is then the same
 string that the nonisolated `svg(_:options:)` returns. WebKit draws PDF only
-where VectorKit isn't available (visionOS) or where the engine's output needs
+where the engine's output needs
 a browser to lay out (Mermaid and KaTeX for now; VectorKit's `SVGFlattener`
 is the path to move them). Text is measured and drawn with the same fonts:
 CoreText's system fonts with VectorKit's CoreText font set, or fonts bundled
@@ -214,7 +213,7 @@ resolution metadata of `72 × scale` pixels per inch, so apps place it at `size`
 
 | Format | Mermaid | KaTeX | ECharts | Vega-Lite | PlantUML | AntV | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| PDF | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Swift-VectorKit; WebKit for Mermaid, KaTeX and on visionOS |
+| PDF | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Swift-VectorKit; WebKit for Mermaid and KaTeX |
 | PNG | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | rasterized PDF |
 | SVG | ✓ | – | ✓ | ✓ | ✓ | ✓ | the engine; KaTeX has no SVG output |
 | HTML | – | ✓ | – | – | – | – | JavaScriptCore, with the stylesheet and fonts |

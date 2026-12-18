@@ -15,5 +15,4 @@
 To update ECharts, run `Scripts/update-upstream.sh <exact-version>`, review the
 diff including `Licenses/`, update `EChartsRenderer.echartsVersion`, and bump
 `ArtworkKey.currentRevision` if output can change. `--notices` regenerates only
-the licence files. Keep `WebRenderHost.swift` identical to the shared host
-described in [the engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md).
+the licence files.

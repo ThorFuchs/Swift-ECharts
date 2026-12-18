@@ -24,7 +24,6 @@ extension WebKitTestSuite {
         #expect(artwork.engineVersion == EChartsRenderer.engineVersion)
     }
 
-    #if canImport(VectorKit)
     @Test func pdfComesFromVectorKitOffTheMainActor() async throws {
         #expect(ArtworkKey.currentRevision == 3 && EChartsRenderer.engineVersion.hasSuffix(".3"))
         let artwork = try await EChartsRenderer().render(Samples.pie, options: EChartsOptions(width: 321, height: 123))
@@ -33,7 +32,6 @@ extension WebKitTestSuite {
         #expect(abs(box.width - 321) < 0.01 && abs(box.height - 123) < 0.01, "VectorKit gives the exact size")
         #expect(page.string?.contains("Search") == true)
     }
-    #endif
 
     @Test func everySampleRenders() async throws {
         let renderer = EChartsRenderer()
@@ -132,7 +130,7 @@ extension WebKitTestSuite {
         let cold = EChartsRenderer(engine: EChartsEngine())
         start = clock.now
         _ = try await cold.render(Samples.bar)
-        lines.append("cold artwork (JavaScriptCore + WebKit + PDF): \(milliseconds(start.duration(to: clock.now)))")
+        lines.append("cold artwork (JavaScriptCore + VectorKit PDF): \(milliseconds(start.duration(to: clock.now)))")
         let renderer = EChartsRenderer()
         start = clock.now
         await renderer.prewarm()

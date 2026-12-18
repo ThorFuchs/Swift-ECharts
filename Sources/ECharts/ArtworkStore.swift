@@ -12,14 +12,9 @@ import Foundation
 public struct ArtworkKey: Hashable, Codable, Sendable {
     /// The renderer's output revision. It changes when artwork for the same
     /// inputs changes, so entries from an older version of the package miss.
-    public static let currentRevision: Int = {
-        // +1: the chart's top-level `color` applies under `lockTheme`.
-        #if canImport(VectorKit)
-        3  // PDF from Swift-VectorKit
-        #else
-        2
-        #endif
-    }()
+    // 3: the PDF comes from Swift-VectorKit, and the chart's top-level `color`
+    // applies under `lockTheme`. visionOS drew with WebKit at revision 2.
+    public static let currentRevision = 3
 
     /// The SHA-256 of the source's UTF-8 bytes, as lowercase hexadecimal.
     public let sourceSHA256: String
