@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (2026-12-19)
 
 - WebKit is gone. Swift-VectorKit 0.3.0 builds its Rust bridge for visionOS
   (Rust 1.95 made the visionOS targets tier 2), so visionOS draws PDF artwork
