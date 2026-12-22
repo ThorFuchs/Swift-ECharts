@@ -1,0 +1,111 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "startAngle": 60,
+      "endAngle": -270,
+      "min": 1,
+      "max": 12,
+      "splitNumber": 11,
+      "radius": "88%",
+      "axisLine": {
+        "show": false
+      },
+      "splitLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "distance": 40,
+        "fontSize": 24
+      },
+      "pointer": {
+        "icon": "path://M2.9,0.7L2.9,0.7c1.4,0,2.6,1.2,2.6,2.6v115c0,1.4-1.2,2.6-2.6,2.6l0,0c-1.4,0-2.6-1.2-2.6-2.6V3.3C0.3,1.9,1.4,0.7,2.9,0.7z",
+        "width": 12,
+        "length": "50%",
+        "offsetCenter": [
+          0,
+          "8%"
+        ],
+        "itemStyle": {
+          "color": "#4F46E5"
+        }
+      },
+      "detail": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 10.17
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "startAngle": 90,
+      "endAngle": -270,
+      "min": 0,
+      "max": 60,
+      "splitNumber": 12,
+      "radius": "88%",
+      "axisLine": {
+        "lineStyle": {
+          "width": 14,
+          "color": [
+            [
+              1,
+              "rgba(128, 128, 128, 0.25)"
+            ]
+          ]
+        }
+      },
+      "splitLine": {
+        "distance": 8,
+        "length": 14,
+        "lineStyle": {
+          "width": 4,
+          "color": "#4F46E5"
+        }
+      },
+      "axisTick": {
+        "distance": 8,
+        "length": 6,
+        "lineStyle": {
+          "color": "#94A3B8"
+        }
+      },
+      "axisLabel": {
+        "show": false
+      },
+      "pointer": {
+        "icon": "path://M2.9,0.7L2.9,0.7c1.4,0,2.6,1.2,2.6,2.6v115c0,1.4-1.2,2.6-2.6,2.6l0,0c-1.4,0-2.6-1.2-2.6-2.6V3.3C0.3,1.9,1.4,0.7,2.9,0.7z",
+        "width": 8,
+        "length": "72%",
+        "offsetCenter": [
+          0,
+          "8%"
+        ],
+        "itemStyle": {
+          "color": "#F97362"
+        }
+      },
+      "anchor": {
+        "show": true,
+        "size": 18,
+        "itemStyle": {
+          "color": "#F97362"
+        }
+      },
+      "detail": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F59E0B",
+    "#F97362"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "grid": {
+    "left": 60,
+    "right": 30,
+    "top": 60,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "boundaryGap": false
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Visitors"
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Reading room",
+      "data": [
+        120,
+        132,
+        101,
+        134,
+        190,
+        230,
+        110
+      ],
+      "stack": "all",
+      "areaStyle": {
+        "opacity": 0.75
+      },
+      "symbol": "none"
+    },
+    {
+      "type": "line",
+      "name": "Workshops",
+      "data": [
+        40,
+        62,
+        81,
+        54,
+        90,
+        130,
+        60
+      ],
+      "stack": "all",
+      "areaStyle": {
+        "opacity": 0.75
+      },
+      "symbol": "none"
+    },
+    {
+      "type": "line",
+      "name": "Children",
+      "data": [
+        80,
+        72,
+        95,
+        84,
+        120,
+        210,
+        170
+      ],
+      "stack": "all",
+      "areaStyle": {
+        "opacity": 0.75
+      },
+      "symbol": "none"
+    },
+    {
+      "type": "line",
+      "name": "Café",
+      "data": [
+        60,
+        66,
+        70,
+        72,
+        98,
+        140,
+        90
+      ],
+      "stack": "all",
+      "areaStyle": {
+        "opacity": 0.75
+      },
+      "symbol": "circle",
+      "label": {
+        "show": true,
+        "position": "top"
+      }
+    }
+  ]
+}

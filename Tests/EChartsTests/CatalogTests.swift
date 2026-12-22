@@ -24,7 +24,7 @@ enum Catalog {
 
     struct Example: Decodable {
         let file: String
-        let tier: String
+        let tier: String?
         let title: String
         let summary: String
         let features: [String]
@@ -58,9 +58,10 @@ enum Catalog {
         var listed = Set<String>()
         for type in manifest.types {
             #expect(!type.title.isEmpty && !type.symbol.isEmpty && !type.summary.isEmpty, "\(type.id)")
-            #expect(type.examples.map(\.tier) == manifest.tiers, "\(type.id) has one example per tier, in order")
+            #expect(type.examples.prefix(manifest.tiers.count).map(\.tier) == manifest.tiers.map(Optional.some), "\(type.id) has one example per tier, in order")
+            #expect(type.examples.dropFirst(manifest.tiers.count).allSatisfy { $0.tier == nil }, "\(type.id) lists its variations after the tiers")
             for example in type.examples {
-                #expect(example.file.hasPrefix("\(type.id)/\(example.tier)-") && example.file.hasSuffix(".json"), "\(example.file)")
+                #expect(example.file.hasPrefix("\(type.id)/\(example.tier ?? "variation")-") && example.file.hasSuffix(".json"), "\(example.file)")
                 #expect(!example.title.isEmpty && !example.summary.isEmpty, "\(example.file)")
                 #expect((2...6).contains(example.features.count), "\(example.file) lists 2 to 6 features")
                 #expect(example.size.map { $0.count == 2 && $0.allSatisfy { (1...EChartsOptions.maximumDimension).contains($0) } } ?? true, "\(example.file)")

@@ -1,0 +1,96 @@
+{
+  "visualMap": {
+    "type": "continuous",
+    "min": 0,
+    "max": 30,
+    "left": 0,
+    "bottom": 0,
+    "inRange": {
+      "color": [
+        "#0EA5E9",
+        "#0D9488",
+        "#F59E0B",
+        "#F97362"
+      ]
+    }
+  },
+  "series": [
+    {
+      "type": "sunburst",
+      "radius": [
+        "18%",
+        "90%"
+      ],
+      "label": {
+        "rotate": "radial"
+      },
+      "itemStyle": {
+        "borderRadius": 6,
+        "borderWidth": 2,
+        "borderColor": "rgba(255, 255, 255, 0.7)"
+      },
+      "data": [
+        {
+          "name": "Fiction",
+          "children": [
+            {
+              "name": "Mystery",
+              "value": 14
+            },
+            {
+              "name": "Fantasy",
+              "value": 9
+            },
+            {
+              "name": "Classics",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "name": "Facts",
+          "children": [
+            {
+              "name": "Travel",
+              "value": 8
+            },
+            {
+              "name": "Science",
+              "value": 11
+            },
+            {
+              "name": "History",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "name": "Children",
+          "children": [
+            {
+              "name": "Picture",
+              "value": 12
+            },
+            {
+              "name": "Comics",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "name": "Media",
+          "children": [
+            {
+              "name": "Music",
+              "value": 4
+            },
+            {
+              "name": "Film",
+              "value": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

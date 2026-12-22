@@ -1,0 +1,76 @@
+{
+  "color": [
+    "#0D9488",
+    "#4F46E5",
+    "#F59E0B",
+    "#F97362",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#64748B",
+    "#E11D48"
+  ],
+  "title": {
+    "text": "54 seats",
+    "subtext": "elected in May",
+    "left": "center",
+    "top": "58%",
+    "textStyle": {
+      "fontSize": 28
+    }
+  },
+  "series": [
+    {
+      "type": "pie",
+      "radius": [
+        "55%",
+        "95%"
+      ],
+      "center": [
+        "50%",
+        "72%"
+      ],
+      "startAngle": 180,
+      "endAngle": 360,
+      "label": {
+        "position": "inside",
+        "formatter": "{b}\n{c}",
+        "color": "#fff",
+        "fontWeight": "bold"
+      },
+      "data": [
+        {
+          "name": "Green",
+          "value": 13
+        },
+        {
+          "name": "Centre",
+          "value": 11
+        },
+        {
+          "name": "Citizens",
+          "value": 8
+        },
+        {
+          "name": "Harbour",
+          "value": 6
+        },
+        {
+          "name": "Youth",
+          "value": 5
+        },
+        {
+          "name": "Farmers",
+          "value": 4
+        },
+        {
+          "name": "Free",
+          "value": 4
+        },
+        {
+          "name": "Elders",
+          "value": 3
+        }
+      ]
+    }
+  ]
+}

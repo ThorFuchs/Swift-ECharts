@@ -1,0 +1,118 @@
+{
+  "series": [
+    {
+      "type": "treemap",
+      "width": "96%",
+      "height": "92%",
+      "roam": false,
+      "nodeClick": false,
+      "breadcrumb": {
+        "show": false
+      },
+      "visualDimension": 1,
+      "visualMin": -20,
+      "visualMax": 20,
+      "levels": [
+        {
+          "colorMappingBy": "value",
+          "color": [
+            "#FB7185",
+            "#FECDD3",
+            "#E2E8F0",
+            "#99F6E4",
+            "#2DD4BF"
+          ]
+        }
+      ],
+      "itemStyle": {
+        "borderColor": "rgba(255, 255, 255, 0.7)",
+        "borderWidth": 1,
+        "gapWidth": 2
+      },
+      "label": {
+        "formatter": "{b}",
+        "color": "#0F172A",
+        "fontWeight": "bold"
+      },
+      "data": [
+        {
+          "name": "Bread +12 %",
+          "value": [
+            420,
+            12
+          ]
+        },
+        {
+          "name": "Coffee +18 %",
+          "value": [
+            380,
+            18
+          ]
+        },
+        {
+          "name": "Cheese −4 %",
+          "value": [
+            260,
+            -4
+          ]
+        },
+        {
+          "name": "Books −17 %",
+          "value": [
+            210,
+            -17
+          ]
+        },
+        {
+          "name": "Plants +9 %",
+          "value": [
+            190,
+            9
+          ]
+        },
+        {
+          "name": "Soap +2 %",
+          "value": [
+            120,
+            2
+          ]
+        },
+        {
+          "name": "Candles −12 %",
+          "value": [
+            95,
+            -12
+          ]
+        },
+        {
+          "name": "Honey +15 %",
+          "value": [
+            160,
+            15
+          ]
+        },
+        {
+          "name": "Tea −8 %",
+          "value": [
+            140,
+            -8
+          ]
+        },
+        {
+          "name": "Cards −19 %",
+          "value": [
+            70,
+            -19
+          ]
+        },
+        {
+          "name": "Toys +5 %",
+          "value": [
+            88,
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}

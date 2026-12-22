@@ -1,0 +1,66 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "min": 20,
+      "max": 120,
+      "splitNumber": 10,
+      "radius": "90%",
+      "axisLine": {
+        "lineStyle": {
+          "width": 28,
+          "color": [
+            [
+              0.35,
+              "#0D9488"
+            ],
+            [
+              0.65,
+              "#F59E0B"
+            ],
+            [
+              1,
+              "#E11D48"
+            ]
+          ]
+        }
+      },
+      "pointer": {
+        "itemStyle": {
+          "color": "auto"
+        }
+      },
+      "axisTick": {
+        "distance": -28,
+        "length": 8,
+        "lineStyle": {
+          "color": "#fff",
+          "width": 2
+        }
+      },
+      "splitLine": {
+        "distance": -28,
+        "length": 28,
+        "lineStyle": {
+          "color": "#fff",
+          "width": 3
+        }
+      },
+      "axisLabel": {
+        "color": "inherit",
+        "distance": 38,
+        "fontSize": 15
+      },
+      "detail": {
+        "formatter": "{value} dB",
+        "color": "inherit",
+        "fontSize": 32
+      },
+      "data": [
+        {
+          "value": 74
+        }
+      ]
+    }
+  ]
+}

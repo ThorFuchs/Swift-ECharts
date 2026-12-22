@@ -1,0 +1,127 @@
+{
+  "grid": {
+    "left": 110,
+    "right": 40,
+    "top": 50,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "value",
+    "position": "top",
+    "max": 30,
+    "axisLabel": {
+      "formatter": "week {value}"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "data": [
+      "Plan",
+      "Soil and beds",
+      "Sowing",
+      "Paths",
+      "Greenhouse",
+      "Opening"
+    ],
+    "inverse": true,
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "Start",
+      "data": [
+        0,
+        2,
+        7,
+        11,
+        15,
+        26
+      ],
+      "stack": "g",
+      "itemStyle": {
+        "color": "transparent"
+      },
+      "silent": true
+    },
+    {
+      "type": "bar",
+      "name": "Weeks",
+      "data": [
+        {
+          "value": 3,
+          "itemStyle": {
+            "color": "#64748B"
+          }
+        },
+        {
+          "value": 6,
+          "itemStyle": {
+            "color": "#64748B"
+          }
+        },
+        {
+          "value": 11,
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "value": 5,
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "value": 12,
+          "itemStyle": {
+            "color": "#0EA5E9"
+          }
+        },
+        {
+          "value": 3,
+          "itemStyle": {
+            "color": "#F97362"
+          }
+        }
+      ],
+      "stack": "g",
+      "barWidth": 30,
+      "itemStyle": {
+        "borderRadius": 6
+      },
+      "label": {
+        "show": true,
+        "color": "#fff",
+        "formatter": "{c} w"
+      },
+      "markLine": {
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#E11D48",
+          "width": 2,
+          "type": "solid"
+        },
+        "label": {
+          "formatter": "today",
+          "position": "end"
+        },
+        "data": [
+          {
+            "xAxis": 14
+          }
+        ]
+      }
+    }
+  ]
+}

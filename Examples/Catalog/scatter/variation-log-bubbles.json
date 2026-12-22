@@ -1,0 +1,413 @@
+{
+  "color": [
+    "#F59E0B",
+    "#0EA5E9",
+    "#8B5CF6",
+    "#0D9488"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "grid": {
+    "left": 60,
+    "right": 40,
+    "top": 50,
+    "bottom": 60
+  },
+  "xAxis": {
+    "type": "log",
+    "name": "Income per person",
+    "nameLocation": "middle",
+    "nameGap": 32,
+    "min": 800,
+    "max": 80000
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Years",
+    "min": 54,
+    "max": 88
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "name": "Coast",
+      "itemStyle": {
+        "opacity": 0.65,
+        "borderColor": "#fff",
+        "borderWidth": 1
+      },
+      "data": [
+        {
+          "value": [
+            20100,
+            74.9
+          ],
+          "symbolSize": 24
+        },
+        {
+          "value": [
+            15410,
+            76.7
+          ],
+          "symbolSize": 10
+        },
+        {
+          "value": [
+            4112,
+            65.8
+          ],
+          "symbolSize": 57
+        },
+        {
+          "value": [
+            28265,
+            77.9
+          ],
+          "symbolSize": 32
+        },
+        {
+          "value": [
+            9311,
+            73.5
+          ],
+          "symbolSize": 24
+        },
+        {
+          "value": [
+            26231,
+            78.2
+          ],
+          "symbolSize": 16
+        },
+        {
+          "value": [
+            16835,
+            76
+          ],
+          "symbolSize": 13
+        },
+        {
+          "value": [
+            7118,
+            69.4
+          ],
+          "symbolSize": 17
+        },
+        {
+          "value": [
+            5096,
+            60
+          ],
+          "symbolSize": 11
+        },
+        {
+          "value": [
+            11935,
+            73.7
+          ],
+          "symbolSize": 31
+        },
+        {
+          "value": [
+            7458,
+            69.6
+          ],
+          "symbolSize": 22
+        },
+        {
+          "value": [
+            7085,
+            65.4
+          ],
+          "symbolSize": 34
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "name": "Highlands",
+      "itemStyle": {
+        "opacity": 0.65,
+        "borderColor": "#fff",
+        "borderWidth": 1
+      },
+      "data": [
+        {
+          "value": [
+            3941,
+            65.9
+          ],
+          "symbolSize": 32
+        },
+        {
+          "value": [
+            3468,
+            62.9
+          ],
+          "symbolSize": 49
+        },
+        {
+          "value": [
+            1301,
+            54.1
+          ],
+          "symbolSize": 13
+        },
+        {
+          "value": [
+            5326,
+            67.5
+          ],
+          "symbolSize": 8
+        },
+        {
+          "value": [
+            1241,
+            57
+          ],
+          "symbolSize": 10
+        },
+        {
+          "value": [
+            2757,
+            61.6
+          ],
+          "symbolSize": 29
+        },
+        {
+          "value": [
+            1634,
+            59.2
+          ],
+          "symbolSize": 12
+        },
+        {
+          "value": [
+            1926,
+            60.6
+          ],
+          "symbolSize": 8
+        },
+        {
+          "value": [
+            1122,
+            54.5
+          ],
+          "symbolSize": 24
+        },
+        {
+          "value": [
+            1151,
+            53
+          ],
+          "symbolSize": 19
+        },
+        {
+          "value": [
+            5970,
+            69.7
+          ],
+          "symbolSize": 22
+        },
+        {
+          "value": [
+            2381,
+            63.9
+          ],
+          "symbolSize": 45
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "name": "Islands",
+      "itemStyle": {
+        "opacity": 0.65,
+        "borderColor": "#fff",
+        "borderWidth": 1
+      },
+      "data": [
+        {
+          "value": [
+            27604,
+            82
+          ],
+          "symbolSize": 36
+        },
+        {
+          "value": [
+            41262,
+            84.3
+          ],
+          "symbolSize": 22
+        },
+        {
+          "value": [
+            63710,
+            85.9
+          ],
+          "symbolSize": 59
+        },
+        {
+          "value": [
+            29689,
+            75.9
+          ],
+          "symbolSize": 27
+        },
+        {
+          "value": [
+            19667,
+            74.6
+          ],
+          "symbolSize": 22
+        },
+        {
+          "value": [
+            18012,
+            76.8
+          ],
+          "symbolSize": 28
+        },
+        {
+          "value": [
+            47888,
+            85.5
+          ],
+          "symbolSize": 19
+        },
+        {
+          "value": [
+            15244,
+            77.5
+          ],
+          "symbolSize": 23
+        },
+        {
+          "value": [
+            15257,
+            80.2
+          ],
+          "symbolSize": 51
+        },
+        {
+          "value": [
+            50832,
+            84.5
+          ],
+          "symbolSize": 10
+        },
+        {
+          "value": [
+            51684,
+            83.3
+          ],
+          "symbolSize": 27
+        },
+        {
+          "value": [
+            68500,
+            84.6
+          ],
+          "symbolSize": 55
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "name": "Plains",
+      "itemStyle": {
+        "opacity": 0.65,
+        "borderColor": "#fff",
+        "borderWidth": 1
+      },
+      "data": [
+        {
+          "value": [
+            4999,
+            69
+          ],
+          "symbolSize": 13
+        },
+        {
+          "value": [
+            11982,
+            71.8
+          ],
+          "symbolSize": 39
+        },
+        {
+          "value": [
+            3698,
+            64
+          ],
+          "symbolSize": 26
+        },
+        {
+          "value": [
+            7753,
+            71
+          ],
+          "symbolSize": 17
+        },
+        {
+          "value": [
+            7504,
+            67.7
+          ],
+          "symbolSize": 20
+        },
+        {
+          "value": [
+            11889,
+            74.5
+          ],
+          "symbolSize": 13
+        },
+        {
+          "value": [
+            4451,
+            66
+          ],
+          "symbolSize": 9
+        },
+        {
+          "value": [
+            8995,
+            69.6
+          ],
+          "symbolSize": 43
+        },
+        {
+          "value": [
+            3393,
+            62.1
+          ],
+          "symbolSize": 18
+        },
+        {
+          "value": [
+            4571,
+            66.1
+          ],
+          "symbolSize": 11
+        },
+        {
+          "value": [
+            5942,
+            67.7
+          ],
+          "symbolSize": 25
+        },
+        {
+          "value": [
+            6307,
+            69
+          ],
+          "symbolSize": 24
+        }
+      ]
+    }
+  ]
+}

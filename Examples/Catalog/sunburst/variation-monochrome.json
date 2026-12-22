@@ -1,0 +1,145 @@
+{
+  "series": [
+    {
+      "type": "sunburst",
+      "radius": [
+        "12%",
+        "92%"
+      ],
+      "sort": null,
+      "itemStyle": {
+        "borderWidth": 2,
+        "borderColor": "rgba(255, 255, 255, 0.8)"
+      },
+      "levels": [
+        {},
+        {
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "color": "#fff",
+            "rotate": "tangential"
+          }
+        },
+        {
+          "itemStyle": {
+            "color": "#818CF8"
+          },
+          "label": {
+            "color": "#1E1B4B"
+          }
+        },
+        {
+          "itemStyle": {
+            "color": "#C7D2FE"
+          },
+          "label": {
+            "color": "#1E1B4B"
+          }
+        }
+      ],
+      "data": [
+        {
+          "name": "Work",
+          "children": [
+            {
+              "name": "Desk",
+              "value": null,
+              "children": [
+                {
+                  "name": "Writing",
+                  "value": 3
+                },
+                {
+                  "name": "Mail",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "People",
+              "value": null,
+              "children": [
+                {
+                  "name": "Meetings",
+                  "value": 2
+                },
+                {
+                  "name": "Calls",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Home",
+          "children": [
+            {
+              "name": "Chores",
+              "value": null,
+              "children": [
+                {
+                  "name": "Cooking",
+                  "value": 1.5
+                },
+                {
+                  "name": "Laundry",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Family",
+              "value": null,
+              "children": [
+                {
+                  "name": "Games",
+                  "value": 1
+                },
+                {
+                  "name": "Dinner",
+                  "value": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Self",
+          "children": [
+            {
+              "name": "Sleep",
+              "value": null,
+              "children": [
+                {
+                  "name": "Night",
+                  "value": 7
+                },
+                {
+                  "name": "Nap",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Sport",
+              "value": null,
+              "children": [
+                {
+                  "name": "Run",
+                  "value": 1
+                },
+                {
+                  "name": "Yoga",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

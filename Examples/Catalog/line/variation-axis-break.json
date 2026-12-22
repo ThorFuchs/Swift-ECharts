@@ -1,0 +1,69 @@
+{
+  "title": {
+    "text": "Visits to the festival page",
+    "left": "center"
+  },
+  "grid": {
+    "left": 70,
+    "right": 30,
+    "top": 60,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ]
+  },
+  "yAxis": {
+    "type": "value",
+    "breaks": [
+      {
+        "start": 420,
+        "end": 3600,
+        "gap": "4%"
+      }
+    ],
+    "breakArea": {
+      "itemStyle": {
+        "opacity": 1,
+        "color": "rgba(148, 163, 184, 0.4)"
+      },
+      "zigzagAmplitude": 5
+    },
+    "max": 4000
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Visits",
+      "data": [
+        210,
+        260,
+        240,
+        330,
+        390,
+        3840,
+        310
+      ],
+      "lineStyle": {
+        "width": 3,
+        "color": "#4F46E5"
+      },
+      "itemStyle": {
+        "color": "#4F46E5"
+      },
+      "symbolSize": 9,
+      "label": {
+        "show": true,
+        "position": "top"
+      }
+    }
+  ]
+}

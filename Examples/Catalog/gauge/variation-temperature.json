@@ -1,0 +1,116 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "center": [
+        "50%",
+        "62%"
+      ],
+      "radius": "85%",
+      "startAngle": 200,
+      "endAngle": -20,
+      "min": 0,
+      "max": 60,
+      "splitNumber": 12,
+      "itemStyle": {
+        "color": "#F59E0B"
+      },
+      "progress": {
+        "show": true,
+        "width": 30
+      },
+      "pointer": {
+        "show": false
+      },
+      "axisLine": {
+        "lineStyle": {
+          "width": 30,
+          "color": [
+            [
+              1,
+              "rgba(128, 128, 128, 0.25)"
+            ]
+          ]
+        }
+      },
+      "axisTick": {
+        "distance": -45,
+        "splitNumber": 5,
+        "lineStyle": {
+          "width": 2,
+          "color": "#94A3B8"
+        }
+      },
+      "splitLine": {
+        "distance": -52,
+        "length": 14,
+        "lineStyle": {
+          "width": 3,
+          "color": "#94A3B8"
+        }
+      },
+      "axisLabel": {
+        "distance": -20,
+        "color": "#94A3B8",
+        "fontSize": 15
+      },
+      "detail": {
+        "offsetCenter": [
+          0,
+          "-10%"
+        ],
+        "fontSize": 52,
+        "fontWeight": "bold",
+        "formatter": "{value} °C",
+        "color": "inherit"
+      },
+      "data": [
+        {
+          "value": 27
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "center": [
+        "50%",
+        "62%"
+      ],
+      "radius": "85%",
+      "startAngle": 200,
+      "endAngle": -20,
+      "min": 0,
+      "max": 60,
+      "itemStyle": {
+        "color": "#E11D48"
+      },
+      "progress": {
+        "show": true,
+        "width": 8
+      },
+      "pointer": {
+        "show": false
+      },
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "splitLine": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false
+      },
+      "detail": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 27
+        }
+      ]
+    }
+  ]
+}

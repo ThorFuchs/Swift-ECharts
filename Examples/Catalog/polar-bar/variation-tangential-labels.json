@@ -1,0 +1,98 @@
+{
+  "title": {
+    "text": "Books borrowed by section",
+    "left": "center"
+  },
+  "polar": {
+    "radius": [
+      "22%",
+      "78%"
+    ],
+    "center": [
+      "50%",
+      "54%"
+    ]
+  },
+  "angleAxis": {
+    "max": 120,
+    "startAngle": 90,
+    "axisLabel": {
+      "color": "#94A3B8"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "radiusAxis": {
+    "type": "category",
+    "data": [
+      "Poetry",
+      "Travel",
+      "Science",
+      "Fantasy",
+      "Mystery"
+    ],
+    "axisLabel": {
+      "show": false
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "bar",
+      "coordinateSystem": "polar",
+      "barWidth": "76%",
+      "label": {
+        "show": true,
+        "position": "middle",
+        "formatter": "{b} {c}",
+        "color": "#fff",
+        "fontSize": 14
+      },
+      "data": [
+        {
+          "value": 38,
+          "itemStyle": {
+            "color": "#8B5CF6",
+            "borderRadius": 8
+          }
+        },
+        {
+          "value": 52,
+          "itemStyle": {
+            "color": "#0EA5E9",
+            "borderRadius": 8
+          }
+        },
+        {
+          "value": 61,
+          "itemStyle": {
+            "color": "#0D9488",
+            "borderRadius": 8
+          }
+        },
+        {
+          "value": 84,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "borderRadius": 8
+          }
+        },
+        {
+          "value": 97,
+          "itemStyle": {
+            "color": "#F97362",
+            "borderRadius": 8
+          }
+        }
+      ]
+    }
+  ]
+}

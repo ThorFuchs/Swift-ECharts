@@ -1,0 +1,140 @@
+{
+  "visualMap": {
+    "show": false,
+    "min": 0,
+    "max": 50,
+    "inRange": {
+      "color": [
+        "#E0F2FE",
+        "#0EA5E9",
+        "#4F46E5"
+      ]
+    }
+  },
+  "matrix": {
+    "left": 30,
+    "right": 30,
+    "top": 20,
+    "bottom": 20,
+    "x": {
+      "data": [
+        {
+          "value": "Heard",
+          "children": [
+            "Robin",
+            "Wren",
+            "Finch",
+            "Swift"
+          ]
+        }
+      ]
+    },
+    "y": {
+      "data": [
+        {
+          "value": "True",
+          "children": [
+            "Robin",
+            "Wren",
+            "Finch",
+            "Swift"
+          ]
+        }
+      ]
+    }
+  },
+  "series": [
+    {
+      "type": "heatmap",
+      "coordinateSystem": "matrix",
+      "label": {
+        "show": true,
+        "color": "#0F172A",
+        "fontSize": 18,
+        "fontWeight": "bold"
+      },
+      "data": [
+        [
+          "Robin",
+          "Robin",
+          46
+        ],
+        [
+          "Wren",
+          "Robin",
+          2
+        ],
+        [
+          "Finch",
+          "Robin",
+          3
+        ],
+        [
+          "Swift",
+          "Robin",
+          0
+        ],
+        [
+          "Robin",
+          "Wren",
+          4
+        ],
+        [
+          "Wren",
+          "Wren",
+          38
+        ],
+        [
+          "Finch",
+          "Wren",
+          7
+        ],
+        [
+          "Swift",
+          "Wren",
+          1
+        ],
+        [
+          "Robin",
+          "Finch",
+          5
+        ],
+        [
+          "Wren",
+          "Finch",
+          6
+        ],
+        [
+          "Finch",
+          "Finch",
+          36
+        ],
+        [
+          "Swift",
+          "Finch",
+          2
+        ],
+        [
+          "Robin",
+          "Swift",
+          0
+        ],
+        [
+          "Wren",
+          "Swift",
+          1
+        ],
+        [
+          "Finch",
+          "Swift",
+          1
+        ],
+        [
+          "Swift",
+          "Swift",
+          49
+        ]
+      ]
+    }
+  ]
+}

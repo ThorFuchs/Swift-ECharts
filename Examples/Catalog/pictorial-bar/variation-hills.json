@@ -1,0 +1,94 @@
+{
+  "grid": {
+    "left": 40,
+    "right": 40,
+    "top": 50,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "On foot",
+      "Bicycle",
+      "Tram",
+      "Bus",
+      "Ferry",
+      "Train",
+      "Car"
+    ],
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "show": false
+  },
+  "series": [
+    {
+      "type": "pictorialBar",
+      "symbol": "path://M0,10 L10,10 C5.5,10 5.5,5 5,0 C4.5,5 4.5,10 0,10 z",
+      "barCategoryGap": "-130%",
+      "label": {
+        "show": true,
+        "position": "top",
+        "formatter": "{c} km/h",
+        "fontSize": 14
+      },
+      "data": [
+        {
+          "value": 5,
+          "itemStyle": {
+            "color": "#4F46E5",
+            "opacity": 0.65
+          }
+        },
+        {
+          "value": 18,
+          "itemStyle": {
+            "color": "#0D9488",
+            "opacity": 0.65
+          }
+        },
+        {
+          "value": 24,
+          "itemStyle": {
+            "color": "#F97362",
+            "opacity": 0.65
+          }
+        },
+        {
+          "value": 21,
+          "itemStyle": {
+            "color": "#F59E0B",
+            "opacity": 0.65
+          }
+        },
+        {
+          "value": 30,
+          "itemStyle": {
+            "color": "#8B5CF6",
+            "opacity": 0.65
+          }
+        },
+        {
+          "value": 74,
+          "itemStyle": {
+            "color": "#0EA5E9",
+            "opacity": 0.65
+          }
+        },
+        {
+          "value": 48,
+          "itemStyle": {
+            "color": "#E11D48",
+            "opacity": 0.65
+          }
+        }
+      ]
+    }
+  ]
+}

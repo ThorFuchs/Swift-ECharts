@@ -1,0 +1,137 @@
+{
+  "legend": {
+    "data": [
+      {
+        "name": "Birds"
+      },
+      {
+        "name": "Plants"
+      }
+    ],
+    "top": 0
+  },
+  "series": [
+    {
+      "type": "tree",
+      "name": "Birds",
+      "orient": "LR",
+      "left": "8%",
+      "width": "30%",
+      "top": "12%",
+      "bottom": "6%",
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#F97362",
+        "borderColor": "#F97362"
+      },
+      "lineStyle": {
+        "color": "#F97362",
+        "opacity": 0.5
+      },
+      "label": {
+        "position": "left",
+        "align": "right",
+        "fontSize": 13
+      },
+      "leaves": {
+        "label": {
+          "position": "right",
+          "align": "left"
+        }
+      },
+      "data": [
+        {
+          "name": "Birds",
+          "children": [
+            {
+              "name": "Owls",
+              "children": [
+                {
+                  "name": "Tawny"
+                },
+                {
+                  "name": "Barn"
+                }
+              ]
+            },
+            {
+              "name": "Finches",
+              "children": [
+                {
+                  "name": "Siskin"
+                },
+                {
+                  "name": "Linnet"
+                },
+                {
+                  "name": "Serin"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "tree",
+      "name": "Plants",
+      "orient": "RL",
+      "right": "8%",
+      "width": "30%",
+      "top": "12%",
+      "bottom": "6%",
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#0D9488",
+        "borderColor": "#0D9488"
+      },
+      "lineStyle": {
+        "color": "#0D9488",
+        "opacity": 0.5
+      },
+      "label": {
+        "position": "right",
+        "align": "left",
+        "fontSize": 13
+      },
+      "leaves": {
+        "label": {
+          "position": "left",
+          "align": "right"
+        }
+      },
+      "data": [
+        {
+          "name": "Plants",
+          "children": [
+            {
+              "name": "Trees",
+              "children": [
+                {
+                  "name": "Oak"
+                },
+                {
+                  "name": "Lime"
+                },
+                {
+                  "name": "Rowan"
+                }
+              ]
+            },
+            {
+              "name": "Herbs",
+              "children": [
+                {
+                  "name": "Sage"
+                },
+                {
+                  "name": "Dill"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

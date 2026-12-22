@@ -1,0 +1,88 @@
+{
+  "grid": {
+    "left": 60,
+    "right": 40,
+    "top": 40,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "boundaryGap": true
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "km travelled"
+  },
+  "series": [
+    {
+      "type": "graph",
+      "layout": "none",
+      "coordinateSystem": "cartesian2d",
+      "symbolSize": 44,
+      "label": {
+        "show": true,
+        "color": "#fff",
+        "fontWeight": "bold"
+      },
+      "itemStyle": {
+        "color": "#4F46E5"
+      },
+      "edgeSymbol": [
+        "circle",
+        "arrow"
+      ],
+      "edgeSymbolSize": [
+        4,
+        12
+      ],
+      "lineStyle": {
+        "color": "#F97362",
+        "width": 3
+      },
+      "data": [
+        12,
+        85,
+        140,
+        265,
+        310,
+        324,
+        330
+      ],
+      "links": [
+        {
+          "source": 0,
+          "target": 1
+        },
+        {
+          "source": 1,
+          "target": 2
+        },
+        {
+          "source": 2,
+          "target": 3
+        },
+        {
+          "source": 3,
+          "target": 4
+        },
+        {
+          "source": 4,
+          "target": 5
+        },
+        {
+          "source": 5,
+          "target": 6
+        }
+      ]
+    }
+  ]
+}

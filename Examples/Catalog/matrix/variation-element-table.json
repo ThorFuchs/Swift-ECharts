@@ -1,0 +1,326 @@
+{
+  "title": {
+    "text": "The elements of Mirrin Island",
+    "left": "center",
+    "top": 0
+  },
+  "matrix": {
+    "left": 30,
+    "right": 30,
+    "top": 60,
+    "bottom": 30,
+    "x": {
+      "show": false,
+      "data": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "y": {
+      "show": false,
+      "data": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "body": {
+      "itemStyle": {
+        "borderWidth": 0
+      }
+    },
+    "backgroundStyle": {
+      "borderWidth": 0
+    }
+  },
+  "legend": {
+    "top": 32,
+    "data": [
+      "Air",
+      "Stone",
+      "Metal",
+      "Plant"
+    ]
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "name": "Air",
+      "coordinateSystem": "matrix",
+      "symbol": "roundRect",
+      "symbolSize": [
+        78,
+        78
+      ],
+      "itemStyle": {
+        "color": "#0EA5E9"
+      },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontSize": 24,
+        "fontWeight": "bold"
+      },
+      "data": [
+        {
+          "name": "Ae",
+          "value": [
+            "1",
+            "1",
+            1
+          ]
+        },
+        {
+          "name": "Br",
+          "value": [
+            "8",
+            "1",
+            2
+          ]
+        },
+        {
+          "name": "Gr",
+          "value": [
+            "8",
+            "2",
+            7
+          ]
+        },
+        {
+          "name": "Oa",
+          "value": [
+            "8",
+            "3",
+            15
+          ]
+        },
+        {
+          "name": "Wa",
+          "value": [
+            "8",
+            "4",
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "name": "Stone",
+      "coordinateSystem": "matrix",
+      "symbol": "roundRect",
+      "symbolSize": [
+        78,
+        78
+      ],
+      "itemStyle": {
+        "color": "#64748B"
+      },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontSize": 24,
+        "fontWeight": "bold"
+      },
+      "data": [
+        {
+          "name": "Ca",
+          "value": [
+            "1",
+            "2",
+            3
+          ]
+        },
+        {
+          "name": "Du",
+          "value": [
+            "2",
+            "2",
+            4
+          ]
+        },
+        {
+          "name": "Ha",
+          "value": [
+            "1",
+            "3",
+            8
+          ]
+        },
+        {
+          "name": "Iv",
+          "value": [
+            "2",
+            "3",
+            9
+          ]
+        },
+        {
+          "name": "Pe",
+          "value": [
+            "1",
+            "4",
+            16
+          ]
+        },
+        {
+          "name": "Qu",
+          "value": [
+            "2",
+            "4",
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "name": "Metal",
+      "coordinateSystem": "matrix",
+      "symbol": "roundRect",
+      "symbolSize": [
+        78,
+        78
+      ],
+      "itemStyle": {
+        "color": "#F59E0B"
+      },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontSize": 24,
+        "fontWeight": "bold"
+      },
+      "data": [
+        {
+          "name": "Ju",
+          "value": [
+            "3",
+            "3",
+            10
+          ]
+        },
+        {
+          "name": "Ka",
+          "value": [
+            "4",
+            "3",
+            11
+          ]
+        },
+        {
+          "name": "Lo",
+          "value": [
+            "5",
+            "3",
+            12
+          ]
+        },
+        {
+          "name": "Ro",
+          "value": [
+            "3",
+            "4",
+            18
+          ]
+        },
+        {
+          "name": "Si",
+          "value": [
+            "4",
+            "4",
+            19
+          ]
+        },
+        {
+          "name": "Tu",
+          "value": [
+            "5",
+            "4",
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "type": "scatter",
+      "name": "Plant",
+      "coordinateSystem": "matrix",
+      "symbol": "roundRect",
+      "symbolSize": [
+        78,
+        78
+      ],
+      "itemStyle": {
+        "color": "#0D9488"
+      },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontSize": 24,
+        "fontWeight": "bold"
+      },
+      "data": [
+        {
+          "name": "Em",
+          "value": [
+            "6",
+            "2",
+            5
+          ]
+        },
+        {
+          "name": "Fe",
+          "value": [
+            "7",
+            "2",
+            6
+          ]
+        },
+        {
+          "name": "Mi",
+          "value": [
+            "6",
+            "3",
+            13
+          ]
+        },
+        {
+          "name": "Ni",
+          "value": [
+            "7",
+            "3",
+            14
+          ]
+        },
+        {
+          "name": "Ul",
+          "value": [
+            "6",
+            "4",
+            21
+          ]
+        },
+        {
+          "name": "Vi",
+          "value": [
+            "7",
+            "4",
+            22
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "startAngle": 90,
+      "endAngle": -270,
+      "pointer": {
+        "show": false
+      },
+      "splitLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": true,
+        "distance": 10,
+        "splitNumber": 1,
+        "length": 8,
+        "lineStyle": {
+          "color": "#94A3B8",
+          "width": 2
+        }
+      },
+      "axisLabel": {
+        "show": false
+      },
+      "radius": "80%",
+      "progress": {
+        "show": true,
+        "roundCap": true,
+        "width": 26,
+        "itemStyle": {
+          "color": "#0D9488"
+        }
+      },
+      "axisLine": {
+        "roundCap": true,
+        "lineStyle": {
+          "width": 26,
+          "color": [
+            [
+              1,
+              "rgba(128, 128, 128, 0.25)"
+            ]
+          ]
+        }
+      },
+      "splitNumber": 50,
+      "title": {
+        "offsetCenter": [
+          0,
+          "26%"
+        ],
+        "fontSize": 16
+      },
+      "detail": {
+        "offsetCenter": [
+          0,
+          "-4%"
+        ],
+        "formatter": "{value} %",
+        "fontSize": 46,
+        "color": "inherit"
+      },
+      "data": [
+        {
+          "value": 68,
+          "name": "34 of 50 books"
+        }
+      ]
+    }
+  ]
+}

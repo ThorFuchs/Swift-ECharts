@@ -1,0 +1,125 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "dataset": {
+    "source": [
+      [
+        "drink",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      [
+        "Coffee",
+        56,
+        82,
+        88,
+        70,
+        53,
+        85
+      ],
+      [
+        "Tea",
+        51,
+        51,
+        55,
+        53,
+        73,
+        69
+      ],
+      [
+        "Cocoa",
+        40,
+        62,
+        69,
+        36,
+        45,
+        32
+      ],
+      [
+        "Juice",
+        25,
+        37,
+        41,
+        18,
+        33,
+        49
+      ]
+    ]
+  },
+  "grid": {
+    "left": 50,
+    "right": 40,
+    "top": "56%",
+    "bottom": 30
+  },
+  "xAxis": {
+    "type": "category"
+  },
+  "yAxis": {
+    "gridIndex": 0
+  },
+  "series": [
+    {
+      "type": "line",
+      "smooth": true,
+      "seriesLayoutBy": "row",
+      "symbolSize": 8,
+      "lineStyle": {
+        "width": 3
+      }
+    },
+    {
+      "type": "line",
+      "smooth": true,
+      "seriesLayoutBy": "row",
+      "symbolSize": 8,
+      "lineStyle": {
+        "width": 3
+      }
+    },
+    {
+      "type": "line",
+      "smooth": true,
+      "seriesLayoutBy": "row",
+      "symbolSize": 8,
+      "lineStyle": {
+        "width": 3
+      }
+    },
+    {
+      "type": "line",
+      "smooth": true,
+      "seriesLayoutBy": "row",
+      "symbolSize": 8,
+      "lineStyle": {
+        "width": 3
+      }
+    },
+    {
+      "type": "pie",
+      "radius": "32%",
+      "center": [
+        "50%",
+        "30%"
+      ],
+      "encode": {
+        "itemName": "drink",
+        "value": "2026"
+      },
+      "label": {
+        "formatter": "{b}: {@2026} ({d} %)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "dataset": {
+    "source": [
+      [
+        "season",
+        "Coffee",
+        "Tea",
+        "Juice"
+      ],
+      [
+        "Winter",
+        88,
+        74,
+        21
+      ],
+      [
+        "Spring",
+        70,
+        52,
+        38
+      ],
+      [
+        "Summer",
+        53,
+        31,
+        72
+      ],
+      [
+        "Autumn",
+        79,
+        66,
+        34
+      ]
+    ]
+  },
+  "grid": [
+    {
+      "left": 50,
+      "right": 30,
+      "top": 50,
+      "height": "36%"
+    },
+    {
+      "left": 50,
+      "right": 30,
+      "bottom": 30,
+      "height": "36%"
+    }
+  ],
+  "xAxis": [
+    {
+      "type": "category",
+      "gridIndex": 0
+    },
+    {
+      "type": "category",
+      "gridIndex": 1
+    }
+  ],
+  "yAxis": [
+    {
+      "gridIndex": 0
+    },
+    {
+      "gridIndex": 1
+    }
+  ],
+  "series": [
+    {
+      "type": "bar",
+      "seriesLayoutBy": "row"
+    },
+    {
+      "type": "bar",
+      "seriesLayoutBy": "row"
+    },
+    {
+      "type": "bar",
+      "seriesLayoutBy": "row"
+    },
+    {
+      "type": "bar",
+      "seriesLayoutBy": "row"
+    },
+    {
+      "type": "bar",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1
+    },
+    {
+      "type": "bar",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1
+    },
+    {
+      "type": "bar",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1
+    }
+  ]
+}

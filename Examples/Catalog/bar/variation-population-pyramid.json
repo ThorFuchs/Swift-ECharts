@@ -1,0 +1,138 @@
+{
+  "color": [
+    "#0EA5E9",
+    "#8B5CF6"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "grid": [
+    {
+      "left": 40,
+      "width": "40%",
+      "top": 50,
+      "bottom": 40
+    },
+    {
+      "right": 40,
+      "width": "40%",
+      "top": 50,
+      "bottom": 40
+    }
+  ],
+  "xAxis": [
+    {
+      "type": "value",
+      "inverse": true,
+      "max": 8,
+      "axisLabel": {
+        "formatter": "{value} %"
+      }
+    },
+    {
+      "type": "value",
+      "gridIndex": 1,
+      "max": 8,
+      "axisLabel": {
+        "formatter": "{value} %"
+      }
+    }
+  ],
+  "yAxis": [
+    {
+      "type": "category",
+      "data": [
+        "0–9",
+        "10–19",
+        "20–29",
+        "30–39",
+        "40–49",
+        "50–59",
+        "60–69",
+        "70–79",
+        "80+"
+      ],
+      "position": "right",
+      "axisLabel": {
+        "show": false
+      },
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      }
+    },
+    {
+      "type": "category",
+      "data": [
+        "0–9",
+        "10–19",
+        "20–29",
+        "30–39",
+        "40–49",
+        "50–59",
+        "60–69",
+        "70–79",
+        "80+"
+      ],
+      "gridIndex": 1,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "align": "center",
+        "margin": 36
+      }
+    }
+  ],
+  "series": [
+    {
+      "type": "bar",
+      "name": "Men",
+      "data": [
+        5.4,
+        5.7,
+        6.9,
+        6.8,
+        6.5,
+        7.0,
+        5.6,
+        3.6,
+        1.8
+      ],
+      "barCategoryGap": "16%",
+      "label": {
+        "show": true,
+        "position": "insideLeft",
+        "color": "#fff"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Women",
+      "data": [
+        5.1,
+        5.4,
+        6.6,
+        7.0,
+        6.8,
+        7.3,
+        6.1,
+        4.4,
+        2.9
+      ],
+      "xAxisIndex": 1,
+      "yAxisIndex": 1,
+      "barCategoryGap": "16%",
+      "label": {
+        "show": true,
+        "position": "insideRight",
+        "color": "#fff"
+      }
+    }
+  ]
+}

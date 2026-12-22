@@ -1,0 +1,448 @@
+{
+  "title": [
+    {
+      "text": "Noise",
+      "left": "27%",
+      "top": "1%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 14
+      }
+    },
+    {
+      "text": "Curve",
+      "left": "76%",
+      "top": "1%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 14
+      }
+    },
+    {
+      "text": "Outlier",
+      "left": "27%",
+      "top": "51%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 14
+      }
+    },
+    {
+      "text": "Wave",
+      "left": "76%",
+      "top": "51%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 14
+      }
+    }
+  ],
+  "grid": [
+    {
+      "left": "6%",
+      "top": "8%",
+      "width": "41%",
+      "height": "34%"
+    },
+    {
+      "left": "55%",
+      "top": "8%",
+      "width": "41%",
+      "height": "34%"
+    },
+    {
+      "left": "6%",
+      "top": "58%",
+      "width": "41%",
+      "height": "34%"
+    },
+    {
+      "left": "55%",
+      "top": "58%",
+      "width": "41%",
+      "height": "34%"
+    }
+  ],
+  "xAxis": [
+    {
+      "type": "value",
+      "gridIndex": 0,
+      "min": 2,
+      "max": 16
+    },
+    {
+      "type": "value",
+      "gridIndex": 1,
+      "min": 2,
+      "max": 16
+    },
+    {
+      "type": "value",
+      "gridIndex": 2,
+      "min": 2,
+      "max": 16
+    },
+    {
+      "type": "value",
+      "gridIndex": 3,
+      "min": 2,
+      "max": 16
+    }
+  ],
+  "yAxis": [
+    {
+      "type": "value",
+      "gridIndex": 0,
+      "min": 2,
+      "max": 14
+    },
+    {
+      "type": "value",
+      "gridIndex": 1,
+      "min": 2,
+      "max": 14
+    },
+    {
+      "type": "value",
+      "gridIndex": 2,
+      "min": 2,
+      "max": 14
+    },
+    {
+      "type": "value",
+      "gridIndex": 3,
+      "min": 2,
+      "max": 14
+    }
+  ],
+  "series": [
+    {
+      "type": "scatter",
+      "xAxisIndex": 0,
+      "yAxisIndex": 0,
+      "symbolSize": 10,
+      "itemStyle": {
+        "color": "#4F46E5"
+      },
+      "data": [
+        [
+          4,
+          7.9
+        ],
+        [
+          5,
+          6.1
+        ],
+        [
+          6,
+          8.9
+        ],
+        [
+          7,
+          5.6
+        ],
+        [
+          8,
+          7.2
+        ],
+        [
+          9,
+          8.4
+        ],
+        [
+          10,
+          9.9
+        ],
+        [
+          11,
+          7.0
+        ],
+        [
+          12,
+          10.4
+        ],
+        [
+          13,
+          9.3
+        ],
+        [
+          14,
+          9.9
+        ]
+      ],
+      "markLine": {
+        "symbol": "none",
+        "label": {
+          "show": false
+        },
+        "lineStyle": {
+          "type": "solid",
+          "color": "#94A3B8",
+          "width": 2
+        },
+        "data": [
+          [
+            {
+              "coord": [
+                2,
+                5
+              ]
+            },
+            {
+              "coord": [
+                16,
+                11
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "scatter",
+      "xAxisIndex": 1,
+      "yAxisIndex": 1,
+      "symbolSize": 10,
+      "itemStyle": {
+        "color": "#0D9488"
+      },
+      "data": [
+        [
+          4,
+          4.1
+        ],
+        [
+          5,
+          5.6
+        ],
+        [
+          6,
+          6.8
+        ],
+        [
+          7,
+          7.8
+        ],
+        [
+          8,
+          8.5
+        ],
+        [
+          9,
+          9.0
+        ],
+        [
+          10,
+          9.2
+        ],
+        [
+          11,
+          9.2
+        ],
+        [
+          12,
+          8.9
+        ],
+        [
+          13,
+          8.4
+        ],
+        [
+          14,
+          7.6
+        ]
+      ],
+      "markLine": {
+        "symbol": "none",
+        "label": {
+          "show": false
+        },
+        "lineStyle": {
+          "type": "solid",
+          "color": "#94A3B8",
+          "width": 2
+        },
+        "data": [
+          [
+            {
+              "coord": [
+                2,
+                5
+              ]
+            },
+            {
+              "coord": [
+                16,
+                11
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "scatter",
+      "xAxisIndex": 2,
+      "yAxisIndex": 2,
+      "symbolSize": 10,
+      "itemStyle": {
+        "color": "#F97362"
+      },
+      "data": [
+        [
+          4,
+          5.6
+        ],
+        [
+          5,
+          5.9
+        ],
+        [
+          6,
+          6.3
+        ],
+        [
+          7,
+          6.6
+        ],
+        [
+          8,
+          7.0
+        ],
+        [
+          9,
+          7.3
+        ],
+        [
+          10,
+          7.7
+        ],
+        [
+          11,
+          8.0
+        ],
+        [
+          12,
+          8.4
+        ],
+        [
+          13,
+          12.4
+        ],
+        [
+          14,
+          9.1
+        ]
+      ],
+      "markLine": {
+        "symbol": "none",
+        "label": {
+          "show": false
+        },
+        "lineStyle": {
+          "type": "solid",
+          "color": "#94A3B8",
+          "width": 2
+        },
+        "data": [
+          [
+            {
+              "coord": [
+                2,
+                5
+              ]
+            },
+            {
+              "coord": [
+                16,
+                11
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "scatter",
+      "xAxisIndex": 3,
+      "yAxisIndex": 3,
+      "symbolSize": 10,
+      "itemStyle": {
+        "color": "#F59E0B"
+      },
+      "data": [
+        [
+          4,
+          6.9
+        ],
+        [
+          5,
+          5.4
+        ],
+        [
+          6,
+          5.2
+        ],
+        [
+          7,
+          6.4
+        ],
+        [
+          8,
+          8.2
+        ],
+        [
+          9,
+          9.0
+        ],
+        [
+          10,
+          8.7
+        ],
+        [
+          11,
+          7.6
+        ],
+        [
+          12,
+          7.9
+        ],
+        [
+          13,
+          9.4
+        ],
+        [
+          14,
+          11.0
+        ]
+      ],
+      "markLine": {
+        "symbol": "none",
+        "label": {
+          "show": false
+        },
+        "lineStyle": {
+          "type": "solid",
+          "color": "#94A3B8",
+          "width": 2
+        },
+        "data": [
+          [
+            {
+              "coord": [
+                2,
+                5
+              ]
+            },
+            {
+              "coord": [
+                16,
+                11
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

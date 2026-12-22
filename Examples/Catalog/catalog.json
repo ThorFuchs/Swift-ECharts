@@ -66,6 +66,196 @@
             760,
             480
           ]
+        },
+        {
+          "file": "line/variation-stacked-area.json",
+          "title": "Stacked area: visitors to the library",
+          "summary": "Four areas stacked by day; the top one shows its values.",
+          "features": [
+            "stack",
+            "areaStyle",
+            "label on the top series",
+            "boundaryGap false"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-step.json",
+          "title": "Step line: three water tariffs",
+          "summary": "Prices that hold until the next change, stepped at the start, middle and end.",
+          "features": [
+            "step start, middle, end",
+            "legend",
+            "endLabel"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-log-axis.json",
+          "title": "Logarithmic axis: three growing colonies",
+          "summary": "Growth by a constant factor becomes a straight line.",
+          "features": [
+            "log axis",
+            "minorSplitLine",
+            "multiple series",
+            "line types"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-bump.json",
+          "title": "Bump chart: favourite toys",
+          "summary": "Ranks instead of values, with the best rank at the top.",
+          "features": [
+            "inverse axis",
+            "smoothMonotone",
+            "endLabel",
+            "large symbols"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-confidence-band.json",
+          "title": "Confidence band: a river forecast",
+          "summary": "A band from two stacked helper series, with the expected level inside.",
+          "features": [
+            "stacked transparent base",
+            "areaStyle between two lines",
+            "dashed forecast",
+            "markLine"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-sections.json",
+          "title": "Coloured sections: air by the ring road",
+          "summary": "A piecewise visual map colours the line by its value.",
+          "features": [
+            "visualMap piecewise",
+            "markLine thresholds",
+            "dimension on y"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-category-on-y.json",
+          "title": "Category on y: air above the island",
+          "summary": "A profile that runs upwards: height on the category axis.",
+          "features": [
+            "category y-axis",
+            "smooth line",
+            "markPoint",
+            "axis formatter"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-polar.json",
+          "title": "Polar line: a flower from two equations",
+          "summary": "Radius as a function of the angle.",
+          "features": [
+            "polar coordinate",
+            "angleAxis value",
+            "two curves",
+            "areaStyle"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-missing-data.json",
+          "title": "Missing data: a sensor with gaps",
+          "summary": "Gaps stay open in one line and are bridged with a dashed one.",
+          "features": [
+            "null values",
+            "connectNulls",
+            "dashed helper series",
+            "z order"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-function-plot.json",
+          "title": "Function plot: a fading wave",
+          "summary": "Two functions on value axes that cross in the middle.",
+          "features": [
+            "value axes through zero",
+            "dense points",
+            "minor ticks and split lines",
+            "envelope lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-axis-break.json",
+          "title": "Axis break: one very busy day",
+          "summary": "The empty stretch of the axis is folded so small days stay readable.",
+          "features": [
+            "axis breaks",
+            "break area styling",
+            "value labels",
+            "areaStyle"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "line/variation-highlight.json",
+          "title": "One line in focus: ferry punctuality",
+          "summary": "Grey lines for context, one line in colour with its label.",
+          "features": [
+            "per-series colours",
+            "endLabel",
+            "z order",
+            "emphasis series"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -120,6 +310,150 @@
             "markLine",
             "borderRadius",
             "sorted categories"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-waterfall.json",
+          "title": "Waterfall: the allotment’s year",
+          "summary": "Floating bars from a transparent base series.",
+          "features": [
+            "transparent stacked base",
+            "gaps with a dash",
+            "value labels",
+            "closing total"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-diverging.json",
+          "title": "Diverging: how travel changed",
+          "summary": "Bars to both sides of zero with category labels on the empty side.",
+          "features": [
+            "negative values",
+            "label on the opposite side",
+            "per-item colour",
+            "hidden axis labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-normalized.json",
+          "title": "Hundred per cent: an island’s power mix",
+          "summary": "Every column has the same height, so only the shares count.",
+          "features": [
+            "normalized stack",
+            "inside labels",
+            "percentage axis",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-grouped.json",
+          "title": "Grouped: boardings by line and season",
+          "summary": "Three bars side by side with rotated labels inside.",
+          "features": [
+            "barGap 0",
+            "rotated labels",
+            "legend",
+            "axis tick alignment"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-population-pyramid.json",
+          "title": "Population pyramid: a small town",
+          "summary": "Two mirrored grids share the age labels in the middle.",
+          "features": [
+            "two grids",
+            "inverse value axis",
+            "centred category labels",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-rounded-stack.json",
+          "title": "Rounded stack: courses by season",
+          "summary": "Stacked columns with a soft gap between the parts and round tops.",
+          "features": [
+            "stack",
+            "borderRadius",
+            "white border as a gap",
+            "showBackground"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-histogram.json",
+          "title": "Histogram: minutes to the office",
+          "summary": "Counted intervals drawn as bars without gaps.",
+          "features": [
+            "barWidth near 100 per cent",
+            "interval labels",
+            "markLine at the median",
+            "axis names"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-gantt.json",
+          "title": "Gantt: a community garden",
+          "summary": "Horizontal bars that start where the invisible base ends.",
+          "features": [
+            "transparent base",
+            "inverse category axis",
+            "inside labels",
+            "markLine for today"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "bar/variation-bullet.json",
+          "title": "Bullet: plan and progress",
+          "summary": "A narrow bar over wide bands, with a line for the goal.",
+          "features": [
+            "overlapping bars with barGap",
+            "scatter with a rectangle symbol",
+            "muted bands",
+            "z order"
           ],
           "darkSafe": true,
           "size": [
@@ -187,6 +521,101 @@
             760,
             480
           ]
+        },
+        {
+          "file": "pie/variation-half-donut.json",
+          "title": "Half donut: seats in the town council",
+          "summary": "A ring that spans only the upper half.",
+          "features": [
+            "startAngle and endAngle",
+            "inner radius",
+            "label formatter",
+            "centred title"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pie/variation-nested.json",
+          "title": "Nested rings: a bakery’s week",
+          "summary": "Groups in the middle, products in the ring around them.",
+          "features": [
+            "two pie series",
+            "matching angles",
+            "per-item colours",
+            "inside labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pie/variation-rose.json",
+          "title": "Rose: rain by month",
+          "summary": "Equal angles, and the radius carries the value.",
+          "features": [
+            "roseType area",
+            "borderRadius",
+            "legend below",
+            "label with value"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            540
+          ]
+        },
+        {
+          "file": "pie/variation-edge-labels.json",
+          "title": "Labels at the edge: museum income",
+          "summary": "Leader lines run to a common column on each side.",
+          "features": [
+            "alignTo edge",
+            "labelLine with a bend",
+            "rich text",
+            "minMargin"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pie/variation-patterns.json",
+          "title": "Patterns: readable without colour",
+          "summary": "Decals give every slice its own texture.",
+          "features": [
+            "aria decal",
+            "automatic patterns",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pie/variation-small-multiples.json",
+          "title": "Small multiples: four daily goals",
+          "summary": "One ring per goal, with the value in the middle.",
+          "features": [
+            "several pies",
+            "muted remainder",
+            "centre label",
+            "shared layout"
+          ],
+          "darkSafe": true,
+          "size": [
+            840,
+            320
+          ]
         }
       ]
     },
@@ -241,6 +670,118 @@
             "visualMap continuous",
             "labels",
             "split lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/variation-punch-card.json",
+          "title": "Punch card: coffees by weekday and hour",
+          "summary": "Dots on two category axes; colour and size follow the count.",
+          "features": [
+            "two category axes",
+            "visualMap on symbolSize",
+            "inverse axis",
+            "split lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/variation-single-axis.json",
+          "title": "Single axes: rain on four islands",
+          "summary": "One time axis per row and a bubble for every wet day.",
+          "features": [
+            "singleAxis",
+            "coordinateSystem singleAxis",
+            "shared layout",
+            "titles as row labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/variation-clusters.json",
+          "title": "Clusters: three kinds of leaves",
+          "summary": "Shaded areas mark where each group sits.",
+          "features": [
+            "markArea per group",
+            "markPoint-free centres",
+            "opacity",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/variation-regression.json",
+          "title": "Regression: ice cream and heat",
+          "summary": "A fitted line drawn on top of the points, with its equation.",
+          "features": [
+            "scatter with a line",
+            "precomputed fit",
+            "endLabel",
+            "scale axis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/variation-jitter.json",
+          "title": "Jitter: sleep by age group",
+          "summary": "Points spread sideways inside their category so none is hidden.",
+          "features": [
+            "axis jitter",
+            "jitterOverlap",
+            "category axis",
+            "value colour"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "scatter/variation-same-statistics.json",
+          "title": "Always draw the data: four panels",
+          "summary": "Four different patterns that share almost the same fitted line.",
+          "features": [
+            "four grids",
+            "gridIndex",
+            "markLine between coordinates",
+            "title per panel"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        },
+        {
+          "file": "scatter/variation-log-bubbles.json",
+          "title": "Bubbles on a log axis: income and life span",
+          "summary": "Four values per region: two axes, size and colour.",
+          "features": [
+            "log x-axis",
+            "symbolSize per item",
+            "legend",
+            "translucent fills"
           ],
           "darkSafe": true,
           "size": [
@@ -309,6 +850,70 @@
             760,
             560
           ]
+        },
+        {
+          "file": "grids/variation-rain-and-level.json",
+          "title": "Rain from above, river from below",
+          "summary": "Rain hangs from the top on its own inverse axis.",
+          "features": [
+            "inverse second axis",
+            "bars and area",
+            "nameLocation start",
+            "two scales"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "grids/variation-marginal-histograms.json",
+          "title": "Scatter with histograms on its edges",
+          "summary": "Three grids in line: the points, and how they spread on each axis.",
+          "features": [
+            "three grids",
+            "aligned axes",
+            "bars without gaps",
+            "hidden axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        },
+        {
+          "file": "grids/variation-scatter-matrix.json",
+          "title": "Scatter matrix: leaves by three measures",
+          "summary": "Every pair of measures in its own panel, three species in colour.",
+          "features": [
+            "nine grids",
+            "dataset dimensions",
+            "shared colours",
+            "names on the diagonal"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            720
+          ]
+        },
+        {
+          "file": "grids/variation-small-multiples.json",
+          "title": "Small multiples: when places are busy",
+          "summary": "Six little charts on the same scale, each with its own name.",
+          "features": [
+            "six grids",
+            "shared scale",
+            "titles as panel names",
+            "minimal axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -370,6 +975,38 @@
             760,
             480
           ]
+        },
+        {
+          "file": "dataset/variation-pie-and-lines.json",
+          "title": "One table, two charts",
+          "summary": "Lines show each row over time and a pie the latest column.",
+          "features": [
+            "shared dataset",
+            "seriesLayoutBy row",
+            "encode for the pie",
+            "grid beside a pie"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            560
+          ]
+        },
+        {
+          "file": "dataset/variation-row-and-column.json",
+          "title": "Rows or columns: the same table twice",
+          "summary": "Grouped by drink above and by season below.",
+          "features": [
+            "seriesLayoutBy",
+            "two grids",
+            "one source",
+            "automatic mapping"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            540
+          ]
         }
       ]
     },
@@ -429,6 +1066,22 @@
           "size": [
             760,
             480
+          ]
+        },
+        {
+          "file": "radar/variation-many-rings.json",
+          "title": "Many outlines: a garden through ten years",
+          "summary": "One outline per year, coloured from old to new.",
+          "features": [
+            "many series",
+            "gradient of colours",
+            "no symbols",
+            "circle shape"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            560
           ]
         }
       ]
@@ -490,6 +1143,38 @@
             760,
             480
           ]
+        },
+        {
+          "file": "heatmap/variation-smooth-field.json",
+          "title": "A smooth field: warmth in a room",
+          "summary": "Four thousand cells without gaps, coloured in even steps.",
+          "features": [
+            "large grid",
+            "visualMap piecewise with splitNumber",
+            "no labels",
+            "hidden axes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "heatmap/variation-event.json",
+          "title": "Before and after: a town vaccine",
+          "summary": "Cases by town and year, with a line at the year that changed them.",
+          "features": [
+            "markLine on a category",
+            "sequential colours",
+            "inverse axis",
+            "thin gaps"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            400
+          ]
         }
       ]
     },
@@ -544,6 +1229,102 @@
             "two gauges layered",
             "custom ticks",
             "hidden pointer"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            480
+          ]
+        },
+        {
+          "file": "gauge/variation-progress-ring.json",
+          "title": "Progress ring: a reading challenge",
+          "summary": "A closed ring without a pointer.",
+          "features": [
+            "progress with roundCap",
+            "full circle",
+            "large detail",
+            "hidden ticks"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            480
+          ]
+        },
+        {
+          "file": "gauge/variation-stages.json",
+          "title": "Stages: how loud is it",
+          "summary": "Coloured bands with a needle that takes the colour of its band.",
+          "features": [
+            "axisLine stages",
+            "inherited pointer colour",
+            "ticks inside",
+            "label distance"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            480
+          ]
+        },
+        {
+          "file": "gauge/variation-rings.json",
+          "title": "Three rings: a day of movement",
+          "summary": "Several values on concentric tracks with labels in the middle.",
+          "features": [
+            "progress overlap false",
+            "several data items",
+            "offset titles and details",
+            "track colour"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            480
+          ]
+        },
+        {
+          "file": "gauge/variation-grade.json",
+          "title": "Grade: a repair score",
+          "summary": "A half circle with words instead of numbers on the scale.",
+          "features": [
+            "half circle",
+            "colour bands",
+            "triangle pointer",
+            "titles as scale words"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            460
+          ]
+        },
+        {
+          "file": "gauge/variation-temperature.json",
+          "title": "Thermometer dial: the greenhouse",
+          "summary": "A thick arc fills up while a thin one marks the scale.",
+          "features": [
+            "two gauges in one place",
+            "progress arc",
+            "outer ticks",
+            "degree formatter"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            480
+          ]
+        },
+        {
+          "file": "gauge/variation-clock.json",
+          "title": "Clock: ten past ten",
+          "summary": "Two gauges with a full circle and hands as pointers.",
+          "features": [
+            "full-circle scale",
+            "custom pointer path",
+            "twelve hours",
+            "anchor"
           ],
           "darkSafe": true,
           "size": [
@@ -610,6 +1391,53 @@
             760,
             480
           ]
+        },
+        {
+          "file": "funnel/variation-mirrored.json",
+          "title": "Side by side: two swimming pools",
+          "summary": "Two funnels aligned to a shared middle line.",
+          "features": [
+            "funnelAlign left and right",
+            "label positions",
+            "fixed maximum",
+            "sort"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "funnel/variation-pyramid.json",
+          "title": "Pyramid: who reads the newsletter",
+          "summary": "The same series sorted upwards, narrow at the top.",
+          "features": [
+            "sort ascending",
+            "outside labels",
+            "gap"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "funnel/variation-horizontal.json",
+          "title": "Horizontal: from seed to market",
+          "summary": "Stages run from left to right.",
+          "features": [
+            "orient horizontal",
+            "labels above",
+            "funnelAlign center",
+            "palette"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            400
+          ]
         }
       ]
     },
@@ -670,6 +1498,22 @@
             760,
             520
           ]
+        },
+        {
+          "file": "candlestick/variation-hollow.json",
+          "title": "Hollow candles: honey futures",
+          "summary": "Rising days stay empty, falling days are filled.",
+          "features": [
+            "transparent rising candles",
+            "borderWidth",
+            "markLine for highest and lowest",
+            "scale axis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -725,6 +1569,22 @@
             "boxWidth",
             "legend",
             "dashed split lines"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "boxplot/variation-with-points.json",
+          "title": "Boxes and points: ways to work",
+          "summary": "Every single answer next to the box that sums them up.",
+          "features": [
+            "boxplot with scatter",
+            "axis jitter",
+            "translucent points",
+            "z order"
           ],
           "darkSafe": true,
           "size": [
@@ -791,6 +1651,38 @@
             760,
             480
           ]
+        },
+        {
+          "file": "treemap/variation-show-parent.json",
+          "title": "Parents as headers: a market stall",
+          "summary": "Every group keeps a header strip with its name.",
+          "features": [
+            "upperLabel",
+            "gapWidth",
+            "group colours",
+            "rounded leaves"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "treemap/variation-change-colours.json",
+          "title": "Colour for change: a shop’s shelves",
+          "summary": "Area shows turnover, colour shows growth or loss.",
+          "features": [
+            "visualDimension",
+            "visualMin and visualMax",
+            "diverging colours",
+            "two values per node"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -849,6 +1741,38 @@
           "darkSafe": true,
           "size": [
             600,
+            600
+          ]
+        },
+        {
+          "file": "sunburst/variation-monochrome.json",
+          "title": "One colour: how a day is spent",
+          "summary": "A single hue with lighter rings outside and thin seams.",
+          "features": [
+            "itemStyle per level",
+            "colour by depth",
+            "border seams",
+            "tangential labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            600
+          ]
+        },
+        {
+          "file": "sunburst/variation-values-as-colour.json",
+          "title": "Value as colour: shelves of a library",
+          "summary": "A visual map colours every sector by its number of loans.",
+          "features": [
+            "visualMap on a sunburst",
+            "radial labels",
+            "rounded sectors",
+            "legend ramp"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
             600
           ]
         }
@@ -910,6 +1834,54 @@
             720,
             720
           ]
+        },
+        {
+          "file": "tree/variation-bottom-up.json",
+          "title": "Bottom to top: the people of a theatre",
+          "summary": "The root sits at the foot and the branches grow upwards.",
+          "features": [
+            "orient bottom-top",
+            "rotated leaf labels",
+            "emptyCircle symbols",
+            "curveness"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "tree/variation-right-to-left.json",
+          "title": "Right to left: who feeds the mill",
+          "summary": "Square elbows, with the root on the right.",
+          "features": [
+            "orient right-left",
+            "edgeShape polyline",
+            "edgeForkPosition",
+            "boxed labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "tree/variation-two-trees.json",
+          "title": "Two trees face to face",
+          "summary": "Two trees share the chart and grow towards each other.",
+          "features": [
+            "two tree series",
+            "opposite orientations",
+            "legend",
+            "separate colours"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -963,6 +1935,38 @@
             "rich text labels",
             "node width and gap",
             "emphasis adjacency"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "sankey/variation-vertical.json",
+          "title": "Vertical: a harvest finds its way",
+          "summary": "Flows run from top to bottom.",
+          "features": [
+            "orient vertical",
+            "labels above",
+            "gradient links",
+            "node colours"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "sankey/variation-left-aligned.json",
+          "title": "Left aligned: where visitors go next",
+          "summary": "Paths that end early stay at their own step.",
+          "features": [
+            "nodeAlign left",
+            "uneven depths",
+            "source colours",
+            "emphasis trajectory"
           ],
           "darkSafe": true,
           "size": [
@@ -1031,6 +2035,55 @@
             760,
             480
           ]
+        },
+        {
+          "file": "graph/variation-state-machine.json",
+          "title": "State machine: a coffee machine",
+          "summary": "Fixed places, bent arrows and a word on every transition.",
+          "features": [
+            "layout none",
+            "edgeSymbol arrow",
+            "edgeLabel",
+            "curveness"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "graph/variation-on-axes.json",
+          "title": "Graph on axes: a parcel’s week",
+          "summary": "Nodes sit on a category and a value axis and are joined by arrows.",
+          "features": [
+            "coordinateSystem cartesian2d",
+            "edges between points",
+            "arrow heads",
+            "value labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "graph/variation-force-labels.json",
+          "title": "Force layout: who delivers to whom",
+          "summary": "Repulsion pushes the places apart, and the links pull partners together.",
+          "features": [
+            "layout force",
+            "repulsion and edgeLength",
+            "categories",
+            "size by links",
+            "labels beside nodes"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -1091,6 +2144,38 @@
           "size": [
             760,
             480
+          ]
+        },
+        {
+          "file": "polar-bar/variation-tangential-labels.json",
+          "title": "Ring bars with labels on the arc",
+          "summary": "Horizontal bars bent into rings, each label following its curve.",
+          "features": [
+            "radiusAxis category",
+            "label position middle",
+            "startAngle",
+            "per-item colour"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            560
+          ]
+        },
+        {
+          "file": "polar-bar/variation-stacked-radius.json",
+          "title": "Stacked on the radius: a year of energy",
+          "summary": "Twelve spokes, each stacked from three sources.",
+          "features": [
+            "angleAxis category",
+            "stack on polar",
+            "legend",
+            "thin seams"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            600
           ]
         }
       ]
@@ -1154,6 +2239,54 @@
             960,
             440
           ]
+        },
+        {
+          "file": "calendar/variation-vertical.json",
+          "title": "Vertical: half a year of swims",
+          "summary": "Weeks run downwards, with weekdays across the top.",
+          "features": [
+            "orient vertical",
+            "dayLabel names",
+            "piecewise colours",
+            "calendar range"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            560
+          ]
+        },
+        {
+          "file": "calendar/variation-pies.json",
+          "title": "Pies in a calendar: a month of moods",
+          "summary": "A tiny pie for every day, over the day’s number.",
+          "features": [
+            "pie on a calendar",
+            "large cells",
+            "scatter for day numbers",
+            "shared legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            720,
+            560
+          ]
+        },
+        {
+          "file": "calendar/variation-graph.json",
+          "title": "A path through the month",
+          "summary": "Garden events joined by arrows on the calendar.",
+          "features": [
+            "graph on a calendar",
+            "edge arrows",
+            "effectScatter on dates",
+            "labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            720,
+            500
+          ]
         }
       ]
     },
@@ -1213,6 +2346,22 @@
           "size": [
             640,
             600
+          ]
+        },
+        {
+          "file": "effect-scatter/variation-calendar-days.json",
+          "title": "Highlighted days: the busiest runs",
+          "summary": "Quiet dots for every run and ripples on the longest ones.",
+          "features": [
+            "calendar coordinate",
+            "scatter and effectScatter",
+            "ripple for the top five",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            320
           ]
         }
       ]
@@ -1276,6 +2425,54 @@
             760,
             480
           ]
+        },
+        {
+          "file": "pictorial-bar/variation-hills.json",
+          "title": "Hills: journeys by speed",
+          "summary": "Soft peaks that overlap, one per way to travel.",
+          "features": [
+            "custom path symbol",
+            "negative barCategoryGap",
+            "translucent fills",
+            "labels on top"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pictorial-bar/variation-dotted.json",
+          "title": "Dotted bars with a line: nights below zero",
+          "summary": "Small tiles stacked into columns, with the average on top.",
+          "features": [
+            "symbolRepeat",
+            "symbolMargin",
+            "line overlay",
+            "legend"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "pictorial-bar/variation-fill-level.json",
+          "title": "Fill level: four rain barrels",
+          "summary": "A drop fills up from below in front of its pale outline.",
+          "features": [
+            "symbolClip",
+            "symbolBoundingData",
+            "two layers",
+            "percentage labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            340
+          ]
         }
       ]
     },
@@ -1337,6 +2534,23 @@
             760,
             480
           ]
+        },
+        {
+          "file": "parallel/variation-three-towns.json",
+          "title": "A month of air in three towns",
+          "summary": "One line per day; the legend separates the towns.",
+          "features": [
+            "many lines per series",
+            "translucent lines",
+            "smooth lines",
+            "legend",
+            "inverse first axis"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -1391,6 +2605,22 @@
             "singleAxis styling",
             "time axis formatter",
             "minInterval"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
+        },
+        {
+          "file": "theme-river/variation-labelled.json",
+          "title": "Labelled river: hobbies through the years",
+          "summary": "A few wide streams with their names inside.",
+          "features": [
+            "time axis in years",
+            "inside labels",
+            "wide boundaryGap",
+            "custom colours"
           ],
           "darkSafe": true,
           "size": [
@@ -1459,6 +2689,22 @@
             760,
             480
           ]
+        },
+        {
+          "file": "lines/variation-timetable.json",
+          "title": "Train graph: a morning on the hill line",
+          "summary": "Time across and distance down; steep lines are fast trains.",
+          "features": [
+            "polyline on cartesian2d",
+            "inverse axis",
+            "station rules",
+            "legend by train kind"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
+          ]
         }
       ]
     },
@@ -1519,6 +2765,22 @@
           "size": [
             760,
             480
+          ]
+        },
+        {
+          "file": "chord/variation-moves.json",
+          "title": "Moves between districts",
+          "summary": "Thick ribbons for many moves, on a short arc for each district.",
+          "features": [
+            "startAngle",
+            "radius",
+            "lineStyle target colour",
+            "inside labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            600,
+            560
           ]
         }
       ]
@@ -1581,6 +2843,70 @@
           "size": [
             760,
             560
+          ]
+        },
+        {
+          "file": "matrix/variation-correlation.json",
+          "title": "Correlation: which flavours go together",
+          "summary": "Only the lower half, because the upper one would repeat it.",
+          "features": [
+            "matrix with a heatmap",
+            "diverging visualMap",
+            "half a table",
+            "value labels"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            560
+          ]
+        },
+        {
+          "file": "matrix/variation-confusion.json",
+          "title": "Confusion matrix: a bird-song app",
+          "summary": "Rows are the true species, columns what the app heard.",
+          "features": [
+            "nested headers",
+            "sequential visualMap",
+            "labels in cells",
+            "corner text"
+          ],
+          "darkSafe": true,
+          "size": [
+            640,
+            520
+          ]
+        },
+        {
+          "file": "matrix/variation-sparklines.json",
+          "title": "Sparklines in a table: farm shop prices",
+          "summary": "A small line chart in every row, with the latest price beside it.",
+          "features": [
+            "grids placed in cells",
+            "coordinateSystem on grid",
+            "text cells",
+            "column widths"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            460
+          ]
+        },
+        {
+          "file": "matrix/variation-element-table.json",
+          "title": "A table of invented elements",
+          "summary": "A layout like the periodic table, with one colour per family.",
+          "features": [
+            "hidden headers",
+            "custom cells",
+            "item colours by group",
+            "gaps between cells"
+          ],
+          "darkSafe": true,
+          "size": [
+            760,
+            480
           ]
         }
       ]

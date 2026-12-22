@@ -1,0 +1,113 @@
+{
+  "grid": {
+    "left": 60,
+    "right": 40,
+    "top": 50,
+    "bottom": 50
+  },
+  "legend": {
+    "top": 0
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "1 May",
+      "2 May",
+      "3 May",
+      "4 May",
+      "5 May",
+      "6 May",
+      "7 May",
+      "8 May",
+      "9 May",
+      "10 May",
+      "11 May",
+      "12 May",
+      "13 May",
+      "14 May",
+      "15 May",
+      "16 May",
+      "17 May",
+      "18 May",
+      "19 May"
+    ],
+    "boundaryGap": false
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "°C",
+    "scale": true
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Bridged",
+      "data": [
+        12,
+        14,
+        13,
+        null,
+        null,
+        19,
+        22,
+        21,
+        24,
+        null,
+        26,
+        25,
+        23,
+        22,
+        null,
+        null,
+        null,
+        15,
+        14
+      ],
+      "connectNulls": true,
+      "symbol": "none",
+      "lineStyle": {
+        "type": "dashed",
+        "color": "#94A3B8",
+        "width": 2
+      },
+      "itemStyle": {
+        "color": "#94A3B8"
+      },
+      "z": 1
+    },
+    {
+      "type": "line",
+      "name": "Measured",
+      "data": [
+        12,
+        14,
+        13,
+        null,
+        null,
+        19,
+        22,
+        21,
+        24,
+        null,
+        26,
+        25,
+        23,
+        22,
+        null,
+        null,
+        null,
+        15,
+        14
+      ],
+      "symbolSize": 9,
+      "lineStyle": {
+        "width": 4,
+        "color": "#0D9488"
+      },
+      "itemStyle": {
+        "color": "#0D9488"
+      },
+      "z": 2
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "legend": {
+    "top": 0
+  },
+  "grid": {
+    "left": 60,
+    "right": 30,
+    "top": 50,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ]
+  },
+  "yAxis": {
+    "type": "value",
+    "max": 100,
+    "axisLabel": {
+      "formatter": "{value} %"
+    }
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "Wind",
+      "data": [
+        26,
+        31,
+        36,
+        39,
+        41,
+        46,
+        49,
+        51
+      ],
+      "stack": "t",
+      "barWidth": "66%",
+      "itemStyle": {
+        "color": "#0D9488"
+      },
+      "label": {
+        "show": true,
+        "color": "#fff"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Sun",
+      "data": [
+        9,
+        11,
+        17,
+        21,
+        28,
+        32,
+        35,
+        40
+      ],
+      "stack": "t",
+      "barWidth": "66%",
+      "itemStyle": {
+        "color": "#F59E0B"
+      },
+      "label": {
+        "show": true,
+        "color": "#fff"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Diesel",
+      "data": [
+        65,
+        58,
+        47,
+        40,
+        31,
+        22,
+        16,
+        9
+      ],
+      "stack": "t",
+      "barWidth": "66%",
+      "itemStyle": {
+        "color": "#64748B"
+      },
+      "label": {
+        "show": true,
+        "color": "#fff"
+      }
+    }
+  ]
+}

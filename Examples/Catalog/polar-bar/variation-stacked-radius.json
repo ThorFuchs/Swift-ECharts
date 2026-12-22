@@ -1,0 +1,124 @@
+{
+  "color": [
+    "#0D9488",
+    "#F59E0B",
+    "#64748B"
+  ],
+  "legend": {
+    "bottom": 0
+  },
+  "polar": {
+    "radius": "74%",
+    "center": [
+      "50%",
+      "47%"
+    ]
+  },
+  "angleAxis": {
+    "type": "category",
+    "data": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ]
+  },
+  "radiusAxis": {
+    "axisLabel": {
+      "show": false
+    },
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "splitLine": {
+      "lineStyle": {
+        "color": "rgba(128, 128, 128, 0.25)"
+      }
+    }
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "Wind",
+      "coordinateSystem": "polar",
+      "stack": "e",
+      "itemStyle": {
+        "borderColor": "rgba(255, 255, 255, 0.6)",
+        "borderWidth": 1
+      },
+      "data": [
+        22,
+        20,
+        18,
+        14,
+        11,
+        9,
+        8,
+        10,
+        13,
+        17,
+        21,
+        23
+      ]
+    },
+    {
+      "type": "bar",
+      "name": "Sun",
+      "coordinateSystem": "polar",
+      "stack": "e",
+      "itemStyle": {
+        "borderColor": "rgba(255, 255, 255, 0.6)",
+        "borderWidth": 1
+      },
+      "data": [
+        2,
+        4,
+        8,
+        13,
+        17,
+        19,
+        20,
+        17,
+        12,
+        7,
+        3,
+        2
+      ]
+    },
+    {
+      "type": "bar",
+      "name": "Diesel",
+      "coordinateSystem": "polar",
+      "stack": "e",
+      "itemStyle": {
+        "borderColor": "rgba(255, 255, 255, 0.6)",
+        "borderWidth": 1
+      },
+      "data": [
+        10,
+        9,
+        6,
+        4,
+        2,
+        1,
+        1,
+        2,
+        4,
+        6,
+        9,
+        11
+      ]
+    }
+  ]
+}

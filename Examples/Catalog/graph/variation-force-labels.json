@@ -1,0 +1,159 @@
+{
+  "color": [
+    "#F59E0B",
+    "#0D9488",
+    "#4F46E5"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "series": [
+    {
+      "type": "graph",
+      "layout": "force",
+      "force": {
+        "repulsion": 900,
+        "edgeLength": 110,
+        "gravity": 0.12
+      },
+      "roam": false,
+      "categories": [
+        {
+          "name": "Makers",
+          "itemStyle": {
+            "color": "#F59E0B"
+          }
+        },
+        {
+          "name": "Growers",
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        },
+        {
+          "name": "Buyers",
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        }
+      ],
+      "label": {
+        "show": true,
+        "position": "right",
+        "fontSize": 13
+      },
+      "lineStyle": {
+        "color": "source",
+        "width": 2,
+        "curveness": 0.15,
+        "opacity": 0.6
+      },
+      "data": [
+        {
+          "name": "Mill",
+          "category": 0,
+          "symbolSize": 30
+        },
+        {
+          "name": "Bakery",
+          "category": 0,
+          "symbolSize": 44
+        },
+        {
+          "name": "Dairy",
+          "category": 0,
+          "symbolSize": 37
+        },
+        {
+          "name": "Farm",
+          "category": 1,
+          "symbolSize": 37
+        },
+        {
+          "name": "Orchard",
+          "category": 1,
+          "symbolSize": 30
+        },
+        {
+          "name": "Apiary",
+          "category": 1,
+          "symbolSize": 30
+        },
+        {
+          "name": "Market",
+          "category": 2,
+          "symbolSize": 44
+        },
+        {
+          "name": "Café",
+          "category": 2,
+          "symbolSize": 37
+        },
+        {
+          "name": "School",
+          "category": 2,
+          "symbolSize": 23
+        },
+        {
+          "name": "Inn",
+          "category": 2,
+          "symbolSize": 30
+        }
+      ],
+      "links": [
+        {
+          "source": "Farm",
+          "target": "Mill"
+        },
+        {
+          "source": "Mill",
+          "target": "Bakery"
+        },
+        {
+          "source": "Farm",
+          "target": "Dairy"
+        },
+        {
+          "source": "Orchard",
+          "target": "Market"
+        },
+        {
+          "source": "Apiary",
+          "target": "Market"
+        },
+        {
+          "source": "Bakery",
+          "target": "Café"
+        },
+        {
+          "source": "Bakery",
+          "target": "School"
+        },
+        {
+          "source": "Bakery",
+          "target": "Market"
+        },
+        {
+          "source": "Dairy",
+          "target": "Café"
+        },
+        {
+          "source": "Dairy",
+          "target": "Inn"
+        },
+        {
+          "source": "Orchard",
+          "target": "Inn"
+        },
+        {
+          "source": "Farm",
+          "target": "Market"
+        },
+        {
+          "source": "Apiary",
+          "target": "Café"
+        }
+      ]
+    }
+  ]
+}

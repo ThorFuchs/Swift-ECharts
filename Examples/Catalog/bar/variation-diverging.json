@@ -1,0 +1,130 @@
+{
+  "title": {
+    "text": "Trips compared with five years ago",
+    "left": "center"
+  },
+  "grid": {
+    "left": 30,
+    "right": 30,
+    "top": 60,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "value",
+    "axisLabel": {
+      "formatter": "{value} %"
+    },
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed"
+      }
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "data": [
+      "Moped",
+      "Car",
+      "Taxi",
+      "Ferry",
+      "Tram",
+      "Night bus",
+      "Cycling"
+    ],
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "Change",
+      "data": [
+        {
+          "value": -28,
+          "itemStyle": {
+            "color": "#F97362",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "right"
+          }
+        },
+        {
+          "value": -17,
+          "itemStyle": {
+            "color": "#F97362",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "right"
+          }
+        },
+        {
+          "value": -9,
+          "itemStyle": {
+            "color": "#F97362",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "right"
+          }
+        },
+        {
+          "value": 4,
+          "itemStyle": {
+            "color": "#0D9488",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "value": 12,
+          "itemStyle": {
+            "color": "#0D9488",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "value": 21,
+          "itemStyle": {
+            "color": "#0D9488",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "left"
+          }
+        },
+        {
+          "value": 34,
+          "itemStyle": {
+            "color": "#0D9488",
+            "borderRadius": 4
+          },
+          "label": {
+            "position": "left"
+          }
+        }
+      ],
+      "barWidth": "62%",
+      "label": {
+        "show": true,
+        "formatter": "{b}  {c} %"
+      }
+    }
+  ]
+}

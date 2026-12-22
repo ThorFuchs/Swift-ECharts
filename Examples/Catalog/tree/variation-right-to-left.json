@@ -1,0 +1,83 @@
+{
+  "series": [
+    {
+      "type": "tree",
+      "orient": "RL",
+      "edgeShape": "polyline",
+      "edgeForkPosition": "50%",
+      "top": "6%",
+      "bottom": "6%",
+      "left": "16%",
+      "right": "16%",
+      "initialTreeDepth": -1,
+      "symbolSize": 9,
+      "itemStyle": {
+        "color": "#4F46E5",
+        "borderColor": "#4F46E5"
+      },
+      "lineStyle": {
+        "color": "#4F46E5",
+        "width": 1.5,
+        "opacity": 0.5
+      },
+      "label": {
+        "position": "right",
+        "verticalAlign": "middle",
+        "align": "left",
+        "fontSize": 14
+      },
+      "leaves": {
+        "label": {
+          "position": "left",
+          "align": "right"
+        }
+      },
+      "data": [
+        {
+          "name": "Mill",
+          "children": [
+            {
+              "name": "Grain",
+              "children": [
+                {
+                  "name": "Wheat farm"
+                },
+                {
+                  "name": "Rye farm"
+                },
+                {
+                  "name": "Spelt farm"
+                }
+              ]
+            },
+            {
+              "name": "Power",
+              "children": [
+                {
+                  "name": "Water wheel"
+                },
+                {
+                  "name": "Sail"
+                }
+              ]
+            },
+            {
+              "name": "Hands",
+              "children": [
+                {
+                  "name": "Miller"
+                },
+                {
+                  "name": "Carter"
+                },
+                {
+                  "name": "Apprentice"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

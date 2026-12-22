@@ -1,0 +1,113 @@
+{
+  "series": [
+    {
+      "type": "gauge",
+      "startAngle": 90,
+      "endAngle": -270,
+      "pointer": {
+        "show": false
+      },
+      "splitLine": {
+        "show": true,
+        "distance": 8,
+        "length": 6,
+        "lineStyle": {
+          "color": "#94A3B8",
+          "width": 2
+        }
+      },
+      "axisTick": {
+        "show": false
+      },
+      "axisLabel": {
+        "show": false
+      },
+      "radius": "88%",
+      "splitNumber": 12,
+      "progress": {
+        "show": true,
+        "overlap": false,
+        "roundCap": true,
+        "clip": false
+      },
+      "axisLine": {
+        "lineStyle": {
+          "width": 66,
+          "color": [
+            [
+              1,
+              "rgba(128, 128, 128, 0.25)"
+            ]
+          ]
+        }
+      },
+      "title": {
+        "fontSize": 15
+      },
+      "detail": {
+        "fontSize": 18,
+        "color": "inherit",
+        "formatter": "{value} %"
+      },
+      "data": [
+        {
+          "value": 82,
+          "name": "Move",
+          "itemStyle": {
+            "color": "#E11D48"
+          },
+          "title": {
+            "offsetCenter": [
+              "0%",
+              "-36%"
+            ]
+          },
+          "detail": {
+            "offsetCenter": [
+              "0%",
+              "-23%"
+            ]
+          }
+        },
+        {
+          "value": 61,
+          "name": "Exercise",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "title": {
+            "offsetCenter": [
+              "0%",
+              "-4%"
+            ]
+          },
+          "detail": {
+            "offsetCenter": [
+              "0%",
+              "9%"
+            ]
+          }
+        },
+        {
+          "value": 40,
+          "name": "Stand",
+          "itemStyle": {
+            "color": "#0EA5E9"
+          },
+          "title": {
+            "offsetCenter": [
+              "0%",
+              "28%"
+            ]
+          },
+          "detail": {
+            "offsetCenter": [
+              "0%",
+              "41%"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

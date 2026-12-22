@@ -1,0 +1,83 @@
+{
+  "series": [
+    {
+      "type": "tree",
+      "orient": "BT",
+      "top": "22%",
+      "bottom": "10%",
+      "left": "6%",
+      "right": "6%",
+      "data": [
+        {
+          "name": "Theatre",
+          "children": [
+            {
+              "name": "Stage",
+              "children": [
+                {
+                  "name": "Light"
+                },
+                {
+                  "name": "Sound"
+                },
+                {
+                  "name": "Sets"
+                }
+              ]
+            },
+            {
+              "name": "House",
+              "children": [
+                {
+                  "name": "Tickets"
+                },
+                {
+                  "name": "Café"
+                }
+              ]
+            },
+            {
+              "name": "Plays",
+              "children": [
+                {
+                  "name": "Writing"
+                },
+                {
+                  "name": "Casting"
+                },
+                {
+                  "name": "Costumes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "symbol": "emptyCircle",
+      "symbolSize": 11,
+      "itemStyle": {
+        "color": "#0D9488",
+        "borderColor": "#0D9488",
+        "borderWidth": 2
+      },
+      "lineStyle": {
+        "color": "#94A3B8",
+        "width": 2
+      },
+      "initialTreeDepth": -1,
+      "label": {
+        "position": "right",
+        "distance": 8,
+        "fontSize": 14
+      },
+      "leaves": {
+        "label": {
+          "position": "top",
+          "rotate": 45,
+          "align": "left",
+          "verticalAlign": "middle"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "series": [
+    {
+      "type": "pie",
+      "radius": [
+        0,
+        "38%"
+      ],
+      "itemStyle": {
+        "borderColor": "rgba(255, 255, 255, 0.7)",
+        "borderWidth": 2
+      },
+      "label": {
+        "position": "inside",
+        "color": "#fff",
+        "fontSize": 14
+      },
+      "data": [
+        {
+          "name": "Bread",
+          "value": 520,
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "name": "Pastry",
+          "value": 340,
+          "itemStyle": {
+            "color": "#F97362"
+          }
+        },
+        {
+          "name": "Drinks",
+          "value": 210,
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "radius": [
+        "48%",
+        "68%"
+      ],
+      "itemStyle": {
+        "borderColor": "rgba(255, 255, 255, 0.7)",
+        "borderWidth": 2
+      },
+      "labelLine": {
+        "length": 18
+      },
+      "label": {
+        "formatter": "{b}: {c}"
+      },
+      "data": [
+        {
+          "name": "Rye",
+          "value": 230,
+          "itemStyle": {
+            "color": "#6366F1"
+          }
+        },
+        {
+          "name": "Wheat",
+          "value": 180,
+          "itemStyle": {
+            "color": "#818CF8"
+          }
+        },
+        {
+          "name": "Spelt",
+          "value": 110,
+          "itemStyle": {
+            "color": "#A5B4FC"
+          }
+        },
+        {
+          "name": "Croissants",
+          "value": 190,
+          "itemStyle": {
+            "color": "#FB8C7E"
+          }
+        },
+        {
+          "name": "Buns",
+          "value": 150,
+          "itemStyle": {
+            "color": "#FDB4A8"
+          }
+        },
+        {
+          "name": "Coffee",
+          "value": 140,
+          "itemStyle": {
+            "color": "#2DB5A8"
+          }
+        },
+        {
+          "name": "Tea",
+          "value": 70,
+          "itemStyle": {
+            "color": "#7DD3C8"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "grid": {
+    "left": 110,
+    "right": 40,
+    "top": 30,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "value",
+    "max": 100,
+    "axisLabel": {
+      "formatter": "{value} %"
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "yAxis": [
+    {
+      "type": "category",
+      "data": [
+        "Compost",
+        "Rain barrels",
+        "Volunteers",
+        "New beds"
+      ],
+      "inverse": true,
+      "axisLine": {
+        "show": false
+      },
+      "axisTick": {
+        "show": false
+      }
+    },
+    {
+      "type": "category",
+      "data": [
+        "Compost",
+        "Rain barrels",
+        "Volunteers",
+        "New beds"
+      ],
+      "inverse": true,
+      "show": false
+    }
+  ],
+  "series": [
+    {
+      "type": "bar",
+      "name": "low",
+      "data": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "stack": "band",
+      "barWidth": 48,
+      "silent": true,
+      "itemStyle": {
+        "color": "rgba(100, 116, 139, 0.45)"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "fair",
+      "data": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "stack": "band",
+      "barWidth": 48,
+      "silent": true,
+      "itemStyle": {
+        "color": "rgba(100, 116, 139, 0.28)"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "good",
+      "data": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "stack": "band",
+      "barWidth": 48,
+      "silent": true,
+      "itemStyle": {
+        "color": "rgba(100, 116, 139, 0.14)"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Done",
+      "data": [
+        62,
+        88,
+        54,
+        36
+      ],
+      "yAxisIndex": 1,
+      "barWidth": 18,
+      "itemStyle": {
+        "color": "#4F46E5",
+        "borderRadius": [
+          0,
+          4,
+          4,
+          0
+        ]
+      },
+      "z": 3
+    },
+    {
+      "type": "scatter",
+      "name": "Goal",
+      "yAxisIndex": 1,
+      "symbol": "rect",
+      "symbolSize": [
+        4,
+        38
+      ],
+      "itemStyle": {
+        "color": "#F97362"
+      },
+      "z": 4,
+      "data": [
+        [
+          80,
+          0
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          60,
+          2
+        ],
+        [
+          65,
+          3
+        ]
+      ]
+    }
+  ]
+}
