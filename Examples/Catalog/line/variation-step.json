@@ -1,0 +1,109 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "grid": {
+    "left": 60,
+    "right": 90,
+    "top": 50,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ]
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "€ per m³",
+    "scale": true
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Harbour",
+      "data": [
+        1.4,
+        1.4,
+        1.5,
+        1.5,
+        1.7,
+        1.7,
+        1.8,
+        2.0,
+        2.0
+      ],
+      "step": "start",
+      "lineStyle": {
+        "width": 3
+      },
+      "symbolSize": 7,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Hillside",
+      "data": [
+        1.8,
+        1.8,
+        1.9,
+        2.1,
+        2.1,
+        2.2,
+        2.4,
+        2.4,
+        2.6
+      ],
+      "step": "middle",
+      "lineStyle": {
+        "width": 3
+      },
+      "symbolSize": 7,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Old Town",
+      "data": [
+        2.3,
+        2.4,
+        2.4,
+        2.6,
+        2.7,
+        2.7,
+        3.0,
+        3.0,
+        3.1
+      ],
+      "step": "end",
+      "lineStyle": {
+        "width": 3
+      },
+      "symbolSize": 7,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}"
+      }
+    }
+  ]
+}

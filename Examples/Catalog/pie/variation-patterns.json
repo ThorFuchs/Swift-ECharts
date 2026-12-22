@@ -1,0 +1,59 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
+  "aria": {
+    "enabled": true,
+    "decal": {
+      "show": true
+    }
+  },
+  "legend": {
+    "top": 0
+  },
+  "series": [
+    {
+      "type": "pie",
+      "radius": [
+        "30%",
+        "75%"
+      ],
+      "center": [
+        "50%",
+        "55%"
+      ],
+      "data": [
+        {
+          "name": "Paper",
+          "value": 34
+        },
+        {
+          "name": "Glass",
+          "value": 21
+        },
+        {
+          "name": "Plastic",
+          "value": 18
+        },
+        {
+          "name": "Metal",
+          "value": 9
+        },
+        {
+          "name": "Compost",
+          "value": 27
+        },
+        {
+          "name": "Other",
+          "value": 14
+        }
+      ]
+    }
+  ]
+}

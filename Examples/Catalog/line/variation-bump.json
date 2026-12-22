@@ -1,0 +1,179 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
+  "title": {
+    "text": "Toy shop ranking",
+    "left": "center"
+  },
+  "grid": {
+    "left": 40,
+    "right": 90,
+    "top": 60,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "axisLine": {
+      "show": false
+    },
+    "axisTick": {
+      "show": false
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "inverse": true,
+    "min": 1,
+    "max": 5,
+    "interval": 1,
+    "splitLine": {
+      "show": false
+    },
+    "axisLabel": {
+      "formatter": "#{value}"
+    }
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Kites",
+      "data": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      "smooth": 0.4,
+      "smoothMonotone": "x",
+      "lineStyle": {
+        "width": 5
+      },
+      "symbol": "circle",
+      "symbolSize": 18,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "distance": 14
+      }
+    },
+    {
+      "type": "line",
+      "name": "Puzzles",
+      "data": [
+        2,
+        3,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "smooth": 0.4,
+      "smoothMonotone": "x",
+      "lineStyle": {
+        "width": 5
+      },
+      "symbol": "circle",
+      "symbolSize": 18,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "distance": 14
+      }
+    },
+    {
+      "type": "line",
+      "name": "Marbles",
+      "data": [
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3
+      ],
+      "smooth": 0.4,
+      "smoothMonotone": "x",
+      "lineStyle": {
+        "width": 5
+      },
+      "symbol": "circle",
+      "symbolSize": 18,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "distance": 14
+      }
+    },
+    {
+      "type": "line",
+      "name": "Yo-yos",
+      "data": [
+        3,
+        2,
+        3,
+        2,
+        1,
+        3,
+        4
+      ],
+      "smooth": 0.4,
+      "smoothMonotone": "x",
+      "lineStyle": {
+        "width": 5
+      },
+      "symbol": "circle",
+      "symbolSize": 18,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "distance": 14
+      }
+    },
+    {
+      "type": "line",
+      "name": "Robots",
+      "data": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "smooth": 0.4,
+      "smoothMonotone": "x",
+      "lineStyle": {
+        "width": 5
+      },
+      "symbol": "circle",
+      "symbolSize": 18,
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "distance": 14
+      }
+    }
+  ]
+}

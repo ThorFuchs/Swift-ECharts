@@ -1,0 +1,100 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F59E0B"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "grid": {
+    "left": 60,
+    "right": 30,
+    "top": 50,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "axisTick": {
+      "alignWithLabel": true
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Thousand"
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "Harbour",
+      "data": [
+        42,
+        55,
+        47,
+        36
+      ],
+      "barGap": 0,
+      "label": {
+        "show": true,
+        "rotate": 90,
+        "align": "left",
+        "verticalAlign": "middle",
+        "position": "insideBottom",
+        "distance": 14,
+        "formatter": "{c}  {a}",
+        "color": "#fff",
+        "fontSize": 13
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Hill",
+      "data": [
+        31,
+        38,
+        35,
+        40
+      ],
+      "barGap": 0,
+      "label": {
+        "show": true,
+        "rotate": 90,
+        "align": "left",
+        "verticalAlign": "middle",
+        "position": "insideBottom",
+        "distance": 14,
+        "formatter": "{c}  {a}",
+        "color": "#fff",
+        "fontSize": 13
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Airport",
+      "data": [
+        28,
+        39,
+        30,
+        26
+      ],
+      "barGap": 0,
+      "label": {
+        "show": true,
+        "rotate": 90,
+        "align": "left",
+        "verticalAlign": "middle",
+        "position": "insideBottom",
+        "distance": 14,
+        "formatter": "{c}  {a}",
+        "color": "#fff",
+        "fontSize": 13
+      }
+    }
+  ]
+}

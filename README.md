@@ -90,10 +90,12 @@ in [Known upstream issues](Documentation/KNOWN-UPSTREAM-ISSUES.md).
 
 [`Examples/Catalog`](Examples/Catalog) holds the official example catalogue:
 26 chart types, from line and bar charts to chord diagrams and the matrix
-coordinate system, each with a simple, an advanced and a showcase example, and
-a `catalog.json` manifest that describes them. The tests render every example,
-and [Swift-Diagram-Gallery](https://github.com/ThorFuchs/Swift-Diagram-Gallery)
-copies the catalogue into its app.
+coordinate system, each with a simple, an advanced and a showcase example, plus
+83 variations such as waterfall, bump, bullet and scatter matrix charts, and a
+`catalog.json` manifest that describes them. The tests render every example,
+and the gallery app of
+[Swift-Diagram-Engine](https://github.com/ThorFuchs/Swift-Diagram-Engine) copies
+the catalogue.
 
 ## How it works
 

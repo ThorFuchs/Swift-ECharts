@@ -1,0 +1,68 @@
+{
+  "grid": {
+    "left": 80,
+    "right": 50,
+    "top": 50,
+    "bottom": 50
+  },
+  "xAxis": {
+    "type": "value",
+    "axisLabel": {
+      "formatter": "{value} °C"
+    }
+  },
+  "yAxis": {
+    "type": "category",
+    "data": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "name": "Height",
+    "axisLabel": {
+      "formatter": "{value} km"
+    },
+    "axisLine": {
+      "onZero": false
+    },
+    "boundaryGap": false
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Temperature",
+      "data": [
+        15,
+        -50,
+        -56,
+        -46,
+        -22,
+        -3,
+        -21,
+        -56,
+        -76
+      ],
+      "smooth": true,
+      "lineStyle": {
+        "width": 4,
+        "color": "#F97362"
+      },
+      "itemStyle": {
+        "color": "#F97362"
+      },
+      "symbolSize": 9,
+      "label": {
+        "show": true,
+        "position": "right",
+        "distance": 12,
+        "formatter": "{c}"
+      }
+    }
+  ]
+}

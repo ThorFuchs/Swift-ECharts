@@ -1,0 +1,69 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
+  "series": [
+    {
+      "type": "pie",
+      "radius": "58%",
+      "label": {
+        "alignTo": "edge",
+        "edgeDistance": 20,
+        "minMargin": 5,
+        "formatter": "{name|{b}}\n{v|{c} k€}",
+        "rich": {
+          "name": {
+            "fontWeight": "bold",
+            "fontSize": 13,
+            "lineHeight": 18
+          },
+          "v": {
+            "fontSize": 12,
+            "opacity": 0.75
+          }
+        }
+      },
+      "labelLine": {
+        "length": 15,
+        "length2": 0,
+        "maxSurfaceAngle": 80
+      },
+      "data": [
+        {
+          "name": "Tickets",
+          "value": 310
+        },
+        {
+          "name": "Museum shop",
+          "value": 130
+        },
+        {
+          "name": "Donations",
+          "value": 96
+        },
+        {
+          "name": "Workshops",
+          "value": 74
+        },
+        {
+          "name": "Café lease",
+          "value": 58
+        },
+        {
+          "name": "Room hire",
+          "value": 42
+        },
+        {
+          "name": "Members",
+          "value": 120
+        }
+      ]
+    }
+  ]
+}

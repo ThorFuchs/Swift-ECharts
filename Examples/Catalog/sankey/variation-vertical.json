@@ -1,0 +1,114 @@
+{
+  "series": [
+    {
+      "type": "sankey",
+      "orient": "vertical",
+      "top": 40,
+      "bottom": 40,
+      "left": 40,
+      "right": 40,
+      "nodeWidth": 18,
+      "nodeGap": 30,
+      "label": {
+        "position": "top",
+        "fontSize": 14
+      },
+      "lineStyle": {
+        "color": "gradient",
+        "opacity": 0.4,
+        "curveness": 0.5
+      },
+      "data": [
+        {
+          "name": "Orchard",
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        },
+        {
+          "name": "Fields",
+          "itemStyle": {
+            "color": "#F59E0B"
+          }
+        },
+        {
+          "name": "Barn",
+          "itemStyle": {
+            "color": "#64748B"
+          }
+        },
+        {
+          "name": "Kitchen",
+          "itemStyle": {
+            "color": "#F97362"
+          }
+        },
+        {
+          "name": "Market",
+          "itemStyle": {
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "name": "Neighbours",
+          "itemStyle": {
+            "color": "#8B5CF6"
+          }
+        },
+        {
+          "name": "Seeds",
+          "itemStyle": {
+            "color": "#0EA5E9"
+          }
+        }
+      ],
+      "links": [
+        {
+          "source": "Orchard",
+          "target": "Barn",
+          "value": 30
+        },
+        {
+          "source": "Orchard",
+          "target": "Kitchen",
+          "value": 14
+        },
+        {
+          "source": "Fields",
+          "target": "Barn",
+          "value": 42
+        },
+        {
+          "source": "Fields",
+          "target": "Kitchen",
+          "value": 9
+        },
+        {
+          "source": "Barn",
+          "target": "Market",
+          "value": 48
+        },
+        {
+          "source": "Barn",
+          "target": "Neighbours",
+          "value": 14
+        },
+        {
+          "source": "Barn",
+          "target": "Seeds",
+          "value": 10
+        },
+        {
+          "source": "Kitchen",
+          "target": "Market",
+          "value": 15
+        },
+        {
+          "source": "Kitchen",
+          "target": "Neighbours",
+          "value": 8
+        }
+      ]
+    }
+  ]
+}

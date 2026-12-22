@@ -1,0 +1,51 @@
+{
+  "color": [
+    "#E11D48",
+    "#F97362",
+    "#F59E0B",
+    "#0D9488",
+    "#4F46E5"
+  ],
+  "series": [
+    {
+      "type": "funnel",
+      "sort": "ascending",
+      "left": "15%",
+      "width": "50%",
+      "top": 20,
+      "bottom": 20,
+      "gap": 6,
+      "minSize": "8%",
+      "label": {
+        "position": "right",
+        "formatter": "{b}: {c} %",
+        "fontSize": 15
+      },
+      "labelLine": {
+        "length": 30
+      },
+      "data": [
+        {
+          "name": "Writes back",
+          "value": 6
+        },
+        {
+          "name": "Clicks a link",
+          "value": 22
+        },
+        {
+          "name": "Reads to the end",
+          "value": 45
+        },
+        {
+          "name": "Opens it",
+          "value": 71
+        },
+        {
+          "name": "Receives it",
+          "value": 100
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "visualMap": {
+    "type": "continuous",
+    "min": -1,
+    "max": 1,
+    "orient": "horizontal",
+    "left": "center",
+    "bottom": 0,
+    "inRange": {
+      "color": [
+        "#4F46E5",
+        "#A5B4FC",
+        "#E2E8F0",
+        "#FDBA9F",
+        "#E2503B"
+      ]
+    }
+  },
+  "matrix": {
+    "left": 30,
+    "right": 30,
+    "top": 20,
+    "bottom": 70,
+    "x": {
+      "data": [
+        "Basil",
+        "Tomato",
+        "Cheese",
+        "Honey",
+        "Chilli",
+        "Lime"
+      ]
+    },
+    "y": {
+      "data": [
+        "Basil",
+        "Tomato",
+        "Cheese",
+        "Honey",
+        "Chilli",
+        "Lime"
+      ]
+    }
+  },
+  "series": [
+    {
+      "type": "heatmap",
+      "coordinateSystem": "matrix",
+      "label": {
+        "show": true,
+        "color": "#0F172A",
+        "fontWeight": "bold"
+      },
+      "data": [
+        [
+          "Basil",
+          "Basil",
+          1
+        ],
+        [
+          "Basil",
+          "Tomato",
+          0.1
+        ],
+        [
+          "Tomato",
+          "Tomato",
+          1
+        ],
+        [
+          "Basil",
+          "Cheese",
+          -0.15
+        ],
+        [
+          "Tomato",
+          "Cheese",
+          0.21
+        ],
+        [
+          "Cheese",
+          "Cheese",
+          1
+        ],
+        [
+          "Basil",
+          "Honey",
+          0.45
+        ],
+        [
+          "Tomato",
+          "Honey",
+          0.15
+        ],
+        [
+          "Cheese",
+          "Honey",
+          -0.76
+        ],
+        [
+          "Honey",
+          "Honey",
+          1
+        ],
+        [
+          "Basil",
+          "Chilli",
+          -0.13
+        ],
+        [
+          "Tomato",
+          "Chilli",
+          0.57
+        ],
+        [
+          "Cheese",
+          "Chilli",
+          -0.3
+        ],
+        [
+          "Honey",
+          "Chilli",
+          0.5
+        ],
+        [
+          "Chilli",
+          "Chilli",
+          1
+        ],
+        [
+          "Basil",
+          "Lime",
+          0.16
+        ],
+        [
+          "Tomato",
+          "Lime",
+          -0.32
+        ],
+        [
+          "Cheese",
+          "Lime",
+          0.47
+        ],
+        [
+          "Honey",
+          "Lime",
+          -0.95
+        ],
+        [
+          "Chilli",
+          "Lime",
+          -0.95
+        ],
+        [
+          "Lime",
+          "Lime",
+          1
+        ]
+      ]
+    }
+  ]
+}

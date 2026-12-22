@@ -1,0 +1,48 @@
+{
+  "color": [
+    "#0D9488",
+    "#14B8A6",
+    "#2DD4BF",
+    "#F59E0B",
+    "#F97362"
+  ],
+  "series": [
+    {
+      "type": "funnel",
+      "orient": "horizontal",
+      "left": 30,
+      "right": 30,
+      "top": 80,
+      "bottom": 40,
+      "gap": 6,
+      "minSize": "12%",
+      "label": {
+        "position": "top",
+        "formatter": "{b}\n{c}",
+        "fontSize": 14
+      },
+      "data": [
+        {
+          "name": "Seeds sown",
+          "value": 1200
+        },
+        {
+          "name": "Sprouted",
+          "value": 980
+        },
+        {
+          "name": "Planted out",
+          "value": 760
+        },
+        {
+          "name": "Harvested",
+          "value": 610
+        },
+        {
+          "name": "Sold",
+          "value": 450
+        }
+      ]
+    }
+  ]
+}

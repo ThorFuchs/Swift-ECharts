@@ -1,0 +1,121 @@
+{
+  "legend": {
+    "data": [
+      "Income",
+      "Costs",
+      "Balance"
+    ],
+    "top": 0
+  },
+  "grid": {
+    "left": 60,
+    "right": 30,
+    "top": 50,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Opening",
+      "Plant sale",
+      "Seed swap",
+      "Tools",
+      "Water",
+      "Grant",
+      "Shed roof",
+      "Closing"
+    ]
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Hundred €"
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "Base",
+      "data": [
+        0,
+        42,
+        60,
+        54,
+        45,
+        45,
+        39,
+        0
+      ],
+      "stack": "s",
+      "itemStyle": {
+        "color": "transparent"
+      },
+      "silent": true
+    },
+    {
+      "type": "bar",
+      "name": "Income",
+      "data": [
+        "-",
+        18,
+        7,
+        "-",
+        "-",
+        15,
+        "-",
+        "-"
+      ],
+      "stack": "s",
+      "itemStyle": {
+        "color": "#0D9488"
+      },
+      "label": {
+        "show": true,
+        "position": "top"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Costs",
+      "data": [
+        "-",
+        "-",
+        "-",
+        13,
+        9,
+        "-",
+        21,
+        "-"
+      ],
+      "stack": "s",
+      "itemStyle": {
+        "color": "#F97362"
+      },
+      "label": {
+        "show": true,
+        "position": "top",
+        "formatter": "−{c}"
+      }
+    },
+    {
+      "type": "bar",
+      "name": "Balance",
+      "data": [
+        42,
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        39
+      ],
+      "stack": "s",
+      "itemStyle": {
+        "color": "#4F46E5"
+      },
+      "label": {
+        "show": true,
+        "position": "top"
+      }
+    }
+  ]
+}

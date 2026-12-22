@@ -1,0 +1,206 @@
+{
+  "title": [
+    {
+      "text": "Sleep",
+      "left": "12.5%",
+      "top": "70%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 16
+      }
+    },
+    {
+      "text": "Steps",
+      "left": "37.5%",
+      "top": "70%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 16
+      }
+    },
+    {
+      "text": "Water",
+      "left": "62.5%",
+      "top": "70%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 16
+      }
+    },
+    {
+      "text": "Reading",
+      "left": "87.5%",
+      "top": "70%",
+      "textAlign": "center",
+      "textStyle": {
+        "fontSize": 16
+      }
+    }
+  ],
+  "series": [
+    {
+      "type": "pie",
+      "radius": [
+        62,
+        80
+      ],
+      "center": [
+        "12.5%",
+        "45%"
+      ],
+      "silent": true,
+      "itemStyle": {
+        "borderRadius": 8
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 82,
+          "name": "Sleep",
+          "itemStyle": {
+            "color": "#4F46E5"
+          },
+          "label": {
+            "show": true,
+            "position": "center",
+            "formatter": "{c} %",
+            "fontSize": 24,
+            "fontWeight": "bold",
+            "color": "#4F46E5"
+          }
+        },
+        {
+          "value": 18,
+          "itemStyle": {
+            "color": "rgba(128, 128, 128, 0.25)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "radius": [
+        62,
+        80
+      ],
+      "center": [
+        "37.5%",
+        "45%"
+      ],
+      "silent": true,
+      "itemStyle": {
+        "borderRadius": 8
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 64,
+          "name": "Steps",
+          "itemStyle": {
+            "color": "#0D9488"
+          },
+          "label": {
+            "show": true,
+            "position": "center",
+            "formatter": "{c} %",
+            "fontSize": 24,
+            "fontWeight": "bold",
+            "color": "#0D9488"
+          }
+        },
+        {
+          "value": 36,
+          "itemStyle": {
+            "color": "rgba(128, 128, 128, 0.25)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "radius": [
+        62,
+        80
+      ],
+      "center": [
+        "62.5%",
+        "45%"
+      ],
+      "silent": true,
+      "itemStyle": {
+        "borderRadius": 8
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 91,
+          "name": "Water",
+          "itemStyle": {
+            "color": "#0EA5E9"
+          },
+          "label": {
+            "show": true,
+            "position": "center",
+            "formatter": "{c} %",
+            "fontSize": 24,
+            "fontWeight": "bold",
+            "color": "#0EA5E9"
+          }
+        },
+        {
+          "value": 9,
+          "itemStyle": {
+            "color": "rgba(128, 128, 128, 0.25)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "radius": [
+        62,
+        80
+      ],
+      "center": [
+        "87.5%",
+        "45%"
+      ],
+      "silent": true,
+      "itemStyle": {
+        "borderRadius": 8
+      },
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "value": 45,
+          "name": "Reading",
+          "itemStyle": {
+            "color": "#F97362"
+          },
+          "label": {
+            "show": true,
+            "position": "center",
+            "formatter": "{c} %",
+            "fontSize": 24,
+            "fontWeight": "bold",
+            "color": "#F97362"
+          }
+        },
+        {
+          "value": 55,
+          "itemStyle": {
+            "color": "rgba(128, 128, 128, 0.25)"
+          }
+        }
+      ]
+    }
+  ]
+}

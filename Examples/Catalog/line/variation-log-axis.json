@@ -1,0 +1,98 @@
+{
+  "color": [
+    "#0D9488",
+    "#4F46E5",
+    "#F97362"
+  ],
+  "legend": {
+    "top": 0
+  },
+  "grid": {
+    "left": 70,
+    "right": 30,
+    "top": 50,
+    "bottom": 50
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "0 h",
+      "3 h",
+      "6 h",
+      "9 h",
+      "12 h",
+      "15 h",
+      "18 h",
+      "21 h",
+      "24 h"
+    ],
+    "boundaryGap": false
+  },
+  "yAxis": {
+    "type": "log",
+    "name": "Cells",
+    "min": 1,
+    "minorSplitLine": {
+      "show": true
+    }
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Yeast",
+      "data": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ],
+      "lineStyle": {
+        "width": 3,
+        "type": "solid"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Bacteria",
+      "data": [
+        1,
+        5,
+        25,
+        125,
+        625,
+        3125,
+        15625,
+        78125,
+        390625
+      ],
+      "lineStyle": {
+        "width": 3,
+        "type": "dashed"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Algae",
+      "data": [
+        30,
+        40,
+        55,
+        74,
+        100,
+        135,
+        182,
+        245,
+        331
+      ],
+      "lineStyle": {
+        "width": 3,
+        "type": "dotted"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "color": [
+    "#4F46E5",
+    "#6366F1",
+    "#0EA5E9",
+    "#0D9488",
+    "#F59E0B"
+  ],
+  "title": [
+    {
+      "text": "Harbour pool",
+      "left": "38%",
+      "textAlign": "center"
+    },
+    {
+      "text": "Hill pool",
+      "left": "62%",
+      "textAlign": "center"
+    }
+  ],
+  "series": [
+    {
+      "type": "funnel",
+      "left": "20%",
+      "width": "29%",
+      "top": 50,
+      "bottom": 20,
+      "max": 100,
+      "minSize": "6%",
+      "funnelAlign": "right",
+      "gap": 4,
+      "label": {
+        "position": "left",
+        "formatter": "{b} {c}"
+      },
+      "data": [
+        {
+          "name": "Visitors",
+          "value": 100
+        },
+        {
+          "name": "Tried a class",
+          "value": 68
+        },
+        {
+          "name": "Bought a card",
+          "value": 41
+        },
+        {
+          "name": "Joined",
+          "value": 24
+        },
+        {
+          "name": "Volunteer",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "type": "funnel",
+      "left": "51%",
+      "width": "29%",
+      "top": 50,
+      "bottom": 20,
+      "max": 100,
+      "minSize": "6%",
+      "funnelAlign": "left",
+      "gap": 4,
+      "label": {
+        "position": "right",
+        "formatter": "{b} {c}"
+      },
+      "data": [
+        {
+          "name": "Visitors",
+          "value": 92
+        },
+        {
+          "name": "Tried a class",
+          "value": 74
+        },
+        {
+          "name": "Bought a card",
+          "value": 55
+        },
+        {
+          "name": "Joined",
+          "value": 38
+        },
+        {
+          "name": "Volunteer",
+          "value": 17
+        }
+      ]
+    }
+  ]
+}

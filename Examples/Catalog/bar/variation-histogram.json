@@ -1,0 +1,84 @@
+{
+  "grid": {
+    "left": 60,
+    "right": 30,
+    "top": 50,
+    "bottom": 60
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "2–6",
+      "6–10",
+      "10–14",
+      "14–18",
+      "18–22",
+      "22–26",
+      "26–30",
+      "30–34",
+      "34–38",
+      "38–42",
+      "42–46",
+      "46–50",
+      "50–54",
+      "54–58"
+    ],
+    "name": "Minutes",
+    "nameLocation": "middle",
+    "nameGap": 36,
+    "axisTick": {
+      "alignWithLabel": true
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "People"
+  },
+  "series": [
+    {
+      "type": "bar",
+      "name": "People",
+      "data": [
+        0,
+        3,
+        6,
+        18,
+        38,
+        59,
+        77,
+        67,
+        51,
+        41,
+        22,
+        8,
+        8,
+        2
+      ],
+      "barWidth": "97%",
+      "itemStyle": {
+        "color": "#4F46E5",
+        "borderRadius": [
+          3,
+          3,
+          0,
+          0
+        ]
+      },
+      "markLine": {
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#F97362",
+          "width": 2
+        },
+        "label": {
+          "formatter": "median"
+        },
+        "data": [
+          {
+            "xAxis": 7
+          }
+        ]
+      }
+    }
+  ]
+}

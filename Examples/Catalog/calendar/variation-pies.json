@@ -1,0 +1,898 @@
+{
+  "color": [
+    "#0D9488",
+    "#F59E0B",
+    "#F97362"
+  ],
+  "legend": {
+    "data": [
+      "calm",
+      "busy",
+      "tired"
+    ],
+    "bottom": 0
+  },
+  "calendar": {
+    "range": "2026-03",
+    "cellSize": [
+      84,
+      72
+    ],
+    "left": "center",
+    "top": 50,
+    "orient": "vertical",
+    "yearLabel": {
+      "show": false
+    },
+    "monthLabel": {
+      "show": false
+    },
+    "dayLabel": {
+      "firstDay": 1
+    },
+    "itemStyle": {
+      "color": "transparent",
+      "borderColor": "rgba(128, 128, 128, 0.25)"
+    },
+    "splitLine": {
+      "show": false
+    }
+  },
+  "series": [
+    {
+      "type": "scatter",
+      "coordinateSystem": "calendar",
+      "symbolSize": 1,
+      "silent": true,
+      "label": {
+        "show": true,
+        "formatter": "{@[1]}",
+        "offset": [
+          -30,
+          -24
+        ],
+        "fontSize": 12,
+        "color": "#94A3B8"
+      },
+      "data": [
+        [
+          "2026-03-01",
+          1
+        ],
+        [
+          "2026-03-02",
+          2
+        ],
+        [
+          "2026-03-03",
+          3
+        ],
+        [
+          "2026-03-04",
+          4
+        ],
+        [
+          "2026-03-05",
+          5
+        ],
+        [
+          "2026-03-06",
+          6
+        ],
+        [
+          "2026-03-07",
+          7
+        ],
+        [
+          "2026-03-08",
+          8
+        ],
+        [
+          "2026-03-09",
+          9
+        ],
+        [
+          "2026-03-10",
+          10
+        ],
+        [
+          "2026-03-11",
+          11
+        ],
+        [
+          "2026-03-12",
+          12
+        ],
+        [
+          "2026-03-13",
+          13
+        ],
+        [
+          "2026-03-14",
+          14
+        ],
+        [
+          "2026-03-15",
+          15
+        ],
+        [
+          "2026-03-16",
+          16
+        ],
+        [
+          "2026-03-17",
+          17
+        ],
+        [
+          "2026-03-18",
+          18
+        ],
+        [
+          "2026-03-19",
+          19
+        ],
+        [
+          "2026-03-20",
+          20
+        ],
+        [
+          "2026-03-21",
+          21
+        ],
+        [
+          "2026-03-22",
+          22
+        ],
+        [
+          "2026-03-23",
+          23
+        ],
+        [
+          "2026-03-24",
+          24
+        ],
+        [
+          "2026-03-25",
+          25
+        ],
+        [
+          "2026-03-26",
+          26
+        ],
+        [
+          "2026-03-27",
+          27
+        ],
+        [
+          "2026-03-28",
+          28
+        ],
+        [
+          "2026-03-29",
+          29
+        ],
+        [
+          "2026-03-30",
+          30
+        ],
+        [
+          "2026-03-31",
+          31
+        ]
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-01",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 8
+        },
+        {
+          "name": "busy",
+          "value": 1
+        },
+        {
+          "name": "tired",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-02",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 3
+        },
+        {
+          "name": "busy",
+          "value": 7
+        },
+        {
+          "name": "tired",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-03",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 2
+        },
+        {
+          "name": "busy",
+          "value": 4
+        },
+        {
+          "name": "tired",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-04",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 4
+        },
+        {
+          "name": "tired",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-05",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 6
+        },
+        {
+          "name": "busy",
+          "value": 6
+        },
+        {
+          "name": "tired",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-06",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 2
+        },
+        {
+          "name": "tired",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-07",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 5
+        },
+        {
+          "name": "busy",
+          "value": 1
+        },
+        {
+          "name": "tired",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-08",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 5
+        },
+        {
+          "name": "tired",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-09",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 9
+        },
+        {
+          "name": "busy",
+          "value": 8
+        },
+        {
+          "name": "tired",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-10",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 6
+        },
+        {
+          "name": "busy",
+          "value": 4
+        },
+        {
+          "name": "tired",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-11",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 2
+        },
+        {
+          "name": "busy",
+          "value": 3
+        },
+        {
+          "name": "tired",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-12",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 8
+        },
+        {
+          "name": "busy",
+          "value": 5
+        },
+        {
+          "name": "tired",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-13",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 8
+        },
+        {
+          "name": "tired",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-14",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 7
+        },
+        {
+          "name": "tired",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-15",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 4
+        },
+        {
+          "name": "tired",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-16",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 6
+        },
+        {
+          "name": "tired",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-17",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 3
+        },
+        {
+          "name": "busy",
+          "value": 7
+        },
+        {
+          "name": "tired",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-18",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 5
+        },
+        {
+          "name": "busy",
+          "value": 8
+        },
+        {
+          "name": "tired",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-19",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 8
+        },
+        {
+          "name": "tired",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-20",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 4
+        },
+        {
+          "name": "tired",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-21",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 3
+        },
+        {
+          "name": "tired",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-22",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 9
+        },
+        {
+          "name": "busy",
+          "value": 6
+        },
+        {
+          "name": "tired",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-23",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 6
+        },
+        {
+          "name": "tired",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-24",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 5
+        },
+        {
+          "name": "tired",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-25",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 7
+        },
+        {
+          "name": "tired",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-26",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 4
+        },
+        {
+          "name": "busy",
+          "value": 7
+        },
+        {
+          "name": "tired",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-27",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 6
+        },
+        {
+          "name": "busy",
+          "value": 3
+        },
+        {
+          "name": "tired",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-28",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 9
+        },
+        {
+          "name": "busy",
+          "value": 3
+        },
+        {
+          "name": "tired",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-29",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 1
+        },
+        {
+          "name": "busy",
+          "value": 6
+        },
+        {
+          "name": "tired",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-30",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 8
+        },
+        {
+          "name": "busy",
+          "value": 4
+        },
+        {
+          "name": "tired",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "pie",
+      "coordinateSystem": "calendar",
+      "center": "2026-03-31",
+      "radius": 24,
+      "label": {
+        "show": false
+      },
+      "data": [
+        {
+          "name": "calm",
+          "value": 7
+        },
+        {
+          "name": "busy",
+          "value": 7
+        },
+        {
+          "name": "tired",
+          "value": 7
+        }
+      ]
+    }
+  ]
+}

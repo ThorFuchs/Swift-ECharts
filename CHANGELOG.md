@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The example catalogue grows from 78 to 161 charts. After its three tiers a
+  type can list variations, entries without a `tier` key; 83 of them cover
+  further forms of the ECharts gallery, all original.
+
 ## 0.3.0 (2026-12-19)
 
 - WebKit is gone. Swift-VectorKit 0.3.0 builds its Rust bridge for visionOS

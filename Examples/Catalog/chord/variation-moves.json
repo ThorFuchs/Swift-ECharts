@@ -1,0 +1,97 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
+  "title": {
+    "text": "Households that moved in 2026",
+    "left": "center"
+  },
+  "series": [
+    {
+      "type": "chord",
+      "radius": [
+        "66%",
+        "74%"
+      ],
+      "center": [
+        "50%",
+        "54%"
+      ],
+      "startAngle": 60,
+      "padAngle": 4,
+      "label": {
+        "show": true,
+        "fontSize": 14
+      },
+      "lineStyle": {
+        "color": "target",
+        "opacity": 0.35
+      },
+      "data": [
+        {
+          "name": "Harbour"
+        },
+        {
+          "name": "Hillside"
+        },
+        {
+          "name": "Old Town"
+        },
+        {
+          "name": "Meadow"
+        },
+        {
+          "name": "Station"
+        }
+      ],
+      "links": [
+        {
+          "source": "Harbour",
+          "target": "Hillside",
+          "value": 34
+        },
+        {
+          "source": "Harbour",
+          "target": "Meadow",
+          "value": 18
+        },
+        {
+          "source": "Hillside",
+          "target": "Old Town",
+          "value": 12
+        },
+        {
+          "source": "Old Town",
+          "target": "Meadow",
+          "value": 41
+        },
+        {
+          "source": "Old Town",
+          "target": "Station",
+          "value": 16
+        },
+        {
+          "source": "Station",
+          "target": "Harbour",
+          "value": 22
+        },
+        {
+          "source": "Station",
+          "target": "Meadow",
+          "value": 27
+        },
+        {
+          "source": "Meadow",
+          "target": "Hillside",
+          "value": 9
+        }
+      ]
+    }
+  ]
+}

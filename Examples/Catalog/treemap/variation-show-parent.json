@@ -1,0 +1,147 @@
+{
+  "series": [
+    {
+      "type": "treemap",
+      "width": "96%",
+      "height": "92%",
+      "roam": false,
+      "nodeClick": false,
+      "breadcrumb": {
+        "show": false
+      },
+      "upperLabel": {
+        "show": true,
+        "height": 28,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontWeight": "bold",
+        "fontSize": 14
+      },
+      "label": {
+        "formatter": "{b}\n{c} kg",
+        "fontSize": 14
+      },
+      "levels": [
+        {
+          "itemStyle": {
+            "gapWidth": 8,
+            "borderWidth": 0
+          },
+          "upperLabel": {
+            "show": false
+          }
+        },
+        {
+          "itemStyle": {
+            "gapWidth": 3,
+            "borderWidth": 4,
+            "borderRadius": 6
+          }
+        },
+        {
+          "itemStyle": {
+            "borderRadius": 4
+          },
+          "colorAlpha": [
+            0.6,
+            0.9
+          ]
+        }
+      ],
+      "data": [
+        {
+          "name": "Fruit",
+          "itemStyle": {
+            "color": "#4F46E5",
+            "borderColor": "#4F46E5"
+          },
+          "children": [
+            {
+              "name": "Apples",
+              "value": 42
+            },
+            {
+              "name": "Pears",
+              "value": 27
+            },
+            {
+              "name": "Plums",
+              "value": 18
+            },
+            {
+              "name": "Quinces",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "name": "Roots",
+          "itemStyle": {
+            "color": "#F97362",
+            "borderColor": "#F97362"
+          },
+          "children": [
+            {
+              "name": "Carrots",
+              "value": 38
+            },
+            {
+              "name": "Beets",
+              "value": 21
+            },
+            {
+              "name": "Radishes",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "name": "Leaves",
+          "itemStyle": {
+            "color": "#0D9488",
+            "borderColor": "#0D9488"
+          },
+          "children": [
+            {
+              "name": "Lettuce",
+              "value": 24
+            },
+            {
+              "name": "Chard",
+              "value": 16
+            },
+            {
+              "name": "Spinach",
+              "value": 14
+            },
+            {
+              "name": "Kale",
+              "value": 11
+            }
+          ]
+        },
+        {
+          "name": "Herbs",
+          "itemStyle": {
+            "color": "#F59E0B",
+            "borderColor": "#F59E0B"
+          },
+          "children": [
+            {
+              "name": "Basil",
+              "value": 9
+            },
+            {
+              "name": "Mint",
+              "value": 7
+            },
+            {
+              "name": "Chives",
+              "value": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

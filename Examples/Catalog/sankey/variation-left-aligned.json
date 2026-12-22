@@ -1,0 +1,105 @@
+{
+  "color": [
+    "#4F46E5",
+    "#0D9488",
+    "#F97362",
+    "#F59E0B",
+    "#8B5CF6",
+    "#0EA5E9",
+    "#E11D48"
+  ],
+  "series": [
+    {
+      "type": "sankey",
+      "nodeAlign": "left",
+      "left": 20,
+      "right": 120,
+      "top": 20,
+      "bottom": 20,
+      "nodeGap": 18,
+      "emphasis": {
+        "focus": "trajectory"
+      },
+      "lineStyle": {
+        "color": "source",
+        "opacity": 0.35
+      },
+      "label": {
+        "fontSize": 13
+      },
+      "data": [
+        {
+          "name": "Entrance"
+        },
+        {
+          "name": "Hall"
+        },
+        {
+          "name": "Café"
+        },
+        {
+          "name": "Tower"
+        },
+        {
+          "name": "Paintings"
+        },
+        {
+          "name": "Garden"
+        },
+        {
+          "name": "Shop"
+        },
+        {
+          "name": "Exit"
+        }
+      ],
+      "links": [
+        {
+          "source": "Entrance",
+          "target": "Hall",
+          "value": 80
+        },
+        {
+          "source": "Entrance",
+          "target": "Café",
+          "value": 20
+        },
+        {
+          "source": "Hall",
+          "target": "Paintings",
+          "value": 44
+        },
+        {
+          "source": "Hall",
+          "target": "Tower",
+          "value": 22
+        },
+        {
+          "source": "Hall",
+          "target": "Garden",
+          "value": 14
+        },
+        {
+          "source": "Paintings",
+          "target": "Garden",
+          "value": 18
+        },
+        {
+          "source": "Paintings",
+          "target": "Shop",
+          "value": 20
+        },
+        {
+          "source": "Garden",
+          "target": "Shop",
+          "value": 12
+        },
+        {
+          "source": "Shop",
+          "target": "Exit",
+          "value": 32
+        }
+      ]
+    }
+  ]
+}

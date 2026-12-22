@@ -1,0 +1,86 @@
+{
+  "color": [
+    "#4F46E5",
+    "#6366F1",
+    "#0EA5E9",
+    "#38BDF8",
+    "#0D9488",
+    "#2DD4BF",
+    "#F59E0B",
+    "#FBBF24",
+    "#F97362",
+    "#E11D48",
+    "#8B5CF6",
+    "#A78BFA"
+  ],
+  "series": [
+    {
+      "type": "pie",
+      "roseType": "area",
+      "radius": [
+        24,
+        "78%"
+      ],
+      "center": [
+        "50%",
+        "50%"
+      ],
+      "itemStyle": {
+        "borderRadius": 6
+      },
+      "label": {
+        "formatter": "{b}\n{c} mm"
+      },
+      "data": [
+        {
+          "name": "Jan",
+          "value": 88
+        },
+        {
+          "name": "Feb",
+          "value": 71
+        },
+        {
+          "name": "Mar",
+          "value": 64
+        },
+        {
+          "name": "Apr",
+          "value": 48
+        },
+        {
+          "name": "May",
+          "value": 41
+        },
+        {
+          "name": "Jun",
+          "value": 36
+        },
+        {
+          "name": "Jul",
+          "value": 30
+        },
+        {
+          "name": "Aug",
+          "value": 44
+        },
+        {
+          "name": "Sep",
+          "value": 62
+        },
+        {
+          "name": "Oct",
+          "value": 85
+        },
+        {
+          "name": "Nov",
+          "value": 97
+        },
+        {
+          "name": "Dec",
+          "value": 92
+        }
+      ]
+    }
+  ]
+}

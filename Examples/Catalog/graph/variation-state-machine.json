@@ -1,0 +1,95 @@
+{
+  "series": [
+    {
+      "type": "graph",
+      "layout": "none",
+      "left": 90,
+      "right": 90,
+      "top": 70,
+      "bottom": 60,
+      "symbolSize": 84,
+      "label": {
+        "show": true,
+        "color": "#fff",
+        "fontSize": 15,
+        "fontWeight": "bold"
+      },
+      "edgeSymbol": [
+        "none",
+        "arrow"
+      ],
+      "edgeSymbolSize": 12,
+      "edgeLabel": {
+        "show": true,
+        "fontSize": 13,
+        "formatter": "{c}"
+      },
+      "lineStyle": {
+        "color": "#94A3B8",
+        "width": 2.5,
+        "curveness": 0.2
+      },
+      "data": [
+        {
+          "name": "Idle",
+          "x": 0,
+          "y": 175,
+          "itemStyle": {
+            "color": "#64748B"
+          }
+        },
+        {
+          "name": "Heating",
+          "x": 290,
+          "y": 0,
+          "itemStyle": {
+            "color": "#F59E0B"
+          }
+        },
+        {
+          "name": "Brewing",
+          "x": 580,
+          "y": 175,
+          "itemStyle": {
+            "color": "#0D9488"
+          }
+        },
+        {
+          "name": "Error",
+          "x": 290,
+          "y": 350,
+          "itemStyle": {
+            "color": "#E11D48"
+          }
+        }
+      ],
+      "links": [
+        {
+          "source": "Idle",
+          "target": "Heating",
+          "value": "start"
+        },
+        {
+          "source": "Heating",
+          "target": "Brewing",
+          "value": "93 °C"
+        },
+        {
+          "source": "Brewing",
+          "target": "Idle",
+          "value": "cup full"
+        },
+        {
+          "source": "Brewing",
+          "target": "Error",
+          "value": "jam"
+        },
+        {
+          "source": "Error",
+          "target": "Idle",
+          "value": "refilled"
+        }
+      ]
+    }
+  ]
+}

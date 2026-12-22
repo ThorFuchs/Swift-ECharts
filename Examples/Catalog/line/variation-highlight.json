@@ -1,0 +1,241 @@
+{
+  "title": {
+    "text": "Skerry Bay against the other harbours",
+    "left": "center"
+  },
+  "grid": {
+    "left": 60,
+    "right": 110,
+    "top": 60,
+    "bottom": 40
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "Jan 25",
+      "Feb 25",
+      "Mar 25",
+      "Apr 25",
+      "May 25",
+      "Jun 25",
+      "Jul 25",
+      "Aug 25",
+      "Sep 25",
+      "Oct 25",
+      "Nov 25",
+      "Dec 25",
+      "Jan 26",
+      "Feb 26",
+      "Mar 26",
+      "Apr 26",
+      "May 26",
+      "Jun 26",
+      "Jul 26",
+      "Aug 26",
+      "Sep 26",
+      "Oct 26",
+      "Nov 26",
+      "Dec 26"
+    ],
+    "boundaryGap": false
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Late ferries",
+    "scale": true
+  },
+  "series": [
+    {
+      "type": "line",
+      "name": "Amber Quay",
+      "data": [
+        31.9,
+        31.5,
+        24.4,
+        26.8,
+        33.7,
+        36.7,
+        34,
+        32.7,
+        33.4,
+        40.9,
+        42.7,
+        43.1,
+        47.7,
+        47.5,
+        53.1,
+        51,
+        49.6,
+        51.8,
+        56,
+        58,
+        58.9,
+        53.4,
+        51.3,
+        49.5
+      ],
+      "symbol": "none",
+      "emphasis": {
+        "focus": "series"
+      },
+      "z": 2,
+      "lineStyle": {
+        "width": 2,
+        "color": "#94A3B8"
+      },
+      "itemStyle": {
+        "color": "#94A3B8"
+      },
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "color": "inherit",
+        "fontWeight": "normal"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Skerry Bay",
+      "data": [
+        40.4,
+        42.2,
+        41.2,
+        43.5,
+        43.8,
+        42.8,
+        43.1,
+        44.4,
+        47,
+        45.5,
+        44.8,
+        40.8,
+        45.6,
+        49.9,
+        49.4,
+        48,
+        44.2,
+        44.8,
+        45.4,
+        51.9,
+        52.7,
+        50.3,
+        43,
+        47.2
+      ],
+      "symbol": "none",
+      "emphasis": {
+        "focus": "series"
+      },
+      "z": 5,
+      "lineStyle": {
+        "width": 4,
+        "color": "#F97362"
+      },
+      "itemStyle": {
+        "color": "#F97362"
+      },
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "color": "inherit",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Port Linden",
+      "data": [
+        22.6,
+        17.7,
+        18.3,
+        13.5,
+        23.9,
+        27.3,
+        29,
+        28.4,
+        22,
+        21.6,
+        17,
+        18.8,
+        12.4,
+        9.6,
+        13.3,
+        18.2,
+        14.7,
+        10.1,
+        12.7,
+        15.3,
+        12.3,
+        10.2,
+        8.2,
+        5
+      ],
+      "symbol": "none",
+      "emphasis": {
+        "focus": "series"
+      },
+      "z": 2,
+      "lineStyle": {
+        "width": 2,
+        "color": "#94A3B8"
+      },
+      "itemStyle": {
+        "color": "#94A3B8"
+      },
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "color": "inherit",
+        "fontWeight": "normal"
+      }
+    },
+    {
+      "type": "line",
+      "name": "Marrow Head",
+      "data": [
+        34,
+        37.7,
+        39.8,
+        46,
+        45.7,
+        45.3,
+        42.3,
+        42,
+        38,
+        32.7,
+        34.8,
+        39.1,
+        41.6,
+        45.6,
+        46.4,
+        44.2,
+        44.5,
+        43.4,
+        40,
+        34.9,
+        30.5,
+        30.5,
+        30.9,
+        29.5
+      ],
+      "symbol": "none",
+      "emphasis": {
+        "focus": "series"
+      },
+      "z": 2,
+      "lineStyle": {
+        "width": 2,
+        "color": "#94A3B8"
+      },
+      "itemStyle": {
+        "color": "#94A3B8"
+      },
+      "endLabel": {
+        "show": true,
+        "formatter": "{a}",
+        "color": "inherit",
+        "fontWeight": "normal"
+      }
+    }
+  ]
+}
