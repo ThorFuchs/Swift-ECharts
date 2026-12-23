@@ -1,10 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.3.1 (2026-12-23)
 
 - The example catalogue grows from 78 to 161 charts. After its three tiers a
   type can list variations, entries without a `tier` key; 83 of them cover
   further forms of the ECharts gallery, all original.
+- Requires Swift-JSON 2 (`from: "2.0.0"`, before 1.11 or later). The API of this package
+  and its drawings do not change. An app that also uses Swift-JSON directly
+  moves to 2.x with this update.
 
 ## 0.3.0 (2026-12-19)
 
