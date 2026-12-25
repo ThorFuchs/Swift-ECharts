@@ -9,8 +9,7 @@ let package = Package(
         .library(name: "ECharts", targets: ["ECharts"]),
     ],
     dependencies: [
-        // TODO: the first Swift-DiagramKit release with WebNotebook, before this is merged.
-        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", branch: "claude/project-thread-skdj3g"),
+        .package(url: "https://github.com/ThorFuchs/Swift-DiagramKit.git", from: "0.3.4"),
         .package(url: "https://github.com/ThorFuchs/Swift-JSON.git", from: "2.0.0"),
         .package(url: "https://github.com/ThorFuchs/Swift-VectorKit.git", from: "0.3.0"),
     ],
