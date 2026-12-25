@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- `EChartsOptions.look = .notebook` draws charts as in a notebook: wavering lines
+  and hatched areas on the same layout, with text in the system's handwriting
+  font, Noteworthy, unless `fontFamily` names another font. The lines come from
+  rough.js in Swift-DiagramKit (`WebNotebook`). The default, `.normal`, draws
+  as before, with the same SVG, IDs and cache keys.
+
 ## 0.3.1 (2026-12-23)
 
 - The example catalogue grows from 78 to 161 charts. After its three tiers a

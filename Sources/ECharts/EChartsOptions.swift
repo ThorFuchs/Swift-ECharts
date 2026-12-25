@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CryptoKit
+import DiagramKitWeb
 import Foundation
 
 /// Options that control how ``EChartsRenderer`` renders a chart.
@@ -42,6 +43,23 @@ public struct EChartsOptions: Hashable, Sendable, Codable {
     /// starts with a letter; see ``EChartsOptions/isValidIDPrefix(_:)``. The
     /// derived prefix is `echarts-` followed by 16 hexadecimal digits.
     public var idPrefix: String?
+    /// Whether lines and areas are exact or drawn as in a notebook. Defaults to `.normal`.
+    ///
+    /// The notebook look draws wavering lines and hatched areas on the same
+    /// layout, in Noteworthy unless ``fontFamily`` names another
+    /// font. Areas stay plain where hatching would harm reading, such as under
+    /// light text and in heat maps.
+    public var look: DiagramLook {
+        get { storedLook ?? .normal }
+        set { storedLook = newValue == .normal ? nil : newValue }
+    }
+    /// Nil for the normal look, so options encoded without a look still decode.
+    private var storedLook: DiagramLook?
+
+    private enum CodingKeys: String, CodingKey {
+        case width, height, theme, fontFamily, lockTheme, idPrefix
+        case storedLook = "look"
+    }
 
     /// The largest accepted width or height, in points.
     public static let maximumDimension: Double = 8_192
@@ -79,11 +97,14 @@ public struct EChartsOptions: Hashable, Sendable, Codable {
 
     /// The system font stack used when ``fontFamily`` is `nil`.
     static let systemFontFamily = #"-apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif"#
+    /// The font stack of the notebook look when ``fontFamily`` is `nil`.
+    static let notebookFontFamily = "\(WebNotebook.fontFamily), sans-serif"
 
     /// The options without the ID prefix, in a stable textual form.
     var digest: String {
         let font = fontFamily ?? ""
         return "v1|w=\(width)|h=\(height)|theme=\(theme.digest)|font=\(font.utf8.count):\(font)|lock=\(lockTheme)"
+            + (look == .notebook ? "|look=notebook.\(WebNotebook.version)" : "")
     }
 
     /// Checks every value and returns the options object for `engine.js`.
@@ -97,10 +118,11 @@ public struct EChartsOptions: Hashable, Sendable, Codable {
         var result: [String: Any] = [
             "width": width,
             "height": height,
-            "fontFamily": fontFamily ?? Self.systemFontFamily,
+            "fontFamily": fontFamily ?? (look == .notebook ? Self.notebookFontFamily : Self.systemFontFamily),
             "lockTheme": lockTheme,
             "idPrefix": try resolvedIDPrefix(for: source),
         ]
+        if look == .notebook { result["look"] = look.rawValue }
         switch theme {
         case .default: result["theme"] = "default"
         case .dark: result["theme"] = "dark"

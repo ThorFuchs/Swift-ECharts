@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreGraphics
+import DiagramKitWeb
 import Foundation
 import VectorKit
 
@@ -191,6 +192,7 @@ import VectorKit
         let size: CGSize
         let key: ArtworkCache.Key
         let artworkKey: ArtworkKey
+        let look: DiagramLook
         /// Checked by validation; holds only property-list values.
         let engineOptions: [String: Any]
 
@@ -206,6 +208,7 @@ import VectorKit
             engineOptions = try request.options.engineValue(for: bytes)
             let prefix = try request.options.resolvedIDPrefix(for: bytes)
             key = ArtworkCache.Key(source: bytes, options: request.options.digest + "|id=" + prefix)
+            look = request.options.look
             artworkKey = try ArtworkKey(source: request.source, options: request.options)
         }
     }
@@ -240,10 +243,12 @@ import VectorKit
 
         // PDF with Swift-VectorKit, off the main actor and without WebKit.
         let sizes = missing.map { jobs[$0].size }
+        let looks = missing.map { jobs[$0].look }
         let vector: [Result<Artwork, EChartsError>] = await Task.detached(priority: Task.currentPriority) {
-            zip(svgs, sizes).map { svg, size in
-                svg.flatMap { markup in
-                    Result { try Self.vectorRenderer.pdf(from: markup) }
+            zip(svgs, zip(sizes, looks)).map { svg, entry in
+                let (size, look) = entry
+                return svg.flatMap { markup in
+                    Result { try Self.vectorRenderer(for: look).pdf(from: markup) }
                         .map { Artwork(pdf: $0.data, svg: markup, size: size, engineVersion: Self.engineVersion) }
                         .mapError { EChartsError.engine(String(describing: $0)) }
                 }
@@ -269,6 +274,14 @@ import VectorKit
 
     /// Draws SVG to PDF with the system fonts.
     nonisolated static let vectorRenderer = VectorRenderer()
+    /// Draws the notebook look, whose handwriting font isn't among VectorKit's common families.
+    nonisolated static let notebookVectorRenderer = VectorRenderer(
+        fonts: .coreText(families: VectorFontSet.commonFamilies + [WebNotebook.fontFamily]))
+
+    /// The renderer whose fonts measured the text of `look`.
+    nonisolated static func vectorRenderer(for look: DiagramLook) -> VectorRenderer {
+        look == .notebook ? notebookVectorRenderer : vectorRenderer
+    }
 
     /// Narrows a result to `EChartsError`, wrapping any other error as an engine failure.
     private static func typed(_ result: Result<Artwork, any Error>) -> Result<Artwork, EChartsError> {
