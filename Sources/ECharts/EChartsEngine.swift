@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreText
+import DiagramKitWeb
 import Foundation
 import JavaScriptCore
 
@@ -63,7 +64,8 @@ public final class EChartsEngine: @unchecked Sendable {
         guard let value = result?.toDictionary() else { throw EChartsError.engine("no result") }
         if let message = value["error"] as? String { throw EChartsError.parse(EChartsDiagnostic(message: message)) }
         guard let svg = value["svg"] as? String, !svg.isEmpty else { throw EChartsError.engine("no SVG in the result") }
-        return svg
+        guard engineOptions["look"] as? String == DiagramLook.notebook.rawValue else { return svg }
+        do { return try WebNotebook.shared.svg(svg) } catch { throw EChartsError.engine(String(describing: error)) }
     }
 
     /// Call with `lock` held.

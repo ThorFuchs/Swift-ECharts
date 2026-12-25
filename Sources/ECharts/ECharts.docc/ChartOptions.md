@@ -36,6 +36,21 @@ the theme's palette, as a `color` on each series would, and colors on series,
 axes and data items apply too. The background is transparent unless a custom
 theme sets one.
 
+## Draw as in a notebook
+
+Set ``EChartsOptions/look`` to `.notebook` for wavering lines and hatched areas on the
+same layout, with text in Noteworthy, the handwriting font of the system, unless
+``EChartsOptions/fontFamily`` names another:
+
+```swift
+var options = EChartsOptions()
+options.look = .notebook
+```
+
+Areas stay plain where hatching would harm reading: under light text, with many
+fill colors, as in heat maps, and where they are small or very light. The lines
+come from rough.js in Swift-DiagramKit, and equal input still gives equal SVG.
+
 ## Rely on reproducible output
 
 The same source and options produce byte-identical SVG with the same
