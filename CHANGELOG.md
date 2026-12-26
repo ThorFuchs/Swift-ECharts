@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 (2026-12-26)
 
 - `EChartsOptions.look = .notebook` draws charts as in a notebook: wavering lines
   and hatched areas on the same layout, with text in the system's handwriting

@@ -27,7 +27,7 @@ Add `https://github.com/ThorFuchs/Swift-ECharts.git` in Xcode and select the
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/ThorFuchs/Swift-ECharts.git", from: "0.3.0"),
+    .package(url: "https://github.com/ThorFuchs/Swift-ECharts.git", from: "0.4.0"),
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [

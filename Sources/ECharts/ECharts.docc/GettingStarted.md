@@ -9,7 +9,7 @@ dependency and select the `ECharts` library. For a Swift package, add the
 following dependency and product to your manifest:
 
 ```swift
-.package(url: "https://github.com/ThorFuchs/Swift-ECharts.git", from: "0.3.0")
+.package(url: "https://github.com/ThorFuchs/Swift-ECharts.git", from: "0.4.0")
 ```
 
 ```swift
